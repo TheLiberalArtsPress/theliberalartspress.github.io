@@ -875,8 +875,26 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796042919495-5sbp",
+      "timestamp": "2026/11/30 20:48:39",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 112 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796024148325-o2ys",
+      "timestamp": "Mon Nov 30 2026 15:35:48 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796023790859-s778",
-      "timestamp": "2026/11/30 15:29:50",
+      "timestamp": "Mon Nov 30 2026 15:29:50 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -885,7 +903,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796023701443-a0so",
-      "timestamp": "2026/11/30 15:28:21",
+      "timestamp": "Mon Nov 30 2026 15:28:21 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -894,7 +912,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796023692408-arsy",
-      "timestamp": "2026/11/30 15:28:12",
+      "timestamp": "Mon Nov 30 2026 15:28:12 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《陳騤《文則》新論》(書碼: 00278) 定價 NT$ 800、庫存 20",
@@ -903,7 +921,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796023668468-f08a",
-      "timestamp": "2026/11/30 15:27:48",
+      "timestamp": "Mon Nov 30 2026 15:27:48 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -912,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796023656654-rd34",
-      "timestamp": "2026/11/30 15:27:36",
+      "timestamp": "Mon Nov 30 2026 15:27:36 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《清季天津教案研究（BOD）》(書碼: 00276) 定價 NT$ 280、庫存 20",
@@ -921,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796010840596-8sbq",
-      "timestamp": "2026/11/30 11:54:00",
+      "timestamp": "Mon Nov 30 2026 11:54:00 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -930,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796009342950-ozdg",
-      "timestamp": "2026/11/30 11:29:02",
+      "timestamp": "Mon Nov 30 2026 11:29:02 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -939,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796009332903-sciu",
-      "timestamp": "2026/11/30 11:28:52",
+      "timestamp": "Mon Nov 30 2026 11:28:52 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -948,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796009323079-j3qf",
-      "timestamp": "2026/11/30 11:28:43",
+      "timestamp": "Mon Nov 30 2026 11:28:43 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《先秦儒學之人倫思想（BOD）》(書碼: 12026) 定價 NT$ 360、庫存 20",
@@ -957,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796007482908-jkpk",
-      "timestamp": "2026/11/30 10:58:02",
+      "timestamp": "Mon Nov 30 2026 10:58:02 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -966,7 +984,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796007480841-f0mf",
-      "timestamp": "2026/11/30 10:58:00",
+      "timestamp": "Mon Nov 30 2026 10:58:00 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -975,7 +993,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796006709927-kvom",
-      "timestamp": "2026/11/30 10:45:09",
+      "timestamp": "Mon Nov 30 2026 10:45:09 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《唐代對西域之經營》(書碼: 00167) 定價 NT$ 260、庫存 20",
@@ -984,7 +1002,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796006702253-7nnz",
-      "timestamp": "2026/11/30 10:45:02",
+      "timestamp": "Mon Nov 30 2026 10:45:02 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《謝冰瑩及其作品研究（BOD）》(書碼: 08332) 定價 NT$ 280、庫存 20",
@@ -993,7 +1011,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796006682281-75m5",
-      "timestamp": "2026/11/30 10:44:42",
+      "timestamp": "Mon Nov 30 2026 10:44:42 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《談詞：詞的理論及其格律（BOD）》(書碼: 00591) 定價 NT$ 220、庫存 20",
@@ -1002,7 +1020,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796006244211-omen",
-      "timestamp": "2026/11/30 10:37:24",
+      "timestamp": "Mon Nov 30 2026 10:37:24 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 106 本、庫存 1 本、新增 16 本",
@@ -11725,14 +11743,14 @@ window.STATIC_DATA = {
       "year": "76年 平一",
       "price": 260,
       "isbn": "978-957-547-373-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00167.jpg",
-      "localCover": "assets/covers/00167.jpg",
       "intro": "本書《唐代對西域之經營》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
+      "localCover": "assets/covers/00167.jpg"
     },
     {
       "id": "00168",
@@ -13437,14 +13455,14 @@ window.STATIC_DATA = {
       "year": "97年 平一",
       "price": 280,
       "isbn": "978-957-547-195-8",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00276.jpg",
-      "localCover": "assets/covers/00276.jpg",
       "intro": "本書《清季天津教案研究（BOD）》由學者唐瑞裕所撰著，深入研析《清季天津教案研究》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《清季天津教案研究（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
+      "心得": "【學術導讀】《清季天津教案研究（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
+      "localCover": "assets/covers/00276.jpg"
     },
     {
       "id": "00277",
@@ -13469,14 +13487,14 @@ window.STATIC_DATA = {
       "year": "82年 平一",
       "price": 800,
       "isbn": "978-957-547-202-3",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00278.jpg",
-      "localCover": "assets/covers/00278.jpg",
       "intro": "本書《陳騤《文則》新論》由學者蔡宗陽所撰著，深入研析《陳騤《文則》新論》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《陳騤《文則》新論》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
+      "心得": "【學術導讀】《陳騤《文則》新論》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
+      "localCover": "assets/covers/00278.jpg"
     },
     {
       "id": "00279",
@@ -18109,14 +18127,14 @@ window.STATIC_DATA = {
       "year": "99年 平一",
       "price": 220,
       "isbn": "978-957-549-936-5",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00591.jpg",
-      "localCover": "assets/covers/00591.jpg",
       "intro": "本書《談詞：詞的理論及其格律（BOD）》由學者李殿魁所撰著，深入研析《談詞：詞的理論及其格律》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《談詞：詞的理論及其格律（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
+      "心得": "【學術導讀】《談詞：詞的理論及其格律（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
+      "localCover": "assets/covers/00591.jpg"
     },
     {
       "id": "00592",
@@ -29597,14 +29615,14 @@ window.STATIC_DATA = {
       "year": "97年 平一",
       "price": 280,
       "isbn": "978-957-549-768-2",
-      "stock": 20,
+      "stock": "20",
       "category": "現代文學研究叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/08332.jpg",
-      "localCover": "assets/covers/08332.jpg",
       "intro": "本書《謝冰瑩及其作品研究（BOD）》由學者崔家瑜所撰著，深入研析《謝冰瑩及其作品研究》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《謝冰瑩及其作品研究（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
+      "心得": "【學術導讀】《謝冰瑩及其作品研究（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
+      "localCover": "assets/covers/08332.jpg"
     },
     {
       "id": "08333",
@@ -37533,14 +37551,14 @@ window.STATIC_DATA = {
       "year": "96年 平一",
       "price": 360,
       "isbn": "978-957-549-705-7",
-      "stock": 20,
+      "stock": "20",
       "category": "哲學類",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/12026.jpg",
-      "localCover": "assets/covers/12026.jpg",
       "intro": "本書《先秦儒學之人倫思想（BOD）》由學者袁純正所撰著，深入研析《先秦儒學之人倫思想》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《先秦儒學之人倫思想（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
+      "心得": "【學術導讀】《先秦儒學之人倫思想（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
+      "localCover": "assets/covers/12026.jpg"
     },
     {
       "id": "12100",
