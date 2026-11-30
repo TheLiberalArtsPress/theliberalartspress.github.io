@@ -875,6 +875,42 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796009332903-sciu",
+      "timestamp": "2026/11/30 11:28:52",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796009323079-j3qf",
+      "timestamp": "2026/11/30 11:28:43",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《先秦儒學之人倫思想（BOD）》(書碼: 12026) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796007482908-jkpk",
+      "timestamp": "2026/11/30 10:58:02",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796007480841-f0mf",
+      "timestamp": "2026/11/30 10:58:00",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796006709927-kvom",
       "timestamp": "2026/11/30 10:45:09",
       "category": "書籍庫存",
@@ -37432,16 +37468,16 @@ window.STATIC_DATA = {
       "title": "先秦儒學之人倫思想（BOD）",
       "author": "袁純正著",
       "year": "96年 平一",
-      "price": 350,
+      "price": 360,
       "isbn": "978-957-549-705-7",
-      "stock": "20",
+      "stock": 20,
       "category": "哲學類",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/12026.jpg",
+      "localCover": "assets/covers/12026.jpg",
       "intro": "本書《先秦儒學之人倫思想（BOD）》由學者袁純正所撰著，深入研析《先秦儒學之人倫思想》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《先秦儒學之人倫思想（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
-      "localCover": "assets/covers/12026.jpg"
+      "心得": "【學術導讀】《先秦儒學之人倫思想（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
     },
     {
       "id": "12100",
