@@ -186,12 +186,9 @@ window.STATIC_DATA = {
       "year": "115年 平一",
       "price": 420,
       "isbn": "978-986-314-777-0",
-      "stock": 20,
+      "stock": "20",
       "category": "中國古代管理叢書",
-      "isNew": true,
-      "isLast": false,
       "cover": "https://drive.google.com/file/d/1F9cEJd1ruTtgXyKZIWp_e5CgE1dkcg3T/view?usp=sharing",
-      "localCover": "",
       "intro": "",
       "心得": ""
     },
@@ -878,8 +875,62 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796006709927-kvom",
+      "timestamp": "2026/11/30 10:45:09",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《唐代對西域之經營》(書碼: 00167) 定價 NT$ 260、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796006702253-7nnz",
+      "timestamp": "2026/11/30 10:45:02",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《謝冰瑩及其作品研究（BOD）》(書碼: 08332) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796006682281-75m5",
+      "timestamp": "2026/11/30 10:44:42",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《談詞：詞的理論及其格律（BOD）》(書碼: 00591) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796006244211-omen",
+      "timestamp": "2026/11/30 10:37:24",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 106 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1795769956234-47mn",
+      "timestamp": "Fri Nov 27 2026 16:59:16 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 106 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1795769956453-6utb",
+      "timestamp": "Fri Nov 27 2026 16:59:16 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1795766582587-3y1r",
-      "timestamp": "2026/11/27 16:03:02",
+      "timestamp": "Fri Nov 27 2026 16:03:02 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "新增",
       "details": "新增書籍《詩經的管理思想》(書碼: 12204)，定價 NT$ 420",
@@ -888,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795766541097-9fix",
-      "timestamp": "2026/11/27 16:02:21",
+      "timestamp": "Fri Nov 27 2026 16:02:21 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "新增",
       "details": "新增書籍《先秦儒家管理思想》(書碼: 12203)，定價 NT$ 240",
@@ -897,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765786693-sqxa",
-      "timestamp": "2026/11/27 15:49:46",
+      "timestamp": "Fri Nov 27 2026 15:49:46 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -906,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765773996-3gdv",
-      "timestamp": "2026/11/27 15:49:33",
+      "timestamp": "Fri Nov 27 2026 15:49:33 GMT+0800 (台北標準時間)",
       "category": "推薦書單",
       "action": "雲端同步",
       "details": "手動推送推薦書單至 Google 試算表（精選 26 本、暢銷 17 本）",
@@ -915,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765727520-i0sx",
-      "timestamp": "2026/11/27 15:48:47",
+      "timestamp": "Fri Nov 27 2026 15:48:47 GMT+0800 (台北標準時間)",
       "category": "推薦書單",
       "action": "新增",
       "details": "將《兵家管理思想》加入精選書單",
@@ -924,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765720417-652y",
-      "timestamp": "2026/11/27 15:48:40",
+      "timestamp": "Fri Nov 27 2026 15:48:40 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -933,7 +984,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765709638-ygd5",
-      "timestamp": "2026/11/27 15:48:29",
+      "timestamp": "Fri Nov 27 2026 15:48:29 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2635 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -942,7 +993,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765694510-lbig",
-      "timestamp": "2026/11/27 15:48:14",
+      "timestamp": "Fri Nov 27 2026 15:48:14 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《兵家管理思想》(書碼: 12205) 定價 NT$ 420、庫存 20",
@@ -951,7 +1002,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765612493-911s",
-      "timestamp": "2026/11/27 15:46:52",
+      "timestamp": "Fri Nov 27 2026 15:46:52 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《兵家管理思想》(書碼: 12205) 定價 NT$ 420、庫存 20",
@@ -960,7 +1011,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765604665-19l6",
-      "timestamp": "2026/11/27 15:46:44",
+      "timestamp": "Fri Nov 27 2026 15:46:44 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《兵家管理思想》(書碼: 12205) 定價 NT$ 420、庫存 20",
@@ -969,7 +1020,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795765593783-0ibn",
-      "timestamp": "2026/11/27 15:46:33",
+      "timestamp": "Fri Nov 27 2026 15:46:33 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "新增",
       "details": "新增書籍《兵家管理思想》(書碼: 12205)，定價 NT$ 420",
@@ -978,7 +1029,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753561910-0paj",
-      "timestamp": "2026/11/27 12:26:01",
+      "timestamp": "Fri Nov 27 2026 12:26:01 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -987,7 +1038,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753551647-pdzy",
-      "timestamp": "2026/11/27 12:25:51",
+      "timestamp": "Fri Nov 27 2026 12:25:51 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2634 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -996,7 +1047,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753540418-rpzx",
-      "timestamp": "2026/11/27 12:25:40",
+      "timestamp": "Fri Nov 27 2026 12:25:40 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《老子道德經》(書碼: 12006) 定價 NT$ 240、庫存 20",
@@ -1005,7 +1056,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753538447-py7s",
-      "timestamp": "2026/11/27 12:25:38",
+      "timestamp": "Fri Nov 27 2026 12:25:38 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2634 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1014,7 +1065,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753524927-q6wg",
-      "timestamp": "2026/11/27 12:25:24",
+      "timestamp": "Fri Nov 27 2026 12:25:24 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《京師大學堂》(書碼: 00692) 定價 NT$ 340、庫存 20",
@@ -1023,7 +1074,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753515209-d13n",
-      "timestamp": "2026/11/27 12:25:15",
+      "timestamp": "Fri Nov 27 2026 12:25:15 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《元代蒐奇錄》(書碼: 00690) 定價 NT$ 360、庫存 20",
@@ -1032,7 +1083,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1795753479150-54rr",
-      "timestamp": "2026/11/27 12:24:39",
+      "timestamp": "Fri Nov 27 2026 12:24:39 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2634 本，變更價格 103 本、庫存 1 本、新增 13 本",
@@ -9025,54 +9076,6 @@ window.STATIC_DATA = {
   ],
   "books": [
     {
-      "id": "12204",
-      "title": "詩經的管理思想",
-      "author": "張廣福著",
-      "year": "115年 平一",
-      "price": 420,
-      "isbn": "978-986-314-727-5",
-      "stock": 20,
-      "category": "中國古代管理叢書",
-      "isNew": true,
-      "isLast": false,
-      "cover": "",
-      "localCover": "",
-      "intro": "",
-      "心得": ""
-    },
-    {
-      "id": "12203",
-      "title": "先秦儒家管理思想",
-      "author": "張廣福著",
-      "year": "115年 平一",
-      "price": 240,
-      "isbn": "978-986-314-668-1",
-      "stock": 20,
-      "category": "中國古代管理叢書",
-      "isNew": true,
-      "isLast": false,
-      "cover": "",
-      "localCover": "",
-      "intro": "",
-      "心得": ""
-    },
-    {
-      "id": "12205",
-      "title": "兵家管理思想",
-      "author": "張廣福著",
-      "year": "115年 平一",
-      "price": 420,
-      "isbn": "978-986-314-777-0",
-      "stock": 20,
-      "category": "中國古代管理叢書",
-      "isNew": true,
-      "isLast": false,
-      "cover": "https://drive.google.com/file/d/1F9cEJd1ruTtgXyKZIWp_e5CgE1dkcg3T/view?usp=sharing",
-      "localCover": "",
-      "intro": "",
-      "心得": ""
-    },
-    {
       "id": "00001",
       "title": "中國圖書史略",
       "author": "昌彼得著",
@@ -11621,16 +11624,16 @@ window.STATIC_DATA = {
       "title": "唐代對西域之經營",
       "author": "包慧卿著",
       "year": "76年 平一",
-      "price": 250,
+      "price": 260,
       "isbn": "978-957-547-373-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00167.jpg",
+      "localCover": "assets/covers/00167.jpg",
       "intro": "本書《唐代對西域之經營》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
-      "localCover": "assets/covers/00167.jpg"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
     },
     {
       "id": "00168",
@@ -18005,16 +18008,16 @@ window.STATIC_DATA = {
       "title": "談詞：詞的理論及其格律（BOD）",
       "author": "李殿魁著",
       "year": "99年 平一",
-      "price": 200,
+      "price": 220,
       "isbn": "978-957-549-936-5",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00591.jpg",
+      "localCover": "assets/covers/00591.jpg",
       "intro": "本書《談詞：詞的理論及其格律（BOD）》由學者李殿魁所撰著，深入研析《談詞：詞的理論及其格律》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《談詞：詞的理論及其格律（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
-      "localCover": "assets/covers/00591.jpg"
+      "心得": "【學術導讀】《談詞：詞的理論及其格律（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
     },
     {
       "id": "00592",
@@ -19591,14 +19594,14 @@ window.STATIC_DATA = {
       "year": "105年 平一",
       "price": 360,
       "isbn": "978-986-314-325-3",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00690.jpg",
-      "localCover": "assets/covers/00690.jpg",
       "intro": "本書《元代蒐奇錄》由學者袁 冀所撰著，深入研析《元代蒐奇錄》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《元代蒐奇錄》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
+      "心得": "【學術導讀】《元代蒐奇錄》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
+      "localCover": "assets/covers/00690.jpg"
     },
     {
       "id": "00691",
@@ -19623,14 +19626,14 @@ window.STATIC_DATA = {
       "year": "105年 平一",
       "price": 340,
       "isbn": "978-986-314-337-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00692.jpg",
-      "localCover": "assets/covers/00692.jpg",
       "intro": "本書《京師大學堂》為清史與滿學權威學者莊吉發教授之精研專著。全書立足於第一手滿漢原始檔案文獻，針對清代政治制度、八旗社會結構、民族治理及邊疆經營進行深層考證。作者憑藉深厚之滿語解讀與史料辨析功力，訂正諸多傳世史料之訛誤，展現清史研究之立體全貌，為明清史學界公認之奠基力作。",
-      "心得": "【清史名家導讀】莊吉發教授治清史以精熟滿文原檔見稱。研讀本書，最能體會第一手民族檔案對重構歷史真相之關鍵力量。全書考訂縝密、條分縷析，使諸多清代決策內幕與邊疆經略脈絡豁然開朗，極具學術參考價值。"
+      "心得": "【清史名家導讀】莊吉發教授治清史以精熟滿文原檔見稱。研讀本書，最能體會第一手民族檔案對重構歷史真相之關鍵力量。全書考訂縝密、條分縷析，使諸多清代決策內幕與邊疆經略脈絡豁然開朗，極具學術參考價值。",
+      "localCover": "assets/covers/00692.jpg"
     },
     {
       "id": "00693",
@@ -29493,16 +29496,16 @@ window.STATIC_DATA = {
       "title": "謝冰瑩及其作品研究（BOD）",
       "author": "崔家瑜著",
       "year": "97年 平一",
-      "price": 240,
+      "price": 280,
       "isbn": "978-957-549-768-2",
-      "stock": "20",
+      "stock": 20,
       "category": "現代文學研究叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/08332.jpg",
+      "localCover": "assets/covers/08332.jpg",
       "intro": "本書《謝冰瑩及其作品研究（BOD）》由學者崔家瑜所撰著，深入研析《謝冰瑩及其作品研究》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《謝冰瑩及其作品研究（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
-      "localCover": "assets/covers/08332.jpg"
+      "心得": "【學術導讀】《謝冰瑩及其作品研究（BOD）》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
     },
     {
       "id": "08333",
@@ -37127,14 +37130,14 @@ window.STATIC_DATA = {
       "year": "68年 平一",
       "price": 240,
       "isbn": "978-957-547-005-0",
-      "stock": 20,
+      "stock": "20",
       "category": "哲學類",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/12006.jpg",
-      "localCover": "assets/covers/12006.jpg",
       "intro": "本書《老子道德經》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
+      "localCover": "assets/covers/12006.jpg"
     },
     {
       "id": "12007",
@@ -51009,6 +51012,21 @@ window.STATIC_DATA = {
       "localCover": "assets/covers/T9426.jpg"
     },
     {
+      "id": "12205",
+      "title": "兵家管理思想",
+      "author": "張廣福著",
+      "year": "115年 平一",
+      "price": 420,
+      "isbn": "978-986-314-777-0",
+      "stock": "20",
+      "category": "中國古代管理叢書",
+      "isNew": true,
+      "isLast": false,
+      "cover": "https://drive.google.com/file/d/1F9cEJd1ruTtgXyKZIWp_e5CgE1dkcg3T/view?usp=sharing",
+      "intro": "",
+      "心得": ""
+    },
+    {
       "id": "78363",
       "title": "台灣學者眼中的大陸百年文學",
       "author": "林黛嫚主編",
@@ -51201,6 +51219,36 @@ window.STATIC_DATA = {
       "isLast": false,
       "cover": "",
       "intro": "史料",
+      "心得": ""
+    },
+    {
+      "id": "12203",
+      "title": "先秦儒家管理思想",
+      "author": "張廣福著",
+      "year": "115年 平一",
+      "price": 240,
+      "isbn": "978-986-314-668-1",
+      "stock": "20",
+      "category": "中國古代管理叢書",
+      "isNew": true,
+      "isLast": false,
+      "cover": "",
+      "intro": "中國古代管理叢書",
+      "心得": ""
+    },
+    {
+      "id": "12204",
+      "title": "詩經的管理思想",
+      "author": "張廣福著",
+      "year": "115年 平一",
+      "price": 420,
+      "isbn": "978-986-314-727-5",
+      "stock": "20",
+      "category": "中國古代管理叢書",
+      "isNew": true,
+      "isLast": false,
+      "cover": "",
+      "intro": "中國古代管理叢書",
       "心得": ""
     }
   ]
