@@ -875,8 +875,62 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796099695922-tzh0",
+      "timestamp": "2026/12/01 12:34:55",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796099680498-pam2",
+      "timestamp": "2026/12/01 12:34:40",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《韓國詩話中有關杜甫及其作品之研究》(書碼: 00220) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796099334279-wbz3",
+      "timestamp": "2026/12/01 12:28:54",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796099322320-qv3u",
+      "timestamp": "2026/12/01 12:28:42",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《韓國詩話中有關杜甫及其作品之研究》(書碼: 00220) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796099284773-i56o",
+      "timestamp": "2026/12/01 12:28:04",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 112 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796043723731-o6vh",
+      "timestamp": "Mon Nov 30 2026 21:02:03 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796043701548-ilmj",
-      "timestamp": "2026/11/30 21:01:41",
+      "timestamp": "Mon Nov 30 2026 21:01:41 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 112 本、庫存 1 本、新增 16 本",
@@ -12607,16 +12661,16 @@ window.STATIC_DATA = {
       "title": "韓國詩話中有關杜甫及其作品之研究",
       "author": "金英蘭著",
       "year": "78年 平一",
-      "price": 420,
+      "price": 460,
       "isbn": "978-957-547-424-7",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "assets/covers/00220.jpg",
+      "cover": "https://drive.google.com/file/d/1OLrojHA_VbByZZCykvsCb3ex0y-nyrYx/view?usp=sharing",
+      "localCover": "assets/covers/00220.jpg",
       "intro": "本書《韓國詩話中有關杜甫及其作品之研究》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《韓國詩話中有關杜甫及其作品之研究》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《韓國詩話中有關杜甫及其作品之研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
-      "localCover": "assets/covers/00220.jpg"
+      "心得": "【詩學品讀】研讀《韓國詩話中有關杜甫及其作品之研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
     },
     {
       "id": "00221",
