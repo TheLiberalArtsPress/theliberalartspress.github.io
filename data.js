@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796196145811-2gz2",
+      "timestamp": "2026/12/02 15:22:25",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796196127803-lvvy",
+      "timestamp": "2026/12/02 15:22:07",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《杜甫文學遊歷：杜少陵傳》(書碼: 00366) 定價 NT$ 540、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796195139652-tncg",
+      "timestamp": "2026/12/02 15:05:39",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796195128787-4qux",
       "timestamp": "2026/12/02 15:05:28",
       "category": "書籍庫存",
@@ -14968,7 +14995,7 @@ window.STATIC_DATA = {
       "title": "杜甫文學遊歷：杜少陵傳",
       "author": "郭永榕著",
       "year": "85年 平一",
-      "price": 520,
+      "price": 540,
       "isbn": "978-957-549-023-2",
       "stock": 20,
       "category": "文史哲學集成",
