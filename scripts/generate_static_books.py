@@ -14,7 +14,7 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_JS_PATH = os.path.join(ROOT_DIR, "data.js")
 
 
-def load_books():
+def load_static_data():
     with open(DATA_JS_PATH, "r", encoding="utf-8") as f:
         raw = f.read().strip()
     prefix = "window.STATIC_DATA"
@@ -23,7 +23,7 @@ def load_books():
         raise ValueError("Unexpected data.js format")
     json_str = raw[idx + 1 :].lstrip()
     data, _ = json.JSONDecoder().raw_decode(json_str)
-    return data.get("books", [])
+    return data
 
 
 def sha1_8(text: str) -> str:
@@ -669,8 +669,20 @@ def write_urlset(filename: str, entries: list):
 
 
 def main():
-    books = load_books()
+    static_data = load_static_data()
+    books = static_data.get("books", [])
     today = date.today().isoformat()
+
+    # 同步重產 init_data.js（首頁秒開用精簡資料：設定、UI、輪播、精選、暢銷、前 20 本）
+    init_payload = {
+        "settings": static_data.get("settings", {}),
+        "ui": static_data.get("ui", {}),
+        "carousels": static_data.get("carousels", []),
+        "choices": static_data.get("choices", []),
+        "newArrivalsList": static_data.get("newArrivalsList", []),
+        "initialBooks": books[:20],
+    }
+    write_text("init_data.js", "window.INIT_DATA = " + json.dumps(init_payload, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
     cats = {}
     authors = {}
