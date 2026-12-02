@@ -28,17 +28,26 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate static book pages and sitemap
+      - name: Generate static book pages, init_data.js, and sitemaps
         run: python scripts/generate_static_books.py
 
       - name: Commit and push updated static pages
         run: |
-          if [ -n "$(git status --porcelain books/ categories/ authors/ catalog.html sitemap*.xml)" ]; then
+          if [ -n "$(git status --porcelain books/ categories/ authors/ catalog.html init_data.js sitemap*.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add books/ categories/ authors/ catalog.html sitemap*.xml
-            git commit -m "chore(seo): auto-regenerate static book pages and sitemap [skip ci]"
+            git add books/ categories/ authors/ catalog.html init_data.js sitemap*.xml
+            git commit -m "chore(seo): auto-regenerate static book pages, init_data.js, and sitemap [skip ci]"
             git push
           else
-            echo "No changes detected in books/, catalog.html, or sitemap.xml."
+            echo "No changes detected in books/, catalog.html, init_data.js, or sitemap*.xml."
           fi
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Notify Bing and Yahoo via IndexNow
+        continue-on-error: true
+        run: node submit_indexnow.js
