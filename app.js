@@ -1282,6 +1282,54 @@ function App() {
             pendingUrlAddRef.current = false;
             addToCart(found);
           }
+        } else if (targetQuery && !window.__lapenQuickFetching) {
+          // ⚡ 若完整 data.js 仍在載入，直接即時抓取輕量靜態頁 books/ID.html（~7KB），0.1秒秒開指定書籍
+          const rawId = String(targetQuery).trim().replace(/[\\/:*?"<>|]/g, '_');
+          const candidates = [rawId];
+          if (/^\d{1,4}$/.test(rawId)) candidates.push(rawId.padStart(5, '0'));
+          window.__lapenQuickFetching = rawId;
+          (async () => {
+            for (const cid of candidates) {
+              try {
+                const res = await fetch(`books/${encodeURIComponent(cid)}.html`);
+                if (!res.ok) continue;
+                const htmlTxt = await res.text();
+                const doc = new DOMParser().parseFromString(htmlTxt, 'text/html');
+                const ldEl = doc.querySelector('script[type="application/ld+json"]');
+                let ldBook = null;
+                if (ldEl) {
+                  const parsed = JSON.parse(ldEl.textContent || '{}');
+                  ldBook = Array.isArray(parsed['@graph']) ? parsed['@graph'].find(x => x['@type'] === 'Book') : parsed;
+                }
+                const titleTxt = (ldBook && ldBook.name) || (doc.querySelector('h1') && doc.querySelector('h1').textContent.trim()) || '';
+                if (!titleTxt) continue;
+                const metaVals = Array.from(doc.querySelectorAll('.meta-val')).map(el => el.textContent.trim());
+                const reviewEl = doc.querySelector('.review-box p');
+                const imgEl = doc.querySelector('.cover-frame img');
+                const localCov = imgEl ? imgEl.getAttribute('src').replace(/^\.\.\//, '') : `assets/covers/${cid}.webp`;
+                const quickBook = {
+                  id: cid,
+                  title: titleTxt,
+                  author: (ldBook && ldBook.author && ldBook.author.name) || '',
+                  year: metaVals[0] || '',
+                  price: Number((ldBook && ldBook.offers && ldBook.offers.price) || 0),
+                  isbn: (ldBook && ldBook.isbn) || '',
+                  stock: (ldBook && ldBook.offers && ldBook.offers.availability && ldBook.offers.availability.includes('OutOfStock')) ? '0' : '20',
+                  category: (ldBook && ldBook.genre) || '學術典籍',
+                  intro: (ldBook && ldBook.description) || '',
+                  '心得': reviewEl ? reviewEl.textContent.trim() : '',
+                  localCover: localCov,
+                  cover: localCov
+                };
+                setSelectedBookDetail(prev => prev && String(prev.id) === String(cid) ? prev : quickBook);
+                if (pendingUrlAddRef.current) {
+                  pendingUrlAddRef.current = false;
+                  addToCart(quickBook);
+                }
+                break;
+              } catch (err) {}
+            }
+          })();
         }
       }
       if (catParam) {
@@ -1329,7 +1377,9 @@ function App() {
         document.head.appendChild(script);
       }
       const cleanAuthor = String(selectedBookDetail.author || '').replace(/著|編|校|註|輯/g, '').trim();
-      const currentBookUrl = `${window.location.origin}${window.location.pathname}?book=${encodeURIComponent(selectedBookDetail.id || selectedBookDetail.title)}`;
+      const safeBookId = selectedBookDetail.id ? String(selectedBookDetail.id).trim().replace(/[\\/:*?"<>|]/g, '_') : '';
+      const canonicalBookUrl = safeBookId ? `https://theliberalartspress.github.io/books/${encodeURIComponent(safeBookId)}.html` : `${window.location.origin}${window.location.pathname}?book=${encodeURIComponent(selectedBookDetail.title || '')}`;
+      const currentBookUrl = canonicalBookUrl;
       const currentCatUrl = `${window.location.origin}${window.location.pathname}?category=${encodeURIComponent(selectedBookDetail.category || '')}`;
       
       const bookSchema = {
@@ -1525,7 +1575,7 @@ function App() {
             "url": "https://theliberalartspress.github.io/"
           }
         });
-      } else {
+      } else if (!pendingUrlBookRef.current) {
         document.title = '文史哲出版社官方網站｜1971年創立・文學歷史哲學專業學術出版';
         if (canonical) {
           canonical.href = 'https://theliberalartspress.github.io/';
