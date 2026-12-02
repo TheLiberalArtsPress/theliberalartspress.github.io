@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796202369459-4imp",
+      "timestamp": "2026/12/02 17:06:09",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796202358271-eqkf",
+      "timestamp": "2026/12/02 17:05:58",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《韓歐詩文比較研究》(書碼: 00215) 定價 NT$ 800、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796202072470-qwfd",
+      "timestamp": "2026/12/02 17:01:12",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796202046929-mopn",
       "timestamp": "2026/12/02 17:00:46",
       "category": "書籍庫存",
@@ -12806,16 +12833,16 @@ window.STATIC_DATA = {
       "title": "韓歐詩文比較研究",
       "author": "汪 淳著",
       "year": "78年 平一",
-      "price": 650,
+      "price": 800,
       "isbn": "978-957-547-419-5",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00215.jpg",
+      "localCover": "assets/covers/00215.jpg",
       "intro": "本書《韓歐詩文比較研究》由學者汪 淳所撰著，深入研析《韓歐詩文比較研究》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《韓歐詩文比較研究》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
-      "localCover": "assets/covers/00215.jpg"
+      "心得": "【學術導讀】《韓歐詩文比較研究》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
     },
     {
       "id": "00216",
