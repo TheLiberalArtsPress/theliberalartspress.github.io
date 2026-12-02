@@ -875,8 +875,44 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796185686748-gksz",
+      "timestamp": "2026/12/02 12:28:06",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796185671826-e6gy",
+      "timestamp": "2026/12/02 12:27:51",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《清代吏治探微（二）》(書碼: 00393) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796185663366-1ggm",
+      "timestamp": "2026/12/02 12:27:43",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 113 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796099707029-z8a0",
+      "timestamp": "Tue Dec 01 2026 12:35:07 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796099695922-tzh0",
-      "timestamp": "2026/12/01 12:34:55",
+      "timestamp": "Tue Dec 01 2026 12:34:55 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +921,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796099680498-pam2",
-      "timestamp": "2026/12/01 12:34:40",
+      "timestamp": "Tue Dec 01 2026 12:34:40 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《韓國詩話中有關杜甫及其作品之研究》(書碼: 00220) 定價 NT$ 460、庫存 20",
@@ -894,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796099334279-wbz3",
-      "timestamp": "2026/12/01 12:28:54",
+      "timestamp": "Tue Dec 01 2026 12:28:54 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -903,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796099322320-qv3u",
-      "timestamp": "2026/12/01 12:28:42",
+      "timestamp": "Tue Dec 01 2026 12:28:42 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《韓國詩話中有關杜甫及其作品之研究》(書碼: 00220) 定價 NT$ 460、庫存 20",
@@ -912,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796099284773-i56o",
-      "timestamp": "2026/12/01 12:28:04",
+      "timestamp": "Tue Dec 01 2026 12:28:04 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 112 本、庫存 1 本、新增 16 本",
@@ -12663,14 +12699,14 @@ window.STATIC_DATA = {
       "year": "78年 平一",
       "price": 460,
       "isbn": "978-957-547-424-7",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1OLrojHA_VbByZZCykvsCb3ex0y-nyrYx/view?usp=sharing",
-      "localCover": "assets/covers/00220.jpg",
       "intro": "本書《韓國詩話中有關杜甫及其作品之研究》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《韓國詩話中有關杜甫及其作品之研究》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《韓國詩話中有關杜甫及其作品之研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
+      "心得": "【詩學品讀】研讀《韓國詩話中有關杜甫及其作品之研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
+      "localCover": "assets/covers/00220.jpg"
     },
     {
       "id": "00221",
@@ -15253,16 +15289,16 @@ window.STATIC_DATA = {
       "title": "清代吏治探微（二）",
       "author": "唐瑞裕著",
       "year": "87年 平一",
-      "price": 300,
+      "price": 340,
       "isbn": "978-957-549-125-3",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00393.jpg",
+      "localCover": "assets/covers/00393.jpg",
       "intro": "本書《清代吏治探微（二）》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
-      "localCover": "assets/covers/00393.jpg"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
     },
     {
       "id": "00394",
