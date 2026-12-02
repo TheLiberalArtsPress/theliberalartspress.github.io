@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796223626787-t5l1",
+      "timestamp": "2026/12/02 23:00:26",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796223609004-92jq",
+      "timestamp": "2026/12/02 23:00:09",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《晏子春秋研究》(書碼: 00005) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796223441661-o790",
+      "timestamp": "2026/12/02 22:57:21",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796223429586-xq69",
       "timestamp": "2026/12/02 22:57:09",
       "category": "書籍庫存",
@@ -9783,7 +9810,7 @@ window.STATIC_DATA = {
       "title": "晏子春秋研究",
       "author": "王更生著",
       "year": "65年 平一",
-      "price": 320,
+      "price": 300,
       "isbn": "978-957-547-146-0",
       "stock": 20,
       "category": "文史哲學集成",
