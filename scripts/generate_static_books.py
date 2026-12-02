@@ -752,8 +752,8 @@ def main():
             f"<image:image><image:loc>{esc(img)}</image:loc><image:title>{title}</image:title></image:image></url>"
         )
 
-    write_urlset("sitemap-core.xml", core_entries)
-    sub_sitemaps = ["sitemap-core.xml"]
+    # Sitemap 只保留全館獨立書籍靜態頁 (/books/ID.html)
+    sub_sitemaps = []
     chunk_size = 900
     for idx, start in enumerate(range(0, len(book_entries), chunk_size), start=1):
         fname = f"sitemap-books-{idx}.xml"
