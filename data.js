@@ -875,8 +875,53 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796223429586-xq69",
+      "timestamp": "2026/12/02 22:57:09",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796223412148-r2zd",
+      "timestamp": "2026/12/02 22:56:52",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《晏子春秋研究》(書碼: 00005) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796223334110-c5cz",
+      "timestamp": "2026/12/02 22:55:34",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 128 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796221973622-xwwk",
+      "timestamp": "Wed Dec 02 2026 22:32:53 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 128 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796208820964-9q1b",
+      "timestamp": "Wed Dec 02 2026 18:53:40 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796208786039-zn70",
-      "timestamp": "2026/12/02 18:53:06",
+      "timestamp": "Wed Dec 02 2026 18:53:06 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796208774457-cok8",
-      "timestamp": "2026/12/02 18:52:54",
+      "timestamp": "Wed Dec 02 2026 18:52:54 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《清代中央司法審判制度》(書碼: 00252) 定價 NT$ 580、庫存 20",
@@ -894,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796208765166-3qgq",
-      "timestamp": "2026/12/02 18:52:45",
+      "timestamp": "Wed Dec 02 2026 18:52:45 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 127 本、庫存 1 本、新增 16 本",
@@ -9738,16 +9783,16 @@ window.STATIC_DATA = {
       "title": "晏子春秋研究",
       "author": "王更生著",
       "year": "65年 平一",
-      "price": 300,
+      "price": 320,
       "isbn": "978-957-547-146-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00005.jpg",
+      "localCover": "assets/covers/00005.jpg",
       "intro": "本書為王更生教授探究齊國名相晏嬰事跡及其遺著之學術力作。全書針對《晏子春秋》之成書年代、真偽考辨、思想體系及文學價值進行系統性梳理。作者考據詳實，將晏子克勤克儉、勇於諫諍的政治哲學與人格魅力，置於春秋戰國之交的社會背景下考察，剖析其融合儒、墨思想之獨特性，乃研讀先秦諸子散文與政治思想之重要典籍。",
-      "心得": "王更生先生以嚴謹的文獻學功底，為這部介於史傳與諸子間的奇書定標。其評述見解精闢，成功還原了晏子「節儉力行」的聖賢氣象。在「文史哲學集成」系列中，此作對釐清先秦學術源流貢獻卓越，是領略齊文化與論辯藝術的必讀佳構。",
-      "localCover": "assets/covers/00005.jpg"
+      "心得": "王更生先生以嚴謹的文獻學功底，為這部介於史傳與諸子間的奇書定標。其評述見解精闢，成功還原了晏子「節儉力行」的聖賢氣象。在「文史哲學集成」系列中，此作對釐清先秦學術源流貢獻卓越，是領略齊文化與論辯藝術的必讀佳構。"
     },
     {
       "id": "00006",
@@ -13548,14 +13593,14 @@ window.STATIC_DATA = {
       "year": "81年 平一",
       "price": 580,
       "isbn": "978-957-547-109-5",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00252.jpg",
-      "localCover": "assets/covers/00252.jpg",
       "intro": "本書《清代中央司法審判制度》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
+      "localCover": "assets/covers/00252.jpg"
     },
     {
       "id": "00253",
