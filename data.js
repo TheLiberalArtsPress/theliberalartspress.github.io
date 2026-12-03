@@ -875,6 +875,42 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796271791936-0062",
+      "timestamp": "2026/12/03 12:23:11",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796271774088-xre5",
+      "timestamp": "2026/12/03 12:22:54",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《論直接民主的邏輯演繹》(書碼: 57013) 定價 NT$ 480、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796271694152-r9jj",
+      "timestamp": "2026/12/03 12:21:34",
+      "category": "書籍庫存",
+      "action": "新增",
+      "details": "新增書籍《論直接民主的邏輯演繹》(書碼: 57013)，定價 NT$ 480",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796270873940-adrn",
+      "timestamp": "2026/12/03 12:07:53",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796270862627-6up8",
       "timestamp": "2026/12/03 12:07:42",
       "category": "書籍庫存",
@@ -9840,6 +9876,22 @@ window.STATIC_DATA = {
     }
   ],
   "books": [
+    {
+      "id": "57013",
+      "title": "論直接民主的邏輯演繹",
+      "author": "劉興岳 著",
+      "year": "115年 平一",
+      "price": 480,
+      "isbn": "978-986-314-779-4",
+      "stock": 20,
+      "category": "政治",
+      "isNew": true,
+      "isLast": false,
+      "cover": "https://drive.google.com/file/d/1XWjmkerlk6ku6NzRDVSFMvbDOV3oyI7F/view?usp=sharing",
+      "localCover": "",
+      "intro": "",
+      "心得": ""
+    },
     {
       "id": "00001",
       "title": "中國圖書史略",
