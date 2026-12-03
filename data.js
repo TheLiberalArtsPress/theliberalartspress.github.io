@@ -875,8 +875,44 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796268163189-aurb",
+      "timestamp": "2026/12/03 11:22:43",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796268147346-r8hq",
+      "timestamp": "2026/12/03 11:22:27",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《美國華工田園生涯》(書碼: 57006) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796268132473-tirr",
+      "timestamp": "2026/12/03 11:22:12",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 128 本、庫存 1 本、新增 16 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796223637309-rjv1",
+      "timestamp": "Wed Dec 02 2026 23:00:37 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796223626787-t5l1",
-      "timestamp": "2026/12/02 23:00:26",
+      "timestamp": "Wed Dec 02 2026 23:00:26 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +921,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796223609004-92jq",
-      "timestamp": "2026/12/02 23:00:09",
+      "timestamp": "Wed Dec 02 2026 23:00:09 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《晏子春秋研究》(書碼: 00005) 定價 NT$ 300、庫存 20",
@@ -894,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796223441661-o790",
-      "timestamp": "2026/12/02 22:57:21",
+      "timestamp": "Wed Dec 02 2026 22:57:21 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -903,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796223429586-xq69",
-      "timestamp": "2026/12/02 22:57:09",
+      "timestamp": "Wed Dec 02 2026 22:57:09 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2637 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -912,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796223412148-r2zd",
-      "timestamp": "2026/12/02 22:56:52",
+      "timestamp": "Wed Dec 02 2026 22:56:52 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《晏子春秋研究》(書碼: 00005) 定價 NT$ 320、庫存 20",
@@ -921,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796223334110-c5cz",
-      "timestamp": "2026/12/02 22:55:34",
+      "timestamp": "Wed Dec 02 2026 22:55:34 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2637 本，變更價格 128 本、庫存 1 本、新增 16 本",
@@ -9812,14 +9848,14 @@ window.STATIC_DATA = {
       "year": "65年 平一",
       "price": 300,
       "isbn": "978-957-547-146-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "assets/covers/00005.jpg",
-      "localCover": "assets/covers/00005.jpg",
       "intro": "本書為王更生教授探究齊國名相晏嬰事跡及其遺著之學術力作。全書針對《晏子春秋》之成書年代、真偽考辨、思想體系及文學價值進行系統性梳理。作者考據詳實，將晏子克勤克儉、勇於諫諍的政治哲學與人格魅力，置於春秋戰國之交的社會背景下考察，剖析其融合儒、墨思想之獨特性，乃研讀先秦諸子散文與政治思想之重要典籍。",
-      "心得": "王更生先生以嚴謹的文獻學功底，為這部介於史傳與諸子間的奇書定標。其評述見解精闢，成功還原了晏子「節儉力行」的聖賢氣象。在「文史哲學集成」系列中，此作對釐清先秦學術源流貢獻卓越，是領略齊文化與論辯藝術的必讀佳構。"
+      "心得": "王更生先生以嚴謹的文獻學功底，為這部介於史傳與諸子間的奇書定標。其評述見解精闢，成功還原了晏子「節儉力行」的聖賢氣象。在「文史哲學集成」系列中，此作對釐清先秦學術源流貢獻卓越，是領略齊文化與論辯藝術的必讀佳構。",
+      "localCover": "assets/covers/00005.jpg"
     },
     {
       "id": "00006",
@@ -39444,14 +39480,14 @@ window.STATIC_DATA = {
       "year": "83年 平一",
       "price": 320,
       "isbn": "978-957-547-840-7",
-      "stock": "20",
+      "stock": 20,
       "category": "政治",
       "isNew": false,
       "isLast": false,
-      "cover": "assets/covers/57006.jpg",
+      "cover": "https://drive.google.com/file/d/1TEPuL1kfiWGFlkOKdwr0BhG6hRWx4NKi/view?usp=sharing",
+      "localCover": "assets/covers/57006.jpg",
       "intro": "本書《美國華工田園生涯》由學者梁靜源所撰著，深入研析《美國華工田園生涯》之歷史文化背景、文獻版本與核心論旨。全書本諸實事求是之考據精神，博採經史典籍與近代學術成果，論證條理分明、分析深刻透徹，展現了嚴謹之治學功力與學術創見，為研讀該領域專題不可多得之參考著作。",
-      "心得": "【學術導讀】《美國華工田園生涯》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。",
-      "localCover": "assets/covers/57006.jpg"
+      "心得": "【學術導讀】《美國華工田園生涯》體例完備、考訂精詳。著者緊扣文獻實據，持論中肯平實，對相關歷史背景與學術爭議之解析尤具啟發性，極具研習與典藏價值。"
     },
     {
       "id": "57007",
