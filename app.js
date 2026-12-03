@@ -439,6 +439,18 @@ const formatImageUrl = (url, width = 800) => {
   return strUrl;
 };
 
+const getBookCoverSource = (book) => {
+  if (!book) return '';
+  const cover = book.cover ? String(book.cover).trim() : '';
+  const local = book.localCover ? String(book.localCover).trim() : '';
+  // 1. 若後台有填入新的外部網址 / Google Drive 分享連結 / Base64 上傳圖，優先使用 cover（覆蓋舊 localCover）
+  if (cover && (cover.startsWith('http://') || cover.startsWith('https://') || cover.startsWith('data:image') || cover.includes('drive.google.com') || (/^[a-zA-Z0-9_-]{25,}$/.test(cover) && !cover.includes('/')))) {
+    return cover;
+  }
+  // 2. 否則沿用本機高速封面圖 localCover，或次選 cover
+  return local || cover || '';
+};
+
 const getCarouselImgSrc = (car) => {
   if (!car) return typeof SVG_FALLBACK !== 'undefined' ? SVG_FALLBACK : (typeof SVG_COVER_FALLBACK !== 'undefined' ? SVG_COVER_FALLBACK : '');
   const img = car.image ? String(car.image).trim() : '';
@@ -958,7 +970,7 @@ function App() {
       next = wishlist.filter(x => String(x.id) !== bid);
       showMsg(`已從「我的收藏」移除《${book.title}》`);
     } else {
-      const coverSrc = book.localCover || book.cover || `assets/covers/${bid}.webp`;
+      const coverSrc = getBookCoverSource(book) || `assets/covers/${bid}.webp`;
       const item = {
         id: bid,
         title: book.title,
@@ -986,7 +998,7 @@ function App() {
     if (!selectedBookDetail || !selectedBookDetail.id) return;
     setRecentBooks(prev => {
       const bid = String(selectedBookDetail.id).trim();
-      const coverSrc = selectedBookDetail.localCover || selectedBookDetail.cover || `assets/covers/${bid}.webp`;
+      const coverSrc = getBookCoverSource(selectedBookDetail) || `assets/covers/${bid}.webp`;
       const item = {
         id: bid,
         title: selectedBookDetail.title,
@@ -1405,7 +1417,11 @@ function App() {
           "availability": (selectedBookDetail.stock > 0 || selectedBookDetail.stock === undefined) ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
           "url": currentBookUrl
         },
-        "image": selectedBookDetail.localCover ? `https://theliberalartspress.github.io/${selectedBookDetail.localCover}` : selectedBookDetail.cover,
+        "image": (() => {
+          const src = getBookCoverSource(selectedBookDetail);
+          if (!src) return '';
+          return src.startsWith('assets/') ? `https://theliberalartspress.github.io/${src}` : formatImageUrl(src, 1000);
+        })(),
         "description": getBookIntro(selectedBookDetail),
         "genre": selectedBookDetail.category || "學術文史",
         "isPartOf": {
@@ -1747,7 +1763,7 @@ function App() {
           ...cb,
           ...liveBook,
           price: liveBook.price !== undefined ? liveBook.price : cb.price,
-          cover: liveBook.localCover || liveBook.cover || cb.cover || cb.image
+          cover: getBookCoverSource(liveBook) || getBookCoverSource(cb) || cb.image
         };
       }
       return cb;
@@ -1825,7 +1841,7 @@ function App() {
     const designatedRaw = (newArrivalsList && newArrivalsList.length > 0) ? newArrivalsList : (choiceBooks && choiceBooks.length > 0 ? choiceBooks : []);
     const designatedBooks = designatedRaw.map(cb => {
       const live = books.find(b => (b.id && cb.id && String(b.id) === String(cb.id)) || (b.title && cb.title && b.title === cb.title));
-      return live ? { ...cb, ...live, round: cb.round || live.round || 1, cover: live.localCover || live.cover || cb.cover || cb.image } : { ...cb, round: cb.round || 1 };
+      return live ? { ...cb, ...live, round: cb.round || live.round || 1, cover: getBookCoverSource(live) || getBookCoverSource(cb) || cb.image } : { ...cb, round: cb.round || 1 };
     }).filter(Boolean);
 
     const pageSize = 8;
@@ -2812,7 +2828,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "h-full relative group-hover/card:scale-105 transition-transform duration-500 rounded overflow-hidden shadow-md"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(book.localCover || book.cover, 400),
+    src: formatImageUrl(getBookCoverSource(book), 400),
     loading: "lazy",
     decoding: "async",
     className: "h-full w-auto object-contain rounded",
@@ -2947,7 +2963,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "h-full relative group-hover:scale-105 transition-transform duration-500 rounded overflow-hidden shadow-md"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(book.localCover || book.cover, 400),
+    src: formatImageUrl(getBookCoverSource(book), 400),
     loading: "lazy",
     decoding: "async",
     className: "h-full w-auto object-contain rounded",
@@ -3901,7 +3917,7 @@ function App() {
   }, book.id || '-'), /*#__PURE__*/React.createElement("td", {
     className: "p-3 font-bold flex items-center gap-2.5"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(book.localCover || book.cover, 200),
+    src: formatImageUrl(getBookCoverSource(book), 200),
     loading: "lazy",
     decoding: "async",
     className: "w-8 h-10 object-cover rounded shadow-sm border bg-white",
@@ -3969,7 +3985,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "h-48 relative overflow-hidden p-3 flex justify-center items-center"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(book.localCover || book.cover, 400),
+    src: formatImageUrl(getBookCoverSource(book), 400),
     loading: "lazy",
     decoding: "async",
     className: "h-full w-auto object-contain rounded",
@@ -4063,7 +4079,7 @@ function App() {
     key: i.id,
     className: "flex gap-3 items-center glass-card p-3 rounded-xl relative"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(i.localCover || i.cover, 200),
+    src: formatImageUrl(getBookCoverSource(i), 200),
     alt: i.title,
     loading: "lazy",
     decoding: "async",
@@ -4497,7 +4513,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: `w-full ${isBookDetailFullscreen ? 'sm:w-60 h-80' : 'sm:w-44 h-60'} shrink-0 bg-[var(--bg-light)] rounded-2xl overflow-hidden p-2.5 border flex justify-center items-center shadow-inner transition-all`
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(selectedBookDetail.localCover || selectedBookDetail.cover, 1000),
+    src: formatImageUrl(getBookCoverSource(selectedBookDetail), 1000),
     alt: selectedBookDetail.title,
     loading: "lazy",
     decoding: "async",
@@ -4623,7 +4639,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "w-full h-24 bg-stone-100 rounded-lg overflow-hidden mb-1.5 flex items-center justify-center p-1 border border-stone-100"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(ab.localCover || ab.cover, 200),
+    src: formatImageUrl(getBookCoverSource(ab), 200),
     alt: ab.title,
     className: "w-full h-full object-contain group-hover:scale-105 transition"
   })), /*#__PURE__*/React.createElement("div", {
@@ -4664,7 +4680,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "w-full h-24 bg-stone-100 rounded-lg overflow-hidden mb-1.5 flex items-center justify-center p-1 border border-stone-100"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(rb.localCover || rb.cover, 200),
+    src: formatImageUrl(getBookCoverSource(rb), 200),
     alt: rb.title,
     className: "w-full h-full object-contain group-hover:scale-105 transition"
   })), /*#__PURE__*/React.createElement("div", {
