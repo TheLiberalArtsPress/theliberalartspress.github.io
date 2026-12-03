@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796268175183-kp35",
+      "timestamp": "2026/12/03 11:22:55",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796268163189-aurb",
       "timestamp": "2026/12/03 11:22:43",
       "category": "書籍庫存",
