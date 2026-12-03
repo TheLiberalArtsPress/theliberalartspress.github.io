@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://theliberalartspress.github.io/books/57013.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/57013.webp</image:loc><image:title>論直接民主的邏輯演繹</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/00001.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/00001.jpg</image:loc><image:title>中國圖書史略</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/00002.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/00002.jpg</image:loc><image:title>先秦諸子易說通考</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/00003.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/00003.jpg</image:loc><image:title>淮南論文三種</image:title></image:image></url>
@@ -901,4 +900,5 @@
   <url><loc>https://theliberalartspress.github.io/books/07089.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07089.jpg</image:loc><image:title>學林（平裝）</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/07090.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07090.jpg</image:loc><image:title>學林（精裝）</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/07091.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07091.jpg</image:loc><image:title>建築與小品</image:title></image:image></url>
+  <url><loc>https://theliberalartspress.github.io/books/07092.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07092.jpg</image:loc><image:title>人文與社會</image:title></image:image></url>
 </urlset>
