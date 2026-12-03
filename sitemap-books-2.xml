@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://theliberalartspress.github.io/books/07092.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07092.jpg</image:loc><image:title>人文與社會</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/07093.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07093.jpg</image:loc><image:title>新儒．新新儒</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/07094.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07094.jpg</image:loc><image:title>人文與社會（二）</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/07095.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/07095.jpg</image:loc><image:title>先嚴周公諱化鵬百年冥誕紀念遺文集</image:title></image:image></url>
@@ -900,5 +901,4 @@
   <url><loc>https://theliberalartspress.github.io/books/19903.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/19903.jpg</image:loc><image:title>太極氣功</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/19905.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/19905.jpg</image:loc><image:title>如何掌理方向</image:title></image:image></url>
   <url><loc>https://theliberalartspress.github.io/books/19906.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/19906.jpg</image:loc><image:title>太極拳十三勢揉手功</image:title></image:image></url>
-  <url><loc>https://theliberalartspress.github.io/books/19907.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://theliberalartspress.github.io/assets/covers/19907.jpg</image:loc><image:title>悅讀易經 易啟幸福</image:title></image:image></url>
 </urlset>
