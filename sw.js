@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lapen-cache-20261203_01';
+const CACHE_NAME = 'lapen-cache-20261203_02';
 const PRECACHE_URLS = [
   './',
   './manifest.json',
