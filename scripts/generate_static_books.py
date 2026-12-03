@@ -38,11 +38,42 @@ def clean_author_name(author: str) -> str:
     return s or str(author).strip()
 
 
+def normalize_drive_url(raw_url: str, width: int = 1000) -> str:
+    s = str(raw_url or "").strip()
+    if not s:
+        return ""
+    if s.startswith("data:image"):
+        return s
+    drive_id = None
+    if "drive.google.com" in s or "googleusercontent.com" in s:
+        m = (
+            re.search(r"/file/d/([a-zA-Z0-9_-]+)", s)
+            or re.search(r"/d/([a-zA-Z0-9_-]+)", s)
+            or re.search(r"[?&]id=([a-zA-Z0-9_-]+)", s)
+        )
+        if m:
+            drive_id = m.group(1)
+    elif re.match(r"^[a-zA-Z0-9_-]{25,}$", s) and "/" not in s:
+        drive_id = s
+    if drive_id:
+        return f"https://drive.google.com/thumbnail?id={drive_id}&sz=w{width}"
+    return s
+
+
 def cover_rel_path(book: dict) -> str:
     bid = str(book.get("id", "")).strip()
+    cover = str(book.get("cover", "")).strip()
     local = str(book.get("localCover", "")).strip()
+    if cover and (
+        cover.startswith(("http://", "https://", "data:image"))
+        or "drive.google.com" in cover
+        or (re.match(r"^[a-zA-Z0-9_-]{25,}$", cover) and "/" not in cover)
+    ):
+        return normalize_drive_url(cover)
     if local:
         return local.lstrip("/")
+    if cover:
+        return cover.lstrip("/")
     return f"assets/covers/{bid}.webp"
 
 
@@ -50,6 +81,8 @@ def cover_abs_url(book: dict) -> str:
     rel = cover_rel_path(book)
     if rel.startswith("http"):
         return rel
+    if rel.startswith("data:"):
+        return f"{BASE_URL}/og-image.jpg"
     return f"{BASE_URL}/{rel}"
 
 
@@ -89,7 +122,7 @@ def build_book_page(book: dict, cat_slug: str, author_slug: str, author_clean: s
     abs_cov = cover_abs_url(book)
     page_url = f"{BASE_URL}/books/{quote(safe_filename(bid))}.html"
     fallback_jpg = f"../assets/covers/{safe_filename(bid)}.jpg"
-    img_src = rel_cov if rel_cov.startswith("http") else f"../{rel_cov}"
+    img_src = rel_cov if rel_cov.startswith(("http", "data:")) else f"../{rel_cov}"
 
     desc_raw = f"《{title}》（{author_raw}）｜文史哲出版社・{cat}"
     if isbn:
@@ -390,7 +423,7 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
         bid = str(b.get("id", "")).strip()
         sf = quote(safe_filename(bid))
         rel_cov = cover_rel_path(b)
-        img_src = rel_cov if rel_cov.startswith("http") else f"../{rel_cov}"
+        img_src = rel_cov if rel_cov.startswith(("http", "data:")) else f"../{rel_cov}"
         fb = f"../assets/covers/{safe_filename(bid)}.jpg"
         cards.append(
             f'<a class="b-card" href="../books/{sf}.html">'
