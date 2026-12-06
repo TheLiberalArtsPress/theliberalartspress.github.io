@@ -3553,14 +3553,15 @@ function App() {
       try { localStorage.removeItem('lapen_wishlist'); } catch(e) {}
     },
     style: { background: 'none', border: 'none', color: '#8B261E', fontSize: '11.5px', fontWeight: 700, cursor: 'pointer' }
-  }, "清空"))))), /*#__PURE__*/React.createElement(MobaoCatMascot, null), /* 作者名家典藏館入口（位於墨寶貓正下方，與墨寶貓等大圓形圖標 + 左側典雅標籤牌） */ /*#__PURE__*/React.createElement("div", {
+  }, "清空"))))), /*#__PURE__*/React.createElement(MobaoCatMascot, null), /* 作者名家典藏館入口（位於墨寶貓正下方，與墨寶貓等大圓形圖標 + 左側典雅標籤牌，點開為內頁視窗並附關閉鈕） */ /*#__PURE__*/React.createElement("div", {
     className: "mobao-mascot-container group",
     style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }
-  }, /*#__PURE__*/React.createElement("a", {
-    href: "authors_showcase.html",
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_03', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
-    className: "pointer-events-none group-hover:pointer-events-auto opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200",
+    className: "pointer-events-none group-hover:pointer-events-auto opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 cursor-pointer",
     style: {
       position: 'absolute',
       right: '48px',
@@ -3570,7 +3571,6 @@ function App() {
       borderRadius: '14px',
       padding: '5px 12px',
       boxShadow: '0 6px 18px rgba(92,29,24,0.16)',
-      textDecoration: 'none',
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'flex-end',
@@ -3581,12 +3581,13 @@ function App() {
     style: { fontSize: '13px', fontWeight: 900, color: '#4A1F14', fontFamily: '"Noto Serif TC", serif', letterSpacing: '1px' }
   }, "作者名家"), /*#__PURE__*/React.createElement("span", {
     style: { fontSize: '10.5px', fontWeight: 600, color: '#8C5A2B' }
-  }, "進入名家典藏館 ›")), /*#__PURE__*/React.createElement("a", {
-    href: "authors_showcase.html",
+  }, "進入名家典藏館 ›")), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_03', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "mobao-cat-btn",
-    style: { display: 'block', overflow: 'hidden', borderRadius: '9999px' }
+    style: { display: 'block', overflow: 'hidden', borderRadius: '9999px', padding: 0, cursor: 'pointer' }
   }, /*#__PURE__*/React.createElement("img", {
     src: "assets/author_cat_avatar.png?v=20261206_02",
     alt: "作者名家典藏館",
