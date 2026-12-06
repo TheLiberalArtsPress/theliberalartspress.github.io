@@ -1138,7 +1138,16 @@ function App() {
       if (isContactOpen) { setIsContactOpen(false); return; }
     };
     window.addEventListener('keydown', onEsc);
-    return () => window.removeEventListener('keydown', onEsc);
+    const onIframeMsg = ev => {
+      if (ev && ev.data && ev.data.type === 'lapen-close-iframe') {
+        setIframeModal(prev => ({ ...prev, isOpen: false }));
+      }
+    };
+    window.addEventListener('message', onIframeMsg);
+    return () => {
+      window.removeEventListener('keydown', onEsc);
+      window.removeEventListener('message', onIframeMsg);
+    };
   }, [isReviewModalOpen, submittedDetail, selectedBookDetail, isRandomBooksOpen, isCartOpen, isSearchModalOpen, isAboutOpen, isPresidentOpen, isContactPageOpen, isMirrorModalOpen, iframeModal, isRecentOpen, isContactOpen]);
 
   useEffect(() => {
@@ -3578,7 +3587,7 @@ function App() {
     style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_03', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_05', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "pointer-events-none group-hover:pointer-events-auto opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 cursor-pointer",
@@ -3603,7 +3612,7 @@ function App() {
     style: { fontSize: '10.5px', fontWeight: 600, color: '#8C5A2B' }
   }, "進入名家典藏館 ›")), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_03', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_05', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "mobao-cat-btn",
@@ -4362,33 +4371,34 @@ function App() {
     name: "CheckCircle",
     size: 16
   }), isCheckingOut ? ui.cartCheckingOutBtn : ui.cartBtnCheckout))))), iframeModal.isOpen && /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 bg-black/60 backdrop-blur-md z-[150] flex justify-center items-center p-4 md:p-8",
+    className: "fixed inset-0 bg-black/65 backdrop-blur-md z-[220] flex justify-center items-center p-0 sm:p-4 md:p-8",
     onClick: () => setIframeModal(prev => ({
       ...prev,
       isOpen: false
     }))
   }, /*#__PURE__*/React.createElement("div", {
-    className: "glass-modal w-full max-w-5xl h-[85vh] rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in font-sans",
+    className: "glass-modal w-full max-w-5xl h-[100dvh] sm:h-[90vh] rounded-none sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in font-sans",
     onClick: e => e.stopPropagation()
   }, /*#__PURE__*/React.createElement("div", {
-    className: "p-3.5 border-b border-[var(--border-color)] flex justify-between items-center glass-dark text-white"
+    className: "px-3.5 pb-3 border-b border-[var(--border-color)] flex justify-between items-center gap-2 glass-dark text-white shrink-0 sticky top-0 z-20",
+    style: { paddingTop: 'max(14px, env(safe-area-inset-top, 14px))' }
   }, /*#__PURE__*/React.createElement("h2", {
-    className: "text-base font-bold font-serif tracking-wider"
+    className: "text-sm sm:text-base font-bold font-serif tracking-wider truncate"
   }, iframeModal.title), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => setIframeModal(prev => ({
       ...prev,
       isOpen: false
     })),
-    className: "bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-full text-xs font-bold transition flex items-center gap-1"
+    className: "bg-white/15 hover:bg-white/25 px-3.5 py-1.5 rounded-full text-xs font-bold transition flex items-center gap-1 shrink-0 border border-white/25"
   }, /*#__PURE__*/React.createElement(Icon, {
     name: "X",
     size: 14
   }), " \u95DC\u9589")), /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 w-full bg-white relative overflow-y-auto"
+    className: "flex-1 w-full bg-[#1A1411] relative overflow-hidden"
   }, iframeModal.url && /*#__PURE__*/React.createElement("iframe", {
     src: iframeModal.url,
-    className: "w-full h-full border-0 min-h-[550px]"
+    className: "w-full h-full border-0 block"
   })))), isPresidentOpen && /*#__PURE__*/React.createElement(PresidentModal, {
     onClose: () => setIsPresidentOpen(false),
     ui: ui,
