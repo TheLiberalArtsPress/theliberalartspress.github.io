@@ -875,8 +875,35 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796557037985-zx3h",
+      "timestamp": "2026/12/06 19:37:17",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796557017980-vh6v",
+      "timestamp": "2026/12/06 19:36:57",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 132 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796556619379-38vn",
+      "timestamp": "Sun Dec 06 2026 19:30:19 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796556540249-9urm",
-      "timestamp": "2026/12/06 19:29:00",
+      "timestamp": "Sun Dec 06 2026 19:29:00 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 132 本、庫存 1 本、新增 17 本",
@@ -9845,213 +9872,6 @@ window.STATIC_DATA = {
       "action": "新增",
       "details": "將《先秦諸子易說通考》加入新書上市【第 1 輪】",
       "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190716981-a6wp",
-      "timestamp": "Mon Aug 31 2026 23:38:36 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《達呼爾故事滿文手稿》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190702997-hq7k",
-      "timestamp": "Mon Aug 31 2026 23:38:22 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《中國古代公文書之流衍及範例》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190661411-e5od",
-      "timestamp": "Mon Aug 31 2026 23:37:41 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《我們家 短篇小說》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190660498-vdid",
-      "timestamp": "Mon Aug 31 2026 23:37:40 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《淮南論文三種》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190659863-w3kk",
-      "timestamp": "Mon Aug 31 2026 23:37:39 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《搜神後記研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190659403-fixb",
-      "timestamp": "Mon Aug 31 2026 23:37:39 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《演出的我》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190659024-9p3z",
-      "timestamp": "Mon Aug 31 2026 23:37:39 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《馬遠繪畫之研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190658715-bp7z",
-      "timestamp": "Mon Aug 31 2026 23:37:38 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《中國文字結構析論》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190658329-zvtj",
-      "timestamp": "Mon Aug 31 2026 23:37:38 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《清朝初期的八旗圈地（BOD）》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190657986-1hpr",
-      "timestamp": "Mon Aug 31 2026 23:37:37 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《杜甫生平及其詩學研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190657507-6xmv",
-      "timestamp": "Mon Aug 31 2026 23:37:37 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《重修增訂文心雕龍研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190656657-nyti",
-      "timestamp": "Mon Aug 31 2026 23:37:36 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《晏子春秋研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190225939-jcwc",
-      "timestamp": "2026/08/31 23:30:25",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 13 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149937549-4mb6",
-      "timestamp": "Mon Aug 31 2026 12:18:57 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149922895-aevj",
-      "timestamp": "Mon Aug 31 2026 12:18:42 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《古體應用文》(書碼: 80008) 定價 NT$ 320、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149441938-mvjz",
-      "timestamp": "Mon Aug 31 2026 12:10:41 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149423506-e9xn",
-      "timestamp": "Mon Aug 31 2026 12:10:23 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《莊子的幽默禪》(書碼: 12020) 定價 NT$ 380、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149136124-2scs",
-      "timestamp": "Mon Aug 31 2026 12:05:36 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149120003-yrj9",
-      "timestamp": "Mon Aug 31 2026 12:05:20 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《文心雕龍札記》(書碼: 84204) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149111902-lav6",
-      "timestamp": "Mon Aug 31 2026 12:05:11 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 2 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149108416-iipm",
-      "timestamp": "Mon Aug 31 2026 12:05:08 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 14 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788149101835-a3vr",
-      "timestamp": "Mon Aug 31 2026 12:05:01 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《文心雕龍札記》(書碼: 84204) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-INIT",
-      "timestamp": "2026/08/26 22:50:00",
-      "category": "系統設定",
-      "action": "系統初始化",
-      "details": "管理系統啟動，已加載 2,632 本全館書籍及網站地圖",
-      "operator": "系統核心",
       "syncStatus": "已保存"
     }
   ],
@@ -21507,7 +21327,7 @@ window.STATIC_DATA = {
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/01701.jpg",
       "intro": "明清鼎革的劇烈震盪，促使士人徹底反思宋明理學空談心性之弊，轉而倡導務實致用、博學求真的新學風。曾聖益撰寫本書，聚焦清初學壇的思想轉折，探析諸家如何從經史實學出發回應時代危機，勾勒出「崇實」與「經世」兩股精神如何匯流並形塑清代學術的早期面貌。",
       "心得": "清初思想史向來是明清文化轉型的關鍵樞紐。本書雖屬待出版新作，然從「崇實經世」的命題即可見作者直探時代精神核心的企圖，循著理學轉向考據與經世致用的軌跡，展開層層深切的義理對話。",
       "localCover": ""
@@ -22291,7 +22111,7 @@ window.STATIC_DATA = {
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/01750.jpg",
       "intro": "本書《中國詩學的越界思考》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《中國詩學的越界思考》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
       "心得": "【詩學品讀】研讀《中國詩學的越界思考》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
       "localCover": ""
@@ -22371,7 +22191,7 @@ window.STATIC_DATA = {
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/01755.jpg",
       "intro": "國際貿易動脈奔流於萬頃波濤之上，背後的營運布局與規範架構缺一不可。彭銘淵於民國一一三年出版的《航運策略與法律論叢》，編入「文史哲學集成」，彙整海運策略與海商法制專論，從產業實務與法理原則雙軌切入，梳理航運業在風險控管與跨國制度調適上的核心課題。",
       "心得": "航運向來是技術、資本與國際法交錯的場域，論述若偏廢一端便難免隔靴搔癢。這部論叢將經營思維納入法制視野之中，條理分明且貼近實務脈動，對海事法律與航運管理研究者皆具紮實的參考價值。",
       "localCover": ""
@@ -22451,7 +22271,7 @@ window.STATIC_DATA = {
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/01760.jpg",
       "intro": "心性修養與形軀安頓，在傳統思想裡向來一脈相通。胡倩茹撰著、列入「文史哲學集成」待刊的《存其心養其性：夢子養生論述探析》，以「存心養性」為樞紐，探問精神存養、氣質涵泳與生命調適之間的義理關聯，指出養生之道不僅關乎攝衛，更歸本於內在德性的圓融自得。",
       "心得": "現代人談養生多偏重生理保養，容易忽略心志安頓的根本意義。這部論著重拾「存心養性」的古典工夫視野，在生命哲學與修養論的交會處細加推敲，為身心失衡的當代處境提供了一帖澄明之思。",
       "localCover": ""
@@ -37491,7 +37311,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10476.jpg",
       "intro": "結合紀實影像與科幻詩思，陳福成在民國一一二年創作《神州邊陲荒蕪之島》，開創「相片詩集」的複合美學。作者將旅途或日常所攝的實景照片與超現實詩句並置，在地理邊陲與未來荒島的雙重隱喻下，探觸生態、文明孤寂與個體記憶的深層張力。",
       "心得": "影像定格了現實的荒寒，詩句則開啟了異想的維度，兩者碰撞出強烈的疏離感與詩意張力。這部跨媒介作品打破傳統詩集形式，帶領讀者在寫實與科幻的縫隙中重新凝視世界。",
       "localCover": ""
@@ -37523,7 +37343,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10478.jpg",
       "intro": "民國一一三年問世的《在北京《黃埔》雜誌反思》，紀錄陳福成閱讀並參與北京《黃埔》雜誌相關交流後的思辨歷程。作者從自身軍旅養成與長期觀察出發，就黃埔歷史詮釋、兩岸歷史記憶與當代時代課題提出個人省察，展現一位老兵對歷史定位的誠摯叩問。",
       "心得": "不迴避立場與時代的複雜性，字裡行間流露著歷史親歷者難得的冷靜與坦誠。透過文本與雜誌脈絡的往復辯證，促使讀者重新思考黃埔百年史在兩岸語境中的多重意義。",
       "localCover": ""
@@ -37539,7 +37359,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10479.jpg",
       "intro": "延續對黃埔百年記憶與北京《黃埔》雜誌的書寫脈絡，陳福成於民國一一三年以陸軍官校四十四期畢業五十週年為契機，彙編這部紀念回顧文集。書中重溫同窗半世紀的青春足跡與師友情分，並藉刊物交流的回望，串聯起跨海峽兩端共有的黃埔世代印記。",
       "心得": "半世紀的風雨淬鍊出厚重的情感重量，使這部紀念集超越單純的校慶紀錄。個人回憶與歷史刊物的交織，呈現出一代官校畢業生在時代變局中既念舊又關切世事的真摯情懷。",
       "localCover": ""
@@ -37555,7 +37375,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10480.jpg",
       "intro": "作為陳福成一一三年黃埔系列書寫的第三部力作，本書著眼於「春秋大業」的宏闊期許，聚焦北京《黃埔》雜誌所承載的歷史視野與當代文化圖景。作者梳理黃埔精神在和平交流與民族記憶中的延伸可能，寄託了世代軍人對歷史和解與遠大前程的深切願景。",
       "心得": "全書視野宏闊而情懷懇切，將軍人的家國志業轉化為文化與歷史層面的長遠期許。三部曲至此呼應成章，既見老輩黃埔人未改的赤誠，也留下供後人對話的當代歷史切片。",
       "localCover": ""
@@ -37571,7 +37391,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10481.jpg",
       "intro": "山林不只是地理高度，更是青春與歲月交會的舞台。陳福成於民國一一三年出版的這部紀實散文，細數與臺灣大學登山社同好並肩踏查山岳的長年歷程。書中描繪山徑風雲、營地夜話與山友扶持的點滴，為台灣山岳文化與社團情誼留下生動而真切的生命紀錄。",
       "心得": "字句間彷彿飄散著高山冷杉與營火的氣息，讀來格外暢快。作者以真摯筆調記錄登山人的汗水與默契，不只是一段社團記憶，更是一曲獻給台灣百岳與長存友情的動人山林之歌。",
       "localCover": ""
@@ -37587,7 +37407,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10482.jpg",
       "intro": "繼首集展開詩性與科幻的跨界探索後，陳福成於民國一一三年推出《晶英客棧續集》，持續拓展這場文類實驗的邊界。書中延續客棧作為異時空交會點的象徵意義，以更為自由跳躍的詩化敘事，推演科技文明、人性微光與宇宙漂泊的諸多寓言，深化前作的哲學餘韻。",
       "心得": "續作在語言節奏與想像跨度上顯得更加游刃有餘，詩意與科幻張力融為一體。它拒絕提供標準化的故事答案，而是邀請讀者在碎片與隱喻的閃爍間，自行拼湊出屬於當代的未來寓言。",
       "localCover": ""
@@ -37603,7 +37423,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10483.jpg",
       "intro": "由復興崗十四期第十一屆同學會於民國一一三年編印，本書忠實紀錄這群同窗步入暮年依然相聚不輟的活動點滴。以「老驥伏櫪」自勉，書中彙集聚會影像、感懷篇章與同袍往事，將昔日軍校同窗的青澀情誼，化為晚年相互照應、共話浮生的溫暖見證。",
       "心得": "歲月改變了容顏，卻沖不淡同窗數十載的默契與豪情。這不僅是一本內部活動實錄，更映照出特定世代軍校校友重情守諾的精神群像，翻閱之間滿是質樸而動人的生活溫度。",
       "localCover": ""
@@ -37619,7 +37439,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10484.jpg",
       "intro": "採中英雙語題名問世，林明理在民國一一三年的詩集《山的沉默》裡，以靜謐而澄澈的筆觸仰望山嵐、聆聽自然。詩人將生態關懷與內在靈修融入山岳意象之中，在無聲的岩石、霧氣與林木間探尋人與天地對話的可能，為當代自然書寫添上一頁沉靜詩篇。",
       "心得": "全集散發著難得的靜氣，不事喧嘩卻餘韻悠長。詩人善於捕捉山林沉默背後的龐大生命力，讓讀者在急促的現代步調中得以暫歇，隨著詩行重新學會傾聽萬物無言的教誨。",
       "localCover": ""
@@ -37683,7 +37503,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10488.jpg",
       "intro": "由孟樊等多位學者與詩評家共同執筆，本書彙編民國一一三年針對詩人綠蒂詩集《隱匿的黃昏》所舉辦之研討會論文。與會者從意象經營、時間意識、抒情美學及當代詩史位置等多元視角切入，展開深度對話，立體呈現《隱匿的黃昏》在當代華語詩壇的藝術高度。",
       "心得": "單一詩集能匯聚眾家學者展開多維度剖析，足見綠蒂詩藝的厚度。論文集既保有現代詩學的理論深度，亦不失對文本細部韻味的體貼，為當代詩歌批評留下紮實的交流典範。",
       "localCover": ""
@@ -37699,7 +37519,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10489.jpg",
       "intro": "橫跨大江南北的名山大川與人文勝跡，構成《中國百大絕美勝景》的壯麗畫卷。陳福成於民國一一三年完成此書，從自然奇觀到古蹟幽境，精選百處神州代表性風景加以描摹評點，並以「此生能到20處就值得」為引，為熱愛行旅的讀者提供一份兼具審美與實用感的紙上壯遊。",
       "心得": "讀之彷彿展開一幅綿延萬里的山水長卷，從雪域高原到江南水鄉各有風姿。作者不僅羅列地景之美，更流露出對歷史風土的深情仰望，字裡行間自有一股令人心嚮往之的旅遊豪情。",
       "localCover": ""
@@ -37715,7 +37535,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10490.jpg",
       "intro": "跳脫演義小說與民間神格化的光環，陳福成於民國一一三年回歸正史《三國志》的記載脈絡，重讀關羽一生的進退成敗。全書以「人生戰記」為視角，在史料與兵法情勢的對讀間，剖析關公的忠義抉擇、戰略處境與性格悲劇，帶領讀者貼近歷史現場中真實而立體的英雄形象。",
       "心得": "以史籍原典校正民間想像，使關羽從神壇走回有血有肉的戰場與政局之中。作者兼備軍旅背景與閱讀熱情，論人論戰皆有獨到切入點，讓古老的三國歷史讀出貼近現代人生的況味。",
       "localCover": ""
@@ -37731,7 +37551,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10491.jpg",
       "intro": "繼第六集《行腳留痕》之後，吳信義於民國一一三年推出「健群小品」第七集《八十人生》。作者站在八秩壽齡的從容視角，回眸漫長歲月裡的師友交遊、世事滄桑與晚年心境，文字簡淨沖淡，在瑣碎日常與時代印記之間，展現經歷歲月淘洗後的澄明與豁達。",
       "心得": "八十年人生沉澱成一紙平淡真味，讀來如見老者微笑敘舊，毫無暮氣卻多了一份透徹。小品雖短，卻處處是生活鍛鍊出的智慧結晶，予人在紛擾塵世中緩步前行的安定力量。",
       "localCover": ""
@@ -37779,7 +37599,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10494.jpg",
       "intro": "本書由陳福成於民國一一四年編著，為復興崗師友會暨水安隊志工聯誼會成立五週年留下一部完整的紀實專集。全書彙整五年來團體成立的初心、師友互助的溫馨紀錄，以及投入水域安全志工服務的奉獻足跡，展現退休同袍退而不休、回饋社會的公共情懷。",
       "心得": "將昔日軍校同袍的緊密情誼，延伸為守護社會的水上安全志業，這份轉化格外令人敬佩。專集文字樸實熱誠，忠實保存了五年來眾人無私付出的共同記憶，極具凝聚力與紀念價值。",
       "localCover": ""
@@ -37907,7 +37727,7 @@ window.STATIC_DATA = {
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/10502.jpg",
       "intro": "本書《我們一走過神州大地–六加四傳奇》深入探究中國古典小說與戲曲藝術之敘事結構、思想內涵及文體演變。著者從版本源流、人物塑造、情節母題及社會文化心態切入，系統考辨文本底本之流變與接受史，揭示古典敘事文學在明清市民社會中之生命力與哲理寄託，展現了深厚之文本解讀功力與宏闊之文學史視野。",
       "心得": "【學術導讀】本書對《我們一走過神州大地–六加四傳奇》之人物心理刻劃與敘事結構的解析極為透闢。著者善於從版本細節與社會文化史視角發掘文本隱喻，持論嚴謹且見解新穎，是古典小說與戲曲研究者之重要參考著作。",
       "localCover": ""
@@ -41651,7 +41471,7 @@ window.STATIC_DATA = {
       "category": "史料",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/65150.jpg",
       "intro": "民國一一一年出版的《太祖朝(十一)》，延續莊吉發先生對《滿文原檔》太祖朝卷帙的鍥而不捨。隨著編次推進，檔案愈見晚近太祖朝暮年的政局動向與權力遞嬗伏筆。譯者透過精密的轉寫與漢譯對照，引領讀者細讀字裡行間的政情微瀾，為太祖與太宗兩朝之交銜接脈絡。",
       "心得": "面對字跡漫漶或語序古奧的原始檔紙，莊吉發始終維持沉穩細膩的釋讀節奏。第十一冊既便於專題查考，也適合滿文學習者作為高階對讀教材，功力深厚。",
       "localCover": ""
@@ -42067,7 +41887,7 @@ window.STATIC_DATA = {
       "category": "戰爭史料叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/65061.jpg",
       "intro": "本書《特戰浮影五十年：傳奇老兵（Allen Jim）》深入探究中國古典小說與戲曲藝術之敘事結構、思想內涵及文體演變。著者從版本源流、人物塑造、情節母題及社會文化心態切入，系統考辨文本底本之流變與接受史，揭示古典敘事文學在明清市民社會中之生命力與哲理寄託，展現了深厚之文本解讀功力與宏闊之文學史視野。",
       "心得": "【學術導讀】本書對《特戰浮影五十年：傳奇老兵》之人物心理刻劃與敘事結構的解析極為透闢。著者善於從版本細節與社會文化史視角發掘文本隱喻，持論嚴謹且見解新穎，是古典小說與戲曲研究者之重要參考著作。",
       "localCover": ""
@@ -42083,7 +41903,7 @@ window.STATIC_DATA = {
       "category": "未分類",
       "isNew": false,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/auto-1787660966266-2012.jpg",
       "intro": "本筆書目目前於館藏編目系統中登錄為《未命名書籍》，著者姓名、出版年分與叢書類別等基本書誌資料尚待後續核查補登。有鑑於文史哲出版社自一九七一年創社以來累積大量學術專著與珍稀史料，此條目暫保留原始索引識別碼，作為館藏清點與檔案校補之待考記錄。",
       "心得": "因現有書誌欄位尚付闕如，目前未能就其具體論題與文本內容作實質評析。待日後調閱實體書影或比對總目清冊完成著錄後，再行補撰專文介紹，以維出版檔案之嚴謹與完整。",
       "localCover": ""
@@ -52138,7 +51958,7 @@ window.STATIC_DATA = {
       "category": "哲學類",
       "isNew": true,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/12027.jpg",
       "intro": "明末清初思想家顏元（號習齋）痛陳宋明理學空談心性之弊，力倡「實學」與「習行」，在中國哲學史上獨樹一幟。《理存事中‧時習致用：顏習齋哲學思想的展現與落實》由汪文祺撰著，緊扣「理在事中」與「習行致用」兩大核心命題，系統剖析顏習齋的哲學架構、教育主張及其經世實踐精神。",
       "心得": "在重視理論建構的中國哲學研究裡，顏習齋強調身體力行與實務效用的思想顯得格外鮮明。本書論證清晰、脈絡井然，將顏學的義理基礎與實踐面向緊密結合，有助於讀者重新認識清初實學思潮的現代價值。"
     },
@@ -52153,7 +51973,7 @@ window.STATIC_DATA = {
       "category": "傳記叢刊",
       "isNew": true,
       "isLast": false,
-      "cover": "",
+      "cover": "https://theliberalartspress.github.io/assets/covers/78825.jpg",
       "intro": "八十載寒暑，見證時代流轉與個人生命起伏。《八十憶往》為周希賢撰著的回憶錄，收錄於《傳記叢刊》。作者以平實誠摯的文字回首人生歷程中的家國記憶、求學工作與親友往事，將大時代的風雲變遷化為有血有肉的個人見證，為後人留下珍貴的民間記憶。",
       "心得": "個人回憶錄最動人之處，在於真誠而克制的敘述。《八十憶往》不事誇飾，卻在細瑣的生活片段裡折射出特定年代的社會風貌與人情溫度，既具家族傳承意義，也為研究近現代常民生活史提供第一手側寫。"
     },
