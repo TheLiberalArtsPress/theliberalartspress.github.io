@@ -12,9 +12,13 @@ require('./data.js');
 const books = window.STATIC_DATA.books || [];
 console.log('Total books available:', books.length);
 
-// 組裝 URL 列表 (首頁 + 總目錄 + 分類/作者索引 + 全館靜態書頁)
+// 組裝 URL 列表 (首頁 + 獨立資訊頁 + 總目錄 + 分類/作者索引 + 全館靜態書頁)
 const urlList = [
     `https://${HOST}/`,
+    `https://${HOST}/about.html`,
+    `https://${HOST}/president.html`,
+    `https://${HOST}/contact.html`,
+    `https://${HOST}/authors_showcase.html`,
     `https://${HOST}/catalog.html`,
     `https://${HOST}/categories/index.html`,
     `https://${HOST}/authors/index.html`

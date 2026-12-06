@@ -797,8 +797,19 @@ def main():
             f"<image:image><image:loc>{esc(img)}</image:loc><image:title>{title}</image:title></image:image></url>"
         )
 
-    # Sitemap 只保留全館獨立書籍靜態頁 (/books/ID.html)
-    sub_sitemaps = []
+    # 1) 核心獨立頁面 Sitemap（首頁、關於我們、關於社長、聯絡我們、作者典藏館、全館總目錄）
+    page_entries = [
+        f"  <url><loc>{BASE_URL}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
+        f"  <url><loc>{BASE_URL}/president.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
+        f"  <url><loc>{BASE_URL}/contact.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
+        f"  <url><loc>{BASE_URL}/authors_showcase.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>",
+        f"  <url><loc>{BASE_URL}/catalog.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>",
+    ]
+    write_urlset("sitemap-pages.xml", page_entries)
+
+    # 2) 全館獨立書籍靜態頁 (/books/ID.html)
+    sub_sitemaps = ["sitemap-pages.xml"]
     chunk_size = 900
     for idx, start in enumerate(range(0, len(book_entries), chunk_size), start=1):
         fname = f"sitemap-books-{idx}.xml"

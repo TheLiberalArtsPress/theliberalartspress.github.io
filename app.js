@@ -3065,7 +3065,27 @@ function App() {
   }, ui.footerStoryBtn, " ", /*#__PURE__*/React.createElement(Icon, {
     name: "ChevronRight",
     size: 14
-  }))), /*#__PURE__*/React.createElement("div", {
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-stone-300"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "about.html",
+    className: "hover:text-amber-300 underline decoration-white/25 underline-offset-4 transition"
+  }, "關於我們"), /*#__PURE__*/React.createElement("span", {
+    className: "opacity-40"
+  }, "·"), /*#__PURE__*/React.createElement("a", {
+    href: "president.html",
+    className: "hover:text-amber-300 underline decoration-white/25 underline-offset-4 transition"
+  }, "關於社長"), /*#__PURE__*/React.createElement("span", {
+    className: "opacity-40"
+  }, "·"), /*#__PURE__*/React.createElement("a", {
+    href: "contact.html",
+    className: "hover:text-amber-300 underline decoration-white/25 underline-offset-4 transition"
+  }, "聯絡我們"), /*#__PURE__*/React.createElement("span", {
+    className: "opacity-40"
+  }, "·"), /*#__PURE__*/React.createElement("a", {
+    href: "authors_showcase.html",
+    className: "hover:text-amber-300 underline decoration-white/25 underline-offset-4 transition"
+  }, "作者典藏館"))), /*#__PURE__*/React.createElement("div", {
     className: "md:col-span-5"
   }, /*#__PURE__*/React.createElement("h4", {
     className: "text-base font-bold text-white mb-4 border-b border-white/10 pb-2.5 flex items-center gap-2"
@@ -3857,8 +3877,13 @@ function App() {
   }, ui.aboutAuthorAcad), /*#__PURE__*/React.createElement("ul", {
     className: "list-disc list-inside pl-2 space-y-1"
   }, renderListFromLines(ui.aboutAuthorAcadItems, ['昌彼得《中國目錄學》', '嚴靈峰、高明、潘重規、林尹等學者著作'])))))), /*#__PURE__*/React.createElement("div", {
-    className: "mt-8 text-center"
-  }, /*#__PURE__*/React.createElement("button", {
+    className: "mt-8 flex flex-wrap justify-center gap-3"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "about.html",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "border border-[var(--border-color)] hover:border-[var(--primary-color)] px-5 py-2.5 rounded-full font-bold transition-colors text-sm inline-flex items-center gap-1.5"
+  }, "📄 開啟獨立頁面 ↗"), /*#__PURE__*/React.createElement("button", {
     type: "button",
     onClick: () => setIsAboutOpen(false),
     className: "bg-[var(--primary-color)] hover:bg-[var(--dark-color)] text-white px-7 py-2.5 rounded-full font-bold shadow transition-colors text-sm"
@@ -5224,11 +5249,17 @@ function PresidentModal({ onClose, ui, onCopy }) {
       ),
 
       e('div', { className: 'mt-8 flex flex-wrap justify-center gap-3' },
+        e('a', {
+          href: 'president.html',
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          className: 'border border-[var(--border-color)] hover:border-[var(--primary-color)] px-5 py-2.5 rounded-full font-bold transition-colors text-sm inline-flex items-center gap-1.5'
+        }, '📄 開啟獨立頁面 ↗'),
         e('button', {
           type: 'button',
           onClick: () => {
-            const url = `${window.location.origin}${window.location.pathname}?page=president`;
-            if (onCopy) onCopy('關於社長連結', url);
+            const url = `${window.location.origin}/president.html`;
+            if (onCopy) onCopy('關於社長獨立頁連結', url);
           },
           className: 'border border-[var(--border-color)] hover:border-[var(--primary-color)] px-6 py-2.5 rounded-full font-bold transition-colors text-sm'
         }, '🔗 複製本頁連結'),
@@ -5384,11 +5415,17 @@ function ContactModal({ onClose, ui, onCopy, onOpenCS }) {
       ),
 
       e('div', { className: 'mt-8 flex flex-wrap justify-center gap-3' },
+        e('a', {
+          href: 'contact.html',
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          className: 'border border-[var(--border-color)] hover:border-[var(--primary-color)] px-5 py-2.5 rounded-full font-bold transition-colors text-sm inline-flex items-center gap-1.5'
+        }, '📄 開啟獨立頁面 ↗'),
         e('button', {
           type: 'button',
           onClick: () => {
-            const url = `${window.location.origin}${window.location.pathname}?page=contact`;
-            if (onCopy) onCopy('聯繫我們連結', url);
+            const url = `${window.location.origin}/contact.html`;
+            if (onCopy) onCopy('聯絡我們獨立頁連結', url);
           },
           className: 'border border-[var(--border-color)] hover:border-[var(--primary-color)] px-6 py-2.5 rounded-full font-bold transition-colors text-sm'
         }, '🔗 複製本頁連結'),
