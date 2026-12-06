@@ -856,9 +856,14 @@ function App() {
     url: '',
     title: ''
   });
-  const [isAboutOpen, setIsAboutOpen] = useState(false);
-  const [isPresidentOpen, setIsPresidentOpen] = useState(false);
-  const [isContactPageOpen, setIsContactPageOpen] = useState(false);
+  const getInitialPageParam = () => {
+    try {
+      return (typeof window !== 'undefined') ? (new URLSearchParams(window.location.search).get('page') || '').trim().toLowerCase() : '';
+    } catch (_) { return ''; }
+  };
+  const [isAboutOpen, setIsAboutOpen] = useState(() => getInitialPageParam() === 'about');
+  const [isPresidentOpen, setIsPresidentOpen] = useState(() => getInitialPageParam() === 'president');
+  const [isContactPageOpen, setIsContactPageOpen] = useState(() => getInitialPageParam() === 'contact');
   const [isSearchModalOpen, setIsSearchModalOpen] = useState(false);
   const [isRandomBooksOpen, setIsRandomBooksOpen] = useState(false);
   const randomBooksScrollRef = useRef(null);
@@ -1153,7 +1158,10 @@ function App() {
   useEffect(() => {
     try {
       const url = new URL(window.location.href);
-      if (isPresidentOpen) {
+      if (isAboutOpen) {
+        url.searchParams.set('page', 'about');
+        window.history.replaceState({}, '', url.toString());
+      } else if (isPresidentOpen) {
         url.searchParams.set('page', 'president');
         window.history.replaceState({}, '', url.toString());
       } else if (isContactPageOpen) {
@@ -1164,7 +1172,7 @@ function App() {
         window.history.replaceState({}, '', url.toString());
       }
     } catch (_) {}
-  }, [isPresidentOpen, isContactPageOpen]);
+  }, [isAboutOpen, isPresidentOpen, isContactPageOpen]);
 
   // 🏮 護眼模式狀態（夜讀暖黃燭光模式）
   const [isEyeCare, setIsEyeCare] = useState(() => {
@@ -1267,8 +1275,9 @@ function App() {
       const targetQuery = urlParams.get('book') || urlParams.get('id') || pendingUrlBookRef.current;
       const catParam = urlParams.get('category');
       const searchParam = urlParams.get('search');
-      const pageParam = urlParams.get('page');
-      if (pageParam === 'president') setIsPresidentOpen(true);
+      const pageParam = (urlParams.get('page') || '').trim().toLowerCase();
+      if (pageParam === 'about') setIsAboutOpen(true);
+      else if (pageParam === 'president') setIsPresidentOpen(true);
       else if (pageParam === 'contact') setIsContactPageOpen(true);
       if (searchParam && searchParam.trim()) {
         const sq = searchParam.trim();
@@ -3887,7 +3896,17 @@ function App() {
     className: "list-disc list-inside pl-2 space-y-1"
   }, renderListFromLines(ui.aboutAuthorAcadItems, ['昌彼得《中國目錄學》', '嚴靈峰、高明、潘重規、林尹等學者著作'])))))), /*#__PURE__*/React.createElement("div", {
     className: "mt-8 flex flex-wrap justify-center gap-3"
-  }, /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => {
+      const url = `${window.location.origin}/?page=about`;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url);
+        showMsg('已複製關於我們連結！');
+      } catch (e) {}
+    },
+    className: "border border-[var(--border-color)] hover:border-[var(--primary-color)] px-6 py-2.5 rounded-full font-bold transition-colors text-sm"
+  }, "🔗 複製本頁連結"), /*#__PURE__*/React.createElement("a", {
     href: "about.html",
     target: "_blank",
     rel: "noopener noreferrer",
@@ -5268,8 +5287,8 @@ function PresidentModal({ onClose, ui, onCopy }) {
         e('button', {
           type: 'button',
           onClick: () => {
-            const url = `${window.location.origin}/president.html`;
-            if (onCopy) onCopy('關於社長獨立頁連結', url);
+            const url = `${window.location.origin}/?page=president`;
+            if (onCopy) onCopy('關於社長連結', url);
           },
           className: 'border border-[var(--border-color)] hover:border-[var(--primary-color)] px-6 py-2.5 rounded-full font-bold transition-colors text-sm'
         }, '🔗 複製本頁連結'),
@@ -5434,8 +5453,8 @@ function ContactModal({ onClose, ui, onCopy, onOpenCS }) {
         e('button', {
           type: 'button',
           onClick: () => {
-            const url = `${window.location.origin}/contact.html`;
-            if (onCopy) onCopy('聯絡我們獨立頁連結', url);
+            const url = `${window.location.origin}/?page=contact`;
+            if (onCopy) onCopy('聯繫我們連結', url);
           },
           className: 'border border-[var(--border-color)] hover:border-[var(--primary-color)] px-6 py-2.5 rounded-full font-bold transition-colors text-sm'
         }, '🔗 複製本頁連結'),
