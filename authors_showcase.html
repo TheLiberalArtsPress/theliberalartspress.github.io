@@ -212,29 +212,69 @@ body {
   flex-shrink: 0;
 }
 
-/* 浮動關閉鈕（手機 PWA / 獨立開啟 / 內頁捲動時始終可一鍵關閉） */
-.floating-close-btn {
-  position: fixed;
-  top: max(12px, env(safe-area-inset-top, 12px));
-  right: 14px;
-  z-index: 9990;
-  display: none;
+/* 頂部統一導覽列 UI（與官網其他分頁完全一致） */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(250, 246, 239, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #E5D9C8;
+}
+.site-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #2C221E;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 17px;
+  letter-spacing: 0.08em;
+  font-family: "Noto Serif TC", Georgia, serif;
+}
+.brand-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #8B261E, #8C5A2B);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 900;
+}
+.top-nav {
+  display: flex;
   align-items: center;
   gap: 6px;
-  padding: 8px 15px;
+  flex-wrap: wrap;
+}
+.top-nav a {
+  padding: 6px 13px;
   border-radius: 999px;
-  background: rgba(26, 20, 17, 0.88);
-  color: #FAF3E6;
-  border: 1.5px solid rgba(218, 185, 134, 0.65);
   font-size: 13px;
   font-weight: 700;
-  cursor: pointer;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-  transition: transform 0.18s, background 0.18s;
+  color: #3D3126;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
 }
-.floating-close-btn.visible { display: inline-flex; }
-.floating-close-btn:hover { background: #8B261E; border-color: #E7BC7C; transform: scale(1.03); }
+.top-nav a:hover { background: #F4EDE2; color: #8B261E; }
+.top-nav a.active { background: #8B261E; color: #fff; }
+html.theme-eyecare .site-header { background: rgba(24, 18, 15, 0.95); border-bottom-color: #3F3228; }
+html.theme-eyecare .brand-link, html.theme-eyecare .top-nav a { color: #E8DEC9; }
+html.theme-eyecare .top-nav a:hover { background: #2A211B; color: #E8C99B; }
+html.theme-eyecare .top-nav a.active { background: #8B261E; color: #FFF; }
 
 /* 浮動回到頂部 TOP 鈕 */
 .back-to-top-btn {
@@ -350,7 +390,7 @@ body {
   padding: 6px;
   text-align: center;
 }
-.rep-thumb img { width: 100%; aspect-ratio: 3/4.2; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 5px; }
+.rep-thumb img { width: 100%; height: 148px; aspect-ratio: 3/4.2; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 5px; }
 .rep-thumb .rt { font-size: 11.5px; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35; }
 .card-cta { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700; color: var(--emerald); padding-top: 10px; border-top: 1px dashed var(--border); }
 
@@ -573,7 +613,20 @@ html.theme-eyecare .ink-ripple {
 </style>
 </head>
 <body>
-<button type="button" id="floatingCloseBtn" class="floating-close-btn" aria-label="關閉並返回首頁">✕ 關閉</button>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="index.html" target="_top" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <nav class="top-nav" aria-label="主要導覽">
+      <a href="index.html" target="_top">官網首頁</a>
+      <a href="about.html" target="_top">關於我們</a>
+      <a href="president.html" target="_top">關於社長</a>
+      <a href="contact.html" target="_top">聯絡我們</a>
+      <a href="authors_showcase.html" class="active" aria-current="page">作者典藏館</a>
+      <a href="catalog.html" target="_top">全館總目錄</a>
+      <a href="categories/index.html" target="_top">書系總覽</a>
+    </nav>
+  </div>
+</header>
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部">
   <span class="top-arrow">▲</span>
   <span class="top-text">TOP</span>
@@ -806,30 +859,40 @@ function closeModal() { document.getElementById('authorModal').classList.remove(
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
 function renderTop2Card(a, rank) {
-  const thumbs = a.books.slice(0, 4).map(b => `<img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.display='none'">`).join('');
+  const thumbs = a.books.slice(0, 4).map(b => `
+    <div class="rep-thumb">
+      <img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.visibility='hidden'">
+      <div class="rt">${esc(b.title)}</div>
+    </div>
+  `).join('');
   return `
-    <div class="top2-card" onclick="openAuthor('${esc(a.name).replace(/'/g, "\\'")}')">
-      <div class="crown-badge">${rank === 1 ? '👑 全館頭號作者 No.1' : '👑 百冊傳奇 No.2'}</div>
-      <div class="t2-head">
-        <div><div class="t2-name">${esc(a.name)}</div><div class="t2-domain">${esc(a.domainGroup)}</div></div>
-        <div class="t2-count">${a.count}<span> 冊</span></div>
+    <div class="flagship-card" onclick="openAuthor('${esc(a.name).replace(/'/g, "\\'")}')">
+      <div class="flagship-top">
+        <div>
+          <div class="crown-badge">${rank === 1 ? '👑 全館頭號作者 No.1' : '👑 百冊傳奇 No.2'}</div>
+          <div class="flagship-name">${esc(a.name)}</div>
+          <div class="flagship-domain">${esc(a.domainGroup)}</div>
+        </div>
+        <div class="count-medal"><strong>${a.count}</strong><span>冊著作</span></div>
       </div>
-      <div class="t2-bio">${esc(a.bio)}</div>
-      <div class="t2-thumbs">${thumbs}</div>
+      <div class="flagship-bio">${esc(a.bio)}</div>
+      <div class="rep-covers">${thumbs}</div>
+      <div class="card-cta"><span>展開完整專屬書櫃（共 ${a.count} 冊）</span><span>檢視全部 ↗</span></div>
     </div>
   `;
 }
 
 function renderMasterCard(a) {
-  const reps = a.books.slice(0, 3).map(b => `《${esc(b.title)}》`).join('、');
+  const covers = a.books.slice(0, 4).map(b => `<img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.display='none'">`).join('');
   return `
     <div class="master-card" onclick="openAuthor('${esc(a.name).replace(/'/g, "\\'")}')">
-      <div class="mc-top">
-        <div><div class="mc-name">${esc(a.name)}</div><div class="mc-tag">${esc(a.topCat)}</div></div>
+      <div class="mc-head">
+        <div class="mc-name">${esc(a.name)}</div>
         <div class="mc-cnt">${a.count} 冊</div>
       </div>
+      <div class="mc-badge">${esc(a.topCat)} ・ ${esc(a.domainLabel)}</div>
       <div class="mc-bio">${esc(a.bio)}</div>
-      <div class="mc-books">代表作：${reps}</div>
+      <div class="mc-covers">${covers}<span class="mc-more">檢視書櫃 ›</span></div>
     </div>
   `;
 }
