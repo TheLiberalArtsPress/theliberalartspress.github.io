@@ -3596,7 +3596,7 @@ function App() {
     style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_05', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_07', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "pointer-events-none group-hover:pointer-events-auto opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 cursor-pointer",
@@ -3621,7 +3621,7 @@ function App() {
     style: { fontSize: '10.5px', fontWeight: 600, color: '#8C5A2B' }
   }, "進入名家典藏館 ›")), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_05', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_07', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "mobao-cat-btn",
@@ -4390,17 +4390,19 @@ function App() {
     name: "CheckCircle",
     size: 16
   }), isCheckingOut ? ui.cartCheckingOutBtn : ui.cartBtnCheckout))))), iframeModal.isOpen && /*#__PURE__*/React.createElement("div", {
-    className: "fixed inset-0 bg-black/65 backdrop-blur-md z-[220] flex justify-center items-center p-0 sm:p-4 md:p-8",
+    className: "fixed inset-0 bg-black/70 backdrop-blur-md z-[220] flex flex-col",
+    style: { position: 'fixed', inset: 0, width: '100vw', height: '100dvh', padding: 0, margin: 0 },
     onClick: () => setIframeModal(prev => ({
       ...prev,
       isOpen: false
     }))
   }, /*#__PURE__*/React.createElement("div", {
-    className: "glass-modal w-full max-w-5xl h-[100dvh] sm:h-[90vh] rounded-none sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in font-sans",
+    className: "glass-modal flex flex-col overflow-hidden animate-in font-sans",
+    style: { width: '100%', height: '100%', maxWidth: '100%', borderRadius: 0, display: 'flex', flexDirection: 'column' },
     onClick: e => e.stopPropagation()
   }, /*#__PURE__*/React.createElement("div", {
-    className: "px-3.5 pb-3 border-b border-[var(--border-color)] flex justify-between items-center gap-2 glass-dark text-white shrink-0 sticky top-0 z-20",
-    style: { paddingTop: 'max(14px, env(safe-area-inset-top, 14px))' }
+    className: "px-4 pb-3 border-b border-[var(--border-color)] flex justify-between items-center gap-2 glass-dark text-white shrink-0",
+    style: { paddingTop: 'max(14px, env(safe-area-inset-top, 14px))', flexShrink: 0 }
   }, /*#__PURE__*/React.createElement("h2", {
     className: "text-sm sm:text-base font-bold font-serif tracking-wider truncate"
   }, iframeModal.title), /*#__PURE__*/React.createElement("button", {
@@ -4414,10 +4416,11 @@ function App() {
     name: "X",
     size: 14
   }), " \u95DC\u9589")), /*#__PURE__*/React.createElement("div", {
-    className: "flex-1 w-full bg-[#1A1411] relative overflow-hidden"
+    className: "flex-1 w-full bg-[#FAF6EF] relative overflow-hidden",
+    style: { flex: '1 1 0%', minHeight: 0, width: '100%', height: '100%' }
   }, iframeModal.url && /*#__PURE__*/React.createElement("iframe", {
     src: iframeModal.url,
-    className: "w-full h-full border-0 block"
+    style: { width: '100%', height: '100%', border: 0, display: 'block' }
   })))), isPresidentOpen && /*#__PURE__*/React.createElement(PresidentModal, {
     onClose: () => setIsPresidentOpen(false),
     ui: ui,

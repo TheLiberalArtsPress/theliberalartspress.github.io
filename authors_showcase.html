@@ -34,110 +34,164 @@ body {
   background-attachment: fixed;
 }
 
-/* Hero Banner — 典雅深墨褐點陣＋古銅金漸層書法主標（對應官網首頁開頭視覺，零文字重疊） */
+/* 🖋️ 與官網一致的文史哲古典滑鼠游標＋點擊水墨漣漪特效 */
+@media (hover: hover) and (pointer: fine) {
+  html, body, div, p, span, h1, h2, h3, h4, h5, h6, li, ul, ol, header, nav, main, footer, section, article {
+    cursor: url('cursor_default.png?v=20261113_05') 1 0, auto !important;
+  }
+  a, button, select, summary, [role="button"], .master-card, .top2-card, .dir-card, .tab-btn, .f-pill, .mb-item, .floating-close-btn, .back-to-top-btn {
+    cursor: url('cursor_pointer.png?v=20261113_05') 4 0, pointer !important;
+  }
+  input[type="text"], input[type="search"], textarea {
+    cursor: text !important;
+  }
+}
+.ink-ripple {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99997;
+  width: 56px;
+  height: 56px;
+  transform: translate3d(-50%, -50%, 0) scale(0);
+  animation: inkRippleEffect 0.65s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+  background: radial-gradient(circle, rgba(140, 90, 43, 0.28) 0%, rgba(140, 90, 43, 0.08) 55%, transparent 75%);
+  border: 1px solid rgba(140, 90, 43, 0.35);
+}
+@keyframes inkRippleEffect {
+  0% { transform: translate3d(-50%, -50%, 0) scale(0.1); opacity: 0.95; }
+  60% { opacity: 0.55; }
+  100% { transform: translate3d(-50%, -50%, 0) scale(1); opacity: 0; }
+}
+
+/* Hero Banner — 晨曦山水貓咪涼亭無字淨版底圖 ＋ 官網點陣紋理 ＋ 滑鼠聚光燈與3D磁吸視差 */
 .hero-banner {
   position: relative;
   width: 100%;
-  min-height: 390px;
-  background-color: #1A1411;
-  background-image:
-    radial-gradient(ellipse 68% 58% at 50% 34%, rgba(176, 122, 62, 0.16) 0%, rgba(26, 20, 17, 0) 70%),
-    radial-gradient(rgba(218, 185, 134, 0.13) 1px, transparent 1px);
-  background-size: 100% 100%, 24px 24px;
+  min-height: 430px;
+  background-color: #F6EFE2;
+  background-image: url('assets/authors_hero_clean.jpg?v=20261206_07');
+  background-size: cover;
+  background-position: center;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: calc(48px + env(safe-area-inset-top, 0px)) 20px 52px;
+  padding: calc(48px + env(safe-area-inset-top, 0px)) 20px 64px;
   overflow: hidden;
-  border-bottom: 3px solid #B58746;
+  border-bottom: 3px solid #D4AF6A;
+  user-select: none;
 }
 .hero-veil {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(20, 15, 12, 0.25) 0%, rgba(20, 15, 12, 0.0) 50%, rgba(16, 12, 10, 0.55) 100%);
+  background:
+    radial-gradient(rgba(120, 78, 36, 0.16) 1px, transparent 1px),
+    radial-gradient(ellipse 58% 72% at 50% 46%, rgba(255, 251, 243, 0.56) 0%, rgba(255, 251, 243, 0.22) 58%, rgba(255, 251, 243, 0.0) 100%);
+  background-size: 22px 22px, 100% 100%;
   pointer-events: none;
+  z-index: 1;
+}
+.hero-spotlight {
+  pointer-events: none;
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(circle 320px at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(140, 90, 43, 0.20), rgba(212, 175, 106, 0.08) 45%, transparent 72%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+.hero-banner:hover .hero-spotlight {
+  opacity: 1;
 }
 .hero-inner {
   position: relative;
-  z-index: 2;
-  max-width: 860px;
+  z-index: 3;
+  max-width: 840px;
   width: 100%;
   text-align: center;
+  transition: transform 0.18s ease-out;
+  will-change: transform;
 }
 .hero-tag {
   display: inline-block;
   font-size: 12px;
-  letter-spacing: 2.2px;
-  color: #E6D3B3;
-  background: rgba(255, 248, 236, 0.04);
-  border: 1px solid rgba(214, 180, 124, 0.55);
-  padding: 5px 20px;
+  letter-spacing: 2.4px;
+  color: #6E471C;
+  background: rgba(255, 252, 245, 0.88);
+  border: 1.5px solid rgba(196, 152, 86, 0.85);
+  padding: 4px 18px;
   border-radius: 999px;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
   font-weight: 700;
+  box-shadow: 0 3px 10px rgba(140, 90, 43, 0.14);
+  transition: transform 0.25s ease-out;
 }
 .hero-inner h1 {
   font-family: "Noto Serif TC", Georgia, serif;
-  font-size: clamp(32px, 5.2vw, 54px);
+  font-size: clamp(32px, 4.8vw, 50px);
   font-weight: 900;
-  letter-spacing: 6px;
-  margin-bottom: 14px;
+  letter-spacing: 5px;
+  margin-bottom: 12px;
   line-height: 1.2;
-  background: linear-gradient(90deg, #5C3A1E 0%, #9E6C3A 22%, #D9A86A 50%, #9E6C3A 78%, #5C3A1E 100%);
+  background: linear-gradient(135deg, #4B1310 0%, #7B1E1A 35%, #B87A35 50%, #7B1E1A 65%, #4B1310 100%);
+  background-size: 200% auto;
+  background-position: 50% 50%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 2px 10px rgba(255, 250, 240, 0.92));
+  transition: background-position 0.2s ease-out, transform 0.2s ease-out;
 }
 .hero-inner p {
-  color: #EFE6D8;
-  max-width: 640px;
-  margin: 0 auto 26px;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 1.8;
-  opacity: 0.94;
+  color: #3D2B1F;
+  max-width: 620px;
+  margin: 0 auto 22px;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-shadow: 0 1px 8px rgba(255, 252, 245, 0.95);
+  transition: transform 0.25s ease-out;
 }
 .stats-row {
   display: grid;
   grid-template-columns: repeat(4, minmax(120px, 1fr));
   gap: 12px;
   max-width: 740px;
-  margin: 0 auto 24px;
+  margin: 0 auto 22px;
 }
 @media(max-width: 640px) { .stats-row { grid-template-columns: repeat(2, 1fr); } }
 .stat-pill {
-  background: rgba(255, 248, 236, 0.06);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(218, 185, 134, 0.30);
+  background: rgba(255, 252, 246, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid #DCC59A;
   border-radius: 16px;
-  padding: 11px 12px;
+  padding: 10px 12px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 6px 18px rgba(92, 58, 24, 0.14);
 }
-.stat-ico { font-size: 21px; }
+.stat-ico { font-size: 22px; }
 .stat-num {
   font-family: "Noto Serif TC", serif;
   font-size: 20px;
   font-weight: 900;
-  color: #E7BC7C;
+  color: #6F1D19;
   line-height: 1.15;
   text-align: left;
 }
-.stat-lbl { font-size: 11px; color: #D7C9B6; text-align: left; }
+.stat-lbl { font-size: 11px; color: #5C4735; text-align: left; font-weight: 600; }
 .hero-search {
-  max-width: 560px;
+  max-width: 550px;
   margin: 0 auto;
   display: flex;
   align-items: center;
-  background: rgba(255, 252, 246, 0.96);
-  border: 1.5px solid #C89B5E;
+  background: rgba(255, 254, 250, 0.95);
+  border: 2px solid #D4B57E;
   border-radius: 999px;
   padding: 5px 6px 5px 18px;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 10px 26px rgba(92, 58, 24, 0.18);
+  user-select: text;
 }
 .hero-search input {
   flex: 1;
@@ -152,10 +206,9 @@ body {
   height: 40px;
   border-radius: 50%;
   border: none;
-  background: #8B261E;
+  background: #7B1E1A;
   color: #FFF;
   font-size: 16px;
-  cursor: pointer;
   flex-shrink: 0;
 }
 
@@ -460,12 +513,13 @@ body {
   <span class="top-arrow">▲</span>
   <span class="top-text">TOP</span>
 </button>
-<header class="hero-banner">
+<header class="hero-banner" id="heroBanner">
   <div class="hero-veil"></div>
-  <div class="hero-inner">
-    <div class="hero-tag">EST. 1971 · 專業人文學術論著出版</div>
-    <h1>文史哲作者典藏館</h1>
-    <p>創立半世紀以來，匯聚兩岸與海外華文學界名師、詩人與文史作家，<br>從浩瀚書海發掘文獻，典藏千餘位學者的思想故園。</p>
+  <div class="hero-spotlight" id="heroSpotlight"></div>
+  <div class="hero-inner" id="heroInner">
+    <div class="hero-tag" id="heroTag">THE LIBERAL ARTS PRESS · SINCE 1971</div>
+    <h1 id="heroTitle">文史哲作者典藏館</h1>
+    <p id="heroSub">創立半世紀以來，匯聚兩岸與海外華文學界名師、詩人與文史作家，<br>從浩瀚書海發掘文獻，典藏千餘位學者的思想故園。</p>
     <div class="stats-row">
       <div class="stat-pill"><span class="stat-ico">📚</span><div><div class="stat-num" id="stAuthors">-</div><div class="stat-lbl">位收錄學者與作家</div></div></div>
       <div class="stat-pill"><span class="stat-ico">🪶</span><div><div class="stat-num" id="stBooks">-</div><div class="stat-lbl">冊全館典藏著作</div></div></div>
@@ -765,6 +819,53 @@ document.getElementById('globalSearch').addEventListener('input', e => {
   window.addEventListener('scroll', updateFloatingUI, { passive: true });
   window.addEventListener('resize', updateFloatingUI, { passive: true });
   updateFloatingUI();
+
+  /* 與官網首頁完全一致的 Hero 滑鼠聚光燈＋3D磁吸視差＋流光文字 */
+  const heroBanner = document.getElementById('heroBanner');
+  const heroSpotlight = document.getElementById('heroSpotlight');
+  const heroInner = document.getElementById('heroInner');
+  const heroTag = document.getElementById('heroTag');
+  const heroTitle = document.getElementById('heroTitle');
+  const heroSub = document.getElementById('heroSub');
+  if (heroBanner && heroInner) {
+    heroBanner.addEventListener('mousemove', function(e) {
+      const rect = heroBanner.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const nx = (x / rect.width) * 2 - 1;
+      const ny = (y / rect.height) * 2 - 1;
+      if (heroSpotlight) {
+        heroSpotlight.style.setProperty('--mouse-x', x + 'px');
+        heroSpotlight.style.setProperty('--mouse-y', y + 'px');
+      }
+      heroInner.style.transform = `perspective(1000px) rotateX(${(-ny * 5).toFixed(2)}deg) rotateY(${(nx * 7).toFixed(2)}deg) translateY(-2px)`;
+      if (heroTag) heroTag.style.transform = `translateX(${(nx * 6).toFixed(1)}px) translateY(${(ny * 4).toFixed(1)}px)`;
+      if (heroTitle) {
+        heroTitle.style.backgroundPosition = `${((nx + 1) * 50).toFixed(1)}% ${((ny + 1) * 50).toFixed(1)}%`;
+        heroTitle.style.transform = `translateX(${(nx * 10).toFixed(1)}px) translateY(${(ny * 6).toFixed(1)}px)`;
+      }
+      if (heroSub) heroSub.style.transform = `translateX(${(nx * -5).toFixed(1)}px) translateY(${(ny * -3).toFixed(1)}px)`;
+    });
+    heroBanner.addEventListener('mouseleave', function() {
+      heroInner.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      if (heroTag) heroTag.style.transform = 'none';
+      if (heroTitle) {
+        heroTitle.style.backgroundPosition = '50% 50%';
+        heroTitle.style.transform = 'none';
+      }
+      if (heroSub) heroSub.style.transform = 'none';
+    });
+  }
+
+  /* 與官網一致的點擊水墨漣漪特效 */
+  document.addEventListener('click', function(e) {
+    const r = document.createElement('span');
+    r.className = 'ink-ripple';
+    r.style.left = e.clientX + 'px';
+    r.style.top = e.clientY + 'px';
+    document.body.appendChild(r);
+    setTimeout(function() { r.remove(); }, 680);
+  }, { passive: true });
 })();
 </script>
 </body>

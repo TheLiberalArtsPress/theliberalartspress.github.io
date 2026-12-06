@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'lapen-cache-20261206_06';
+﻿const CACHE_NAME = 'lapen-cache-20261206_07';
 const PRECACHE_URLS = [
   './',
   './manifest.json',
@@ -7,7 +7,7 @@ const PRECACHE_URLS = [
   './assets/vendor/react.min.js',
   './assets/vendor/react-dom.min.js',
   './init_data.js?v=20261116_01',
-  './app.js?v=20261206_06'
+  './app.js?v=20261206_07'
 ];
 
 self.addEventListener('install', (event) => {
