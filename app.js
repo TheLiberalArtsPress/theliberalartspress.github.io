@@ -950,6 +950,8 @@ function App() {
     }
   });
   const [isRecentOpen, setIsRecentOpen] = useState(false);
+  const [isBookToolsOpen, setIsBookToolsOpen] = useState(false);
+  const [isNightToolsOpen, setIsNightToolsOpen] = useState(false);
   const [recentTab, setRecentTab] = useState('recent');
   const [wishlist, setWishlist] = useState(() => {
     try {
@@ -3551,20 +3553,94 @@ function App() {
       try { localStorage.removeItem('lapen_wishlist'); } catch(e) {}
     },
     style: { background: 'none', border: 'none', color: '#8B261E', fontSize: '11.5px', fontWeight: 700, cursor: 'pointer' }
-  }, "清空"))))), /*#__PURE__*/React.createElement(MobaoCatMascot, null), /*#__PURE__*/React.createElement("button", {
+  }, "清空"))))), /*#__PURE__*/React.createElement(MobaoCatMascot, null), /* 作者名家典藏館入口（位於墨寶貓正下方，與墨寶貓等大圓形圖標 + 左側典雅標籤牌） */ /*#__PURE__*/React.createElement("div", {
+    className: "mobao-mascot-container group",
+    style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "authors_showcase.html",
+    title: "作者名家・進入名家典藏館",
+    "aria-label": "作者名家・進入名家典藏館",
+    className: "pointer-events-none group-hover:pointer-events-auto opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200",
+    style: {
+      position: 'absolute',
+      right: '48px',
+      whiteSpace: 'nowrap',
+      background: 'linear-gradient(135deg, #FFFDF7, #F7ECD8)',
+      border: '1.5px solid #CFA55A',
+      borderRadius: '14px',
+      padding: '5px 12px',
+      boxShadow: '0 6px 18px rgba(92,29,24,0.16)',
+      textDecoration: 'none',
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'flex-end',
+      lineHeight: 1.25,
+      zIndex: 45
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: { fontSize: '13px', fontWeight: 900, color: '#4A1F14', fontFamily: '"Noto Serif TC", serif', letterSpacing: '1px' }
+  }, "作者名家"), /*#__PURE__*/React.createElement("span", {
+    style: { fontSize: '10.5px', fontWeight: 600, color: '#8C5A2B' }
+  }, "進入名家典藏館 ›")), /*#__PURE__*/React.createElement("a", {
+    href: "authors_showcase.html",
+    title: "作者名家・進入名家典藏館",
+    "aria-label": "作者名家・進入名家典藏館",
+    className: "mobao-cat-btn",
+    style: { display: 'block', overflow: 'hidden', borderRadius: '9999px' }
+  }, /*#__PURE__*/React.createElement("img", {
+    src: "assets/author_cat_avatar.png?v=20261206_02",
+    alt: "作者名家典藏館",
+    className: "w-full h-full object-cover select-none pointer-events-none transition-transform duration-200 group-hover:scale-105",
+    draggable: false
+  }))), /* 📖 喜愛項目／最近閱讀（橫向可收折：平常收著，點左側展開鈕即可橫向滑出 🔍 搜索） */ /*#__PURE__*/React.createElement("div", {
+    style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '6px' }
+  }, isBookToolsOpen && /*#__PURE__*/React.createElement("button", {
     type: "button",
     "aria-label": "快捷搜書 (Ctrl+K 或 /)",
-    onClick: openQuickSearch,
+    onClick: () => { openQuickSearch(); setIsBookToolsOpen(false); },
     title: "🔍 快捷搜書（快捷鍵：Ctrl+K 或 /）",
-    style: { width: '40px', height: '40px', borderRadius: '9999px', background: 'rgba(255,255,255,0.95)', color: '#3D3127', border: '1.5px solid #D8C7B4', boxShadow: '0 4px 12px rgba(0,0,0,0.14)', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }
+    style: {
+      width: '38px',
+      height: '38px',
+      borderRadius: '9999px',
+      background: 'rgba(255,255,255,0.96)',
+      color: '#3D3127',
+      border: '1.5px solid #D8C7B4',
+      boxShadow: '0 4px 12px rgba(0,0,0,0.14)',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      cursor: 'pointer'
+    }
   }, /*#__PURE__*/React.createElement(Icon, {
     name: "Search",
-    size: 17
+    size: 16
   })), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    "aria-label": "最近閱讀",
+    "aria-label": isBookToolsOpen ? "收合搜尋按鈕" : "展開搜尋按鈕",
+    onClick: () => setIsBookToolsOpen(v => !v),
+    title: isBookToolsOpen ? "收合搜尋" : "展開 🔍 搜尋",
+    style: {
+      width: '18px',
+      height: '28px',
+      borderRadius: '9999px',
+      background: isBookToolsOpen ? '#8C5A2B' : 'rgba(255,255,255,0.92)',
+      color: isBookToolsOpen ? '#FFFFFF' : '#8C5A2B',
+      border: '1px solid #D8C7B4',
+      boxShadow: '0 2px 6px rgba(0,0,0,0.12)',
+      fontSize: '12px',
+      fontWeight: 900,
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      cursor: 'pointer',
+      padding: 0
+    }
+  }, isBookToolsOpen ? "›" : "‹"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    "aria-label": "最近閱讀與喜愛收藏",
     onClick: () => { setIsRecentOpen(v => !v); setIsContactOpen(false); },
-    title: `📖 最近閱讀 (${recentBooks.length})`,
+    title: `📖 喜愛收藏與最近閱讀 (${recentBooks.length})`,
     style: {
       position: 'relative',
       width: '40px',
@@ -3599,20 +3675,22 @@ function App() {
       justifyContent: 'center',
       border: '1.5px solid #FFFFFF'
     }
-  }, recentBooks.length)), /*#__PURE__*/React.createElement("button", {
+  }, recentBooks.length))), /* 🌙 夜燈模式（橫向可收折：平常收著，點左側展開鈕即可橫向滑出 Aa 字體放大） */ /*#__PURE__*/React.createElement("div", {
+    style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '6px' }
+  }, isNightToolsOpen && /*#__PURE__*/React.createElement("button", {
     type: "button",
     "aria-label": isLargeFont ? "切換標準字體" : "放大網頁字體",
     onClick: toggleLargeFont,
     title: isLargeFont ? "Aa 目前為放大字體（點擊恢復標準）" : "Aa 放大閱讀字體（適合長輩與學者）",
     style: {
-      width: '40px',
-      height: '40px',
+      width: '38px',
+      height: '38px',
       borderRadius: '9999px',
-      background: isLargeFont ? '#D6974B' : 'rgba(255,255,255,0.95)',
+      background: isLargeFont ? '#D6974B' : 'rgba(255,255,255,0.96)',
       color: isLargeFont ? '#14110E' : '#3D3127',
       border: isLargeFont ? '2px solid #F5C27A' : '1.5px solid #D8C7B4',
       boxShadow: '0 4px 12px rgba(0,0,0,0.14)',
-      fontSize: '13px',
+      fontSize: '12.5px',
       fontWeight: 900,
       display: 'flex',
       alignItems: 'center',
@@ -3621,11 +3699,32 @@ function App() {
     }
   }, isLargeFont ? "A+" : "Aa"), /*#__PURE__*/React.createElement("button", {
     type: "button",
+    "aria-label": isNightToolsOpen ? "收合字體放大按鈕" : "展開字體放大按鈕",
+    onClick: () => setIsNightToolsOpen(v => !v),
+    title: isNightToolsOpen ? "收合字體放大" : "展開 Aa 字體放大",
+    style: {
+      width: '18px',
+      height: '28px',
+      borderRadius: '9999px',
+      background: isNightToolsOpen ? '#8C5A2B' : 'rgba(255,255,255,0.92)',
+      color: isNightToolsOpen ? '#FFFFFF' : '#8C5A2B',
+      border: '1px solid #D8C7B4',
+      boxShadow: '0 2px 6px rgba(0,0,0,0.12)',
+      fontSize: '12px',
+      fontWeight: 900,
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      cursor: 'pointer',
+      padding: 0
+    }
+  }, isNightToolsOpen ? "›" : "‹"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
     "aria-label": isEyeCare ? "關閉護眼模式" : "開啟護眼模式",
     onClick: toggleEyeCare,
     title: isEyeCare ? "☀️ 目前為夜讀護眼模式（點擊恢復日間素雅）" : "🌙 開啟夜讀護眼模式（低藍光・暖黃燭光）",
     className: `w-10 h-10 rounded-full shadow-lg flex items-center justify-center transition-all border self-end hover:scale-110 active:scale-95 text-base cursor-pointer ${isEyeCare ? 'bg-[#D6974B] text-[#14110E] border-[#F5C27A] shadow-[0_0_15px_rgba(214,151,75,0.5)] ring-2 ring-[#D6974B]/50' : 'bg-white/90 text-stone-700 hover:bg-stone-100 border-[var(--border-color)]'}`
-  }, isEyeCare ? "🏮" : "🌙"), showBackToTop && /*#__PURE__*/React.createElement("button", {
+  }, isEyeCare ? "🏮" : "🌙")), showBackToTop && /*#__PURE__*/React.createElement("button", {
     type: "button",
     "aria-label": "回到頁面頂端",
     onClick: () => window.scrollTo({
