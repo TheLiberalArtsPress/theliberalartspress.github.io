@@ -521,7 +521,8 @@ footer a{{color:#c7a477;text-decoration:none}}
 def build_index_page(kind: str, groups: list, total_books: int) -> str:
     is_cat = kind == "category"
     folder = "categories" if is_cat else "authors"
-    heading = f"📚 全館書系分類總覽（{len(groups)} 系列）" if is_cat else f"👤 學者作者名錄（{len(groups)} 位）"
+    heading = f"全館書系分類總覽" if is_cat else f"學者作者名錄"
+    sub = f"共 {len(groups)} 大經典書系・典藏 {total_books:,} 冊人文學術著作" if is_cat else f"匯聚 {len(groups):,} 位華文學界名師與文史作家・典藏 {total_books:,} 冊著作"
     title = f"全館書系分類總覽（共 {len(groups)} 系列）｜文史哲出版社" if is_cat else f"學者作者名錄（共 {len(groups)} 位）｜文史哲出版社"
     placeholder = "🔍 搜尋書系分類名稱…" if is_cat else "🔍 搜尋作者姓名…"
     cards = "".join(
@@ -532,39 +533,93 @@ def build_index_page(kind: str, groups: list, total_books: int) -> str:
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="文史哲出版社全館 {total_books} 冊學術典籍索引。">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="../mobao_avatar.png">
 <link rel="canonical" href="{BASE_URL}/{folder}/index.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
 <style>
 *{{box-sizing:border-box;margin:0;padding:0}}
-body{{min-height:100vh;background:radial-gradient(circle at top,#2a2119 0%,#120e0b 75%);color:#efe7dc;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif;padding:24px 16px}}
-.wrap{{max-width:980px;margin:0 auto}}
-.head{{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:20px;padding:16px 20px;background:#1c1713;border:1px solid #352b22;border-radius:14px}}
-h1{{font-family:"Noto Serif TC",Georgia,serif;font-size:22px;color:#f7f1e8}}
-.links a{{color:#e09f4c;text-decoration:none;font-size:13.5px;margin-left:14px}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}}
-.c-card{{display:flex;justify-content:space-between;align-items:center;background:#1c1713;border:1px solid #352b22;border-radius:10px;padding:14px 16px;text-decoration:none;color:#efe7dc}}
-.c-card:hover{{border-color:#e09f4c;color:#f6c987}}
-.c-name{{font-weight:600;font-size:14px}}
-.c-cnt{{font-size:12px;color:#e09f4c;background:#2a2119;padding:2px 8px;border-radius:999px;white-space:nowrap}}
-.idx-bar{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#1c1713;border:1px solid #352b22;border-radius:12px;padding:10px 14px;margin-bottom:16px}}
-.idx-input{{flex:1;min-width:220px;max-width:420px;background:#14100d;color:#efe7dc;border:1px solid #3d3127;border-radius:8px;padding:8px 12px;font-size:13.5px;outline:none}}
-.idx-input:focus{{border-color:#e09f4c}}
-.idx-cnt{{font-size:12.5px;color:#b7aa9b}}
+body{{min-height:100vh;background:#FAF6EF;color:#2D241E;font-family:"Noto Sans TC",-apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif;line-height:1.65}}
+@media (hover: hover) and (pointer: fine){{
+  html,body,div,p,span,h1,h2,h3,h4,li,ul,ol,header,nav,main,footer,section,article{{cursor:url('../cursor_default.png?v=20261113_05') 1 0,auto !important}}
+  a,button,select,[role="button"],.c-card,.top-nav a,.back-to-top-btn{{cursor:url('../cursor_pointer.png?v=20261113_05') 4 0,pointer !important}}
+  input[type="text"],input[type="search"],textarea{{cursor:text !important}}
+}}
+.ink-ripple{{position:fixed;border-radius:50%;pointer-events:none;z-index:99997;width:56px;height:56px;transform:translate3d(-50%,-50%,0) scale(0);animation:inkRippleEffect .65s cubic-bezier(.1,.8,.3,1) forwards;background:radial-gradient(circle,rgba(140,90,43,.28) 0%,rgba(140,90,43,.08) 55%,transparent 75%);border:1px solid rgba(140,90,43,.35)}}
+@keyframes inkRippleEffect{{0%{{transform:translate3d(-50%,-50%,0) scale(.1);opacity:.95}}60%{{opacity:.55}}100%{{transform:translate3d(-50%,-50%,0) scale(1);opacity:0}}}}
+.site-header{{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid #E5D9C8}}
+.header-inner{{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}}
+.brand-link{{display:inline-flex;align-items:center;gap:9px;color:#2C221E;text-decoration:none;font-weight:900;font-size:17px;letter-spacing:.08em;font-family:"Noto Serif TC",Georgia,serif}}
+.brand-badge{{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#8B261E,#8C5A2B);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:900}}
+.top-nav{{display:flex;align-items:center;gap:6px;flex-wrap:wrap}}
+.top-nav a{{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;color:#3D3126;text-decoration:none;transition:background .2s,color .2s}}
+.top-nav a:hover{{background:#F4EDE2;color:#8B261E}}
+.top-nav a.active{{background:#8B261E;color:#fff}}
+.hero{{position:relative;width:100%;min-height:330px;background:#F6EFE2 url('../assets/authors_hero_clean.jpg?v=20261206_07') center/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:44px 20px 58px;text-align:center;border-bottom:3px solid #D4AF6A;overflow:hidden;user-select:none}}
+.hero-veil{{position:absolute;inset:0;background:radial-gradient(rgba(120,78,36,.16) 1px,transparent 1px),radial-gradient(ellipse 58% 72% at 50% 46%,rgba(255,251,243,.58) 0%,rgba(255,251,243,.22) 58%,rgba(255,251,243,0) 100%);background-size:22px 22px,100% 100%;pointer-events:none;z-index:1}}
+.hero-spotlight{{pointer-events:none;position:absolute;inset:-20px;background:radial-gradient(circle 320px at var(--mouse-x,50%) var(--mouse-y,50%),rgba(140,90,43,.20),rgba(212,175,106,.08) 45%,transparent 72%);opacity:0;transition:opacity .3s ease;z-index:2}}
+.hero:hover .hero-spotlight{{opacity:1}}
+.hero-inner{{position:relative;z-index:3;max-width:820px;margin:0 auto;transition:transform .18s ease-out;will-change:transform}}
+.hero-kicker{{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2.4px;color:#6E471C;background:rgba(255,252,245,.88);border:1.5px solid rgba(196,152,86,.85);padding:4px 18px;border-radius:999px;margin-bottom:14px;box-shadow:0 3px 10px rgba(140,90,43,.14);transition:transform .25s ease-out}}
+.hero h1{{font-family:"Noto Serif TC",Georgia,serif;font-size:clamp(30px,4.5vw,46px);font-weight:900;letter-spacing:5px;line-height:1.22;margin-bottom:10px;background:linear-gradient(135deg,#4B1310 0%,#7B1E1A 35%,#B87A35 50%,#7B1E1A 65%,#4B1310 100%);background-size:200% auto;background-position:50% 50%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 10px rgba(255,250,240,.92));transition:background-position .2s ease-out,transform .2s ease-out}}
+.hero-sub{{font-size:14.5px;font-weight:600;color:#3D2B1F;text-shadow:0 1px 8px rgba(255,252,245,.95);transition:transform .25s ease-out}}
+.wrap{{max-width:1060px;margin:28px auto 64px;padding:0 18px}}
+.idx-bar{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #E5D9C8;border-radius:14px;padding:12px 16px;margin-bottom:18px;box-shadow:0 4px 14px rgba(44,34,30,.05)}}
+.idx-input{{flex:1;min-width:220px;max-width:440px;background:#FAF6EF;color:#2D241E;border:1.5px solid #DCCBB5;border-radius:999px;padding:9px 16px;font-size:14px;outline:none}}
+.idx-input:focus{{border-color:#8C5A2B;background:#fff}}
+.idx-cnt{{font-size:13px;color:#6E5F53;font-weight:600}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}}
+.c-card{{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #E5D9C8;border-radius:12px;padding:14px 16px;text-decoration:none;color:#2D241E;box-shadow:0 3px 10px rgba(44,34,30,.04);transition:transform .18s,border-color .18s,box-shadow .18s}}
+.c-card:hover{{transform:translateY(-2px);border-color:#8C5A2B;color:#8B261E;box-shadow:0 8px 20px rgba(140,90,43,.12)}}
+.c-name{{font-weight:700;font-size:14.5px}}
+.c-cnt{{font-size:12px;font-weight:700;color:#8B261E;background:#F4EDE2;padding:3px 10px;border-radius:999px;white-space:nowrap}}
+.site-footer{{background:#1A1412;color:#D6CBC0;padding:24px 18px;font-size:13px;text-align:center}}
+.site-footer a{{color:#E8C99B;text-decoration:none;margin:0 6px}}
+.site-footer a:hover{{text-decoration:underline}}
+.back-to-top-btn{{position:fixed;right:16px;bottom:max(20px,env(safe-area-inset-bottom,20px));z-index:9990;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#C48E4D,#8C5A2B);color:#FFFDF8;border:2px solid #EAD1A3;box-shadow:0 8px 22px rgba(44,28,14,.32);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .22s ease,transform .22s ease,background .18s}}
+.back-to-top-btn.show{{opacity:1;pointer-events:auto;transform:translateY(0)}}
+.back-to-top-btn:hover{{background:linear-gradient(135deg,#8B261E,#6B1B15);transform:translateY(-2px)}}
+.back-to-top-btn .top-arrow{{font-size:12px;font-weight:900}}
+.back-to-top-btn .top-text{{font-size:9.5px;font-weight:900;letter-spacing:.8px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="head">
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <nav class="top-nav">
+      <a href="../index.html">官網首頁</a>
+      <a href="../about.html">關於我們</a>
+      <a href="../president.html">關於社長</a>
+      <a href="../contact.html">聯絡我們</a>
+      <a href="../authors_showcase.html">作者典藏館</a>
+      <a href="../catalog.html">全館總目錄</a>
+      <a href="index.html" class="active">{"書系總覽" if is_cat else "作者名錄"}</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="hero-veil"></div>
+  <div class="hero-spotlight"></div>
+  <div class="hero-inner">
+    <div class="hero-kicker">THE LIBERAL ARTS PRESS · SINCE 1971</div>
     <h1>{esc(heading)}</h1>
-    <div class="links"><a href="../catalog.html">全館書目總表</a><a href="../index.html">返回首頁</a></div>
-  </header>
+    <p class="hero-sub">{esc(sub)}</p>
+  </div>
+</section>
+<div class="wrap">
   <div class="idx-bar"><input type="search" id="idxSearch" class="idx-input" placeholder="{esc(placeholder)}"><span id="idxCount" class="idx-cnt"></span></div>
   <main class="grid">{cards}</main>
 </div>
+<button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
+<footer class="site-footer">
+  文史哲出版社有限公司（1971年創立）｜
+  <a href="../index.html">官網首頁</a> · <a href="../about.html">關於我們</a> · <a href="../president.html">關於社長</a> · <a href="../contact.html">聯絡我們</a> · <a href="../catalog.html">全館書目</a>
+</footer>
 <script>
 (function(){{
   var inp=document.getElementById('idxSearch'),cnt=document.getElementById('idxCount');
@@ -582,6 +637,34 @@ h1{{font-family:"Noto Serif TC",Georgia,serif;font-size:22px;color:#f7f1e8}}
   }}
   if(inp)inp.addEventListener('input',run);
   run();
+  var hero=document.querySelector('.hero'),spot=document.querySelector('.hero-spotlight'),inner=document.querySelector('.hero-inner'),kicker=document.querySelector('.hero-kicker'),h1=hero?hero.querySelector('h1'):null,sub=document.querySelector('.hero-sub');
+  if(hero&&inner){{
+    hero.addEventListener('mousemove',function(e){{
+      var r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,nx=(x/r.width)*2-1,ny=(y/r.height)*2-1;
+      if(spot){{spot.style.setProperty('--mouse-x',x+'px');spot.style.setProperty('--mouse-y',y+'px');}}
+      inner.style.transform='perspective(1000px) rotateX('+(-ny*5).toFixed(2)+'deg) rotateY('+(nx*7).toFixed(2)+'deg) translateY(-2px)';
+      if(kicker)kicker.style.transform='translateX('+(nx*6).toFixed(1)+'px) translateY('+(ny*4).toFixed(1)+'px)';
+      if(h1){{h1.style.backgroundPosition=((nx+1)*50).toFixed(1)+'% '+((ny+1)*50).toFixed(1)+'%';h1.style.transform='translateX('+(nx*10).toFixed(1)+'px) translateY('+(ny*6).toFixed(1)+'px)';}}
+      if(sub)sub.style.transform='translateX('+(nx*-5).toFixed(1)+'px) translateY('+(ny*-3).toFixed(1)+'px)';
+    }});
+    hero.addEventListener('mouseleave',function(){{
+      inner.style.transform='perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      if(kicker)kicker.style.transform='none';
+      if(h1){{h1.style.backgroundPosition='50% 50%';h1.style.transform='none';}}
+      if(sub)sub.style.transform='none';
+    }});
+  }}
+  document.addEventListener('click',function(e){{
+    var r=document.createElement('span');r.className='ink-ripple';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';
+    document.body.appendChild(r);setTimeout(function(){{r.remove();}},680);
+  }},{{passive:true}});
+  var topBtn=document.getElementById('backToTopBtn');
+  if(topBtn){{
+    var toggleTop=function(){{if((window.scrollY||document.documentElement.scrollTop||0)>200)topBtn.classList.add('show');else topBtn.classList.remove('show');}};
+    topBtn.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});
+    window.addEventListener('scroll',toggleTop,{{passive:true}});
+    toggleTop();
+  }}
 }})();
 </script>
 </body>
@@ -618,27 +701,50 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>文史哲出版社 全館圖書總目錄（{total_books}冊學術典籍目錄與單書專頁索引）</title>
   <meta name="description" content="文史哲出版社創立於1971年，全館{total_books}冊學術圖書完整總目錄、書碼、ISBN與官方定價檢索索引。">
+  <link rel="icon" type="image/png" href="mobao_avatar.png">
   <link rel="canonical" href="{BASE_URL}/catalog.html">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
   <style>
-    :root {{ --primary: #8B261E; --gold: #8C5A2B; --bg: #FAF7F2; --surface: #FFFFFF; --text: #2D241E; --sub: #66584C; --border: #E8DCCE; }}
+    :root {{ --primary: #8B261E; --gold: #8C5A2B; --bg: #FAF6EF; --surface: #FFFFFF; --text: #2D241E; --sub: #66584C; --border: #E8DCCE; }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-    body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 60px; }}
-    header {{ background: var(--surface); border-bottom: 2px solid var(--gold); padding: 24px 20px; }}
-    .header-inner {{ max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }}
-    h1 {{ font-size: 24px; color: var(--primary); font-weight: 700; }}
-    .sub-title {{ font-size: 13px; color: var(--sub); margin-top: 4px; }}
-    .back-btn {{ display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; background: var(--primary); color: #FFF; text-decoration: none; border-radius: 9999px; font-size: 13px; font-weight: 600; }}
-    .container {{ max-width: 1200px; margin: 24px auto; padding: 0 20px; }}
+    body {{ font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }}
+    @media (hover: hover) and (pointer: fine) {{
+      html, body, div, p, span, h1, h2, h3, h4, table, tr, td, th, li, ul, ol, header, nav, main, footer, section, article {{ cursor: url('cursor_default.png?v=20261113_05') 1 0, auto !important; }}
+      a, button, select, [role="button"], .cat-pill, .book-link, .back-to-top-btn {{ cursor: url('cursor_pointer.png?v=20261113_05') 4 0, pointer !important; }}
+      input[type="text"], input[type="search"], textarea {{ cursor: text !important; }}
+    }}
+    .ink-ripple {{ position: fixed; border-radius: 50%; pointer-events: none; z-index: 99997; width: 56px; height: 56px; transform: translate3d(-50%, -50%, 0) scale(0); animation: inkRippleEffect 0.65s cubic-bezier(0.1, 0.8, 0.3, 1) forwards; background: radial-gradient(circle, rgba(140, 90, 43, 0.28) 0%, rgba(140, 90, 43, 0.08) 55%, transparent 75%); border: 1px solid rgba(140, 90, 43, 0.35); }}
+    @keyframes inkRippleEffect {{ 0% {{ transform: translate3d(-50%, -50%, 0) scale(0.1); opacity: 0.95; }} 60% {{ opacity: 0.55; }} 100% {{ transform: translate3d(-50%, -50%, 0) scale(1); opacity: 0; }} }}
+    .site-header {{ position: sticky; top: 0; z-index: 50; background: rgba(250, 246, 239, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid #E5D9C8; }}
+    .header-inner {{ max-width: 1200px; margin: auto; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }}
+    .brand-link {{ display: inline-flex; align-items: center; gap: 9px; color: #2C221E; text-decoration: none; font-weight: 900; font-size: 17px; letter-spacing: 0.08em; font-family: "Noto Serif TC", Georgia, serif; }}
+    .brand-badge {{ width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, #8B261E, #8C5A2B); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900; }}
+    .top-nav {{ display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
+    .top-nav a {{ padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; color: #3D3126; text-decoration: none; transition: background 0.2s, color 0.2s; }}
+    .top-nav a:hover {{ background: #F4EDE2; color: #8B261E; }}
+    .top-nav a.active {{ background: #8B261E; color: #fff; }}
+    .hero {{ position: relative; width: 100%; min-height: 340px; background: #F6EFE2 url('assets/authors_hero_clean.jpg?v=20261206_07') center/cover no-repeat; display: flex; align-items: center; justify-content: center; padding: 44px 20px 58px; text-align: center; border-bottom: 3px solid #D4AF6A; overflow: hidden; user-select: none; }}
+    .hero-veil {{ position: absolute; inset: 0; background: radial-gradient(rgba(120, 78, 36, 0.16) 1px, transparent 1px), radial-gradient(ellipse 58% 72% at 50% 46%, rgba(255, 251, 243, 0.58) 0%, rgba(255, 251, 243, 0.22) 58%, rgba(255, 251, 243, 0) 100%); background-size: 22px 22px, 100% 100%; pointer-events: none; z-index: 1; }}
+    .hero-spotlight {{ pointer-events: none; position: absolute; inset: -20px; background: radial-gradient(circle 320px at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(140, 90, 43, 0.20), rgba(212, 175, 106, 0.08) 45%, transparent 72%); opacity: 0; transition: opacity 0.3s ease; z-index: 2; }}
+    .hero:hover .hero-spotlight {{ opacity: 1; }}
+    .hero-inner {{ position: relative; z-index: 3; max-width: 860px; margin: 0 auto; transition: transform 0.18s ease-out; will-change: transform; }}
+    .hero-kicker {{ display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 2.4px; color: #6E471C; background: rgba(255, 252, 245, 0.88); border: 1.5px solid rgba(196, 152, 86, 0.85); padding: 4px 18px; border-radius: 999px; margin-bottom: 14px; box-shadow: 0 3px 10px rgba(140, 90, 43, 0.14); transition: transform 0.25s ease-out; }}
+    .hero h1 {{ font-family: "Noto Serif TC", Georgia, serif; font-size: clamp(30px, 4.5vw, 46px); font-weight: 900; letter-spacing: 5px; line-height: 1.22; margin-bottom: 10px; background: linear-gradient(135deg, #4B1310 0%, #7B1E1A 35%, #B87A35 50%, #7B1E1A 65%, #4B1310 100%); background-size: 200% auto; background-position: 50% 50%; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 2px 10px rgba(255, 250, 240, 0.92)); transition: background-position 0.2s ease-out, transform 0.2s ease-out; }}
+    .hero-sub {{ font-size: 14.5px; font-weight: 600; color: #3D2B1F; text-shadow: 0 1px 8px rgba(255, 252, 245, 0.95); transition: transform 0.25s ease-out; }}
+    .container {{ max-width: 1200px; margin: 28px auto 60px; padding: 0 20px; }}
     .search-box {{ margin-bottom: 20px; display: flex; gap: 10px; }}
-    .search-input {{ flex: 1; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; background: #FFF; outline: none; }}
-    .nav-cats {{ background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 10px; }}
-    .cat-pill {{ font-size: 13px; color: var(--gold); text-decoration: none; padding: 4px 10px; border-radius: 6px; background: rgba(140,90,43,0.08); font-weight: 500; }}
-    .category-section {{ background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 28px; overflow-x: auto; }}
-    .category-title {{ font-size: 18px; color: var(--primary); border-left: 4px solid var(--gold); padding-left: 10px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: baseline; }}
+    .search-input {{ flex: 1; padding: 12px 18px; border: 1.5px solid #DCCBB5; border-radius: 999px; font-size: 14px; background: #FFF; outline: none; box-shadow: 0 4px 12px rgba(44,34,30,0.04); }}
+    .search-input:focus {{ border-color: var(--gold); }}
+    .nav-cats {{ background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 10px; }}
+    .cat-pill {{ font-size: 13px; color: var(--gold); text-decoration: none; padding: 5px 12px; border-radius: 999px; background: rgba(140,90,43,0.08); font-weight: 600; transition: background 0.18s, color 0.18s; }}
+    .cat-pill:hover {{ background: var(--primary); color: #FFF; }}
+    .category-section {{ background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 28px; overflow-x: auto; box-shadow: 0 4px 16px rgba(44,34,30,0.04); }}
+    .category-title {{ font-family: "Noto Serif TC", Georgia, serif; font-size: 19px; color: var(--primary); border-left: 4px solid var(--gold); padding-left: 10px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: baseline; }}
     .book-count {{ font-size: 12px; color: var(--sub); font-weight: normal; }}
     .book-table {{ width: 100%; border-collapse: collapse; font-size: 13px; }}
     .book-table th {{ background: #F5EFEB; padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }}
@@ -647,19 +753,40 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
     .book-link:hover {{ color: var(--primary); text-decoration: underline; }}
     .code-badge {{ font-family: monospace; font-size: 12px; color: #555; background: #EFE8DC; padding: 2px 6px; border-radius: 4px; }}
     .price {{ color: var(--primary); font-weight: 700; white-space: nowrap; }}
-    footer {{ max-width: 1200px; margin: auto; text-align: center; font-size: 12px; color: var(--sub); padding: 24px 20px; border-top: 1px solid var(--border); }}
+    footer {{ background: #1A1412; color: #D6CBC0; text-align: center; font-size: 13px; padding: 24px 20px; }}
+    footer a {{ color: #E8C99B; text-decoration: none; margin: 0 6px; }}
+    footer a:hover {{ text-decoration: underline; }}
+    .back-to-top-btn {{ position: fixed; right: 16px; bottom: max(20px, env(safe-area-inset-bottom, 20px)); z-index: 9990; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #C48E4D, #8C5A2B); color: #FFFDF8; border: 2px solid #EAD1A3; box-shadow: 0 8px 22px rgba(44, 28, 14, 0.32); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.05; opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity 0.22s ease, transform 0.22s ease, background 0.18s; }}
+    .back-to-top-btn.show {{ opacity: 1; pointer-events: auto; transform: translateY(0); }}
+    .back-to-top-btn:hover {{ background: linear-gradient(135deg, #8B261E, #6B1B15); transform: translateY(-2px); }}
+    .back-to-top-btn .top-arrow {{ font-size: 12px; font-weight: 900; }}
+    .back-to-top-btn .top-text {{ font-size: 9.5px; font-weight: 900; letter-spacing: 0.8px; }}
   </style>
 </head>
 <body>
-<header>
+<header class="site-header">
   <div class="header-inner">
-    <div>
-      <h1>文史哲出版社 全館圖書總目錄</h1>
-      <div class="sub-title">創立於1971年・典藏 {total_books} 冊學術經典 ｜ 供讀者檢索與搜尋引擎索引導航</div>
-    </div>
-    <a href="index.html" class="back-btn">📖 返回官方旗艦網站</a>
+    <a href="index.html" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <nav class="top-nav">
+      <a href="index.html">官網首頁</a>
+      <a href="about.html">關於我們</a>
+      <a href="president.html">關於社長</a>
+      <a href="contact.html">聯絡我們</a>
+      <a href="authors_showcase.html">作者典藏館</a>
+      <a href="categories/index.html">書系總覽</a>
+      <a href="catalog.html" class="active">全館總目錄</a>
+    </nav>
   </div>
 </header>
+<section class="hero">
+  <div class="hero-veil"></div>
+  <div class="hero-spotlight"></div>
+  <div class="hero-inner">
+    <div class="hero-kicker">THE LIBERAL ARTS PRESS · SINCE 1971</div>
+    <h1>全館圖書總目錄</h1>
+    <p class="hero-sub">創立於1971年・典藏 {total_books:,} 冊學術經典 ｜ 完整書碼、作者、ISBN 與定價檢索索引</p>
+  </div>
+</section>
 <div class="container">
   <div class="search-box">
     <input type="search" id="catSearch" class="search-input" placeholder="🔍 快速篩選書碼、書名、作者或 ISBN…">
@@ -667,23 +794,53 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
   <nav class="nav-cats">{pills}</nav>
   {''.join(sections)}
 </div>
-<footer>文史哲出版社有限公司 ｜ <a href="index.html">官方首頁</a> ｜ <a href="categories/index.html">書系總覽</a> ｜ <a href="authors/index.html">作者名錄</a></footer>
+<button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
+<footer>文史哲出版社有限公司（1971年創立）｜ <a href="index.html">官方首頁</a> · <a href="about.html">關於我們</a> · <a href="president.html">關於社長</a> · <a href="contact.html">聯絡我們</a> · <a href="categories/index.html">書系總覽</a> · <a href="authors/index.html">作者名錄</a></footer>
 <script>
 (function(){{
   var inp=document.getElementById('catSearch');
-  if(!inp)return;
-  inp.addEventListener('input',function(){{
-    var q=inp.value.trim().toLowerCase();
-    document.querySelectorAll('.category-section').forEach(function(sec){{
-      var shown=0;
-      sec.querySelectorAll('tbody tr').forEach(function(tr){{
-        var ok=!q||tr.textContent.toLowerCase().indexOf(q)!==-1;
-        tr.style.display=ok?'':'none';
-        if(ok)shown++;
+  if(inp){{
+    inp.addEventListener('input',function(){{
+      var q=inp.value.trim().toLowerCase();
+      document.querySelectorAll('.category-section').forEach(function(sec){{
+        var shown=0;
+        sec.querySelectorAll('tbody tr').forEach(function(tr){{
+          var ok=!q||tr.textContent.toLowerCase().indexOf(q)!==-1;
+          tr.style.display=ok?'':'none';
+          if(ok)shown++;
+        }});
+        sec.style.display=shown>0?'':'none';
       }});
-      sec.style.display=shown>0?'':'none';
     }});
-  }});
+  }}
+  var hero=document.querySelector('.hero'),spot=document.querySelector('.hero-spotlight'),inner=document.querySelector('.hero-inner'),kicker=document.querySelector('.hero-kicker'),h1=hero?hero.querySelector('h1'):null,sub=document.querySelector('.hero-sub');
+  if(hero&&inner){{
+    hero.addEventListener('mousemove',function(e){{
+      var r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,nx=(x/r.width)*2-1,ny=(y/r.height)*2-1;
+      if(spot){{spot.style.setProperty('--mouse-x',x+'px');spot.style.setProperty('--mouse-y',y+'px');}}
+      inner.style.transform='perspective(1000px) rotateX('+(-ny*5).toFixed(2)+'deg) rotateY('+(nx*7).toFixed(2)+'deg) translateY(-2px)';
+      if(kicker)kicker.style.transform='translateX('+(nx*6).toFixed(1)+'px) translateY('+(ny*4).toFixed(1)+'px)';
+      if(h1){{h1.style.backgroundPosition=((nx+1)*50).toFixed(1)+'% '+((ny+1)*50).toFixed(1)+'%';h1.style.transform='translateX('+(nx*10).toFixed(1)+'px) translateY('+(ny*6).toFixed(1)+'px)';}}
+      if(sub)sub.style.transform='translateX('+(nx*-5).toFixed(1)+'px) translateY('+(ny*-3).toFixed(1)+'px)';
+    }});
+    hero.addEventListener('mouseleave',function(){{
+      inner.style.transform='perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      if(kicker)kicker.style.transform='none';
+      if(h1){{h1.style.backgroundPosition='50% 50%';h1.style.transform='none';}}
+      if(sub)sub.style.transform='none';
+    }});
+  }}
+  document.addEventListener('click',function(e){{
+    var r=document.createElement('span');r.className='ink-ripple';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';
+    document.body.appendChild(r);setTimeout(function(){{r.remove();}},680);
+  }},{{passive:true}});
+  var topBtn=document.getElementById('backToTopBtn');
+  if(topBtn){{
+    var toggleTop=function(){{if((window.scrollY||document.documentElement.scrollTop||0)>200)topBtn.classList.add('show');else topBtn.classList.remove('show');}};
+    topBtn.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});
+    window.addEventListener('scroll',toggleTop,{{passive:true}});
+    toggleTop();
+  }}
 }})();
 </script>
 </body>
