@@ -62,6 +62,21 @@
     .back-to-top-btn:hover { background: linear-gradient(135deg, #8B261E, #6B1B15); transform: translateY(-2px); }
     .back-to-top-btn .top-arrow { font-size: 12px; font-weight: 900; }
     .back-to-top-btn .top-text { font-size: 9.5px; font-weight: 900; letter-spacing: 0.8px; }
+    html.font-large { font-size: 114%; }
+    html.theme-eyecare { --bg: #16110E; --surface: #211A15; --text: #E8DEC9; --sub: #B9AA94; --border: #3F3228; --primary: #E58C6A; --gold: #E0A863; }
+    html.theme-eyecare .site-header { background: rgba(24, 18, 15, 0.94); border-bottom-color: #3F3228; }
+    html.theme-eyecare .brand-link, html.theme-eyecare .top-nav a { color: #E8DEC9; }
+    html.theme-eyecare .top-nav a:hover { background: #2A211B; color: #E8C99B; }
+    html.theme-eyecare .hero-veil { background: radial-gradient(rgba(229,188,126,0.14) 1px, transparent 1px), radial-gradient(ellipse 68% 82% at 50% 48%, rgba(24,18,15,0.80) 0%, rgba(24,18,15,0.62) 60%, rgba(24,18,15,0.42) 100%); background-size: 22px 22px, 100% 100%; }
+    html.theme-eyecare .hero-kicker { background: rgba(28, 22, 18, 0.88); color: #E8C99B; border-color: rgba(218, 185, 134, 0.55); }
+    html.theme-eyecare .hero h1 { background: linear-gradient(135deg, #D9A86A 0%, #F5D5A3 50%, #C89352 100%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 2px 10px rgba(0,0,0,0.65)); }
+    html.theme-eyecare .hero-sub { color: #EFE6D8; text-shadow: 0 1px 8px rgba(0,0,0,0.65); }
+    html.theme-eyecare .search-input { background: #211A15; border-color: #4A3A2E; color: #FAF3E6; }
+    html.theme-eyecare .book-table th { background: #2A211B; color: #E8C99B; }
+    html.theme-eyecare .book-table td { border-bottom-color: #32271F; }
+    html.theme-eyecare .code-badge { background: #2E241D; color: #D6C7B2; }
+    html.theme-eyecare .book-link { color: #E8B872; }
+    html.theme-eyecare .ink-ripple { background: radial-gradient(circle, rgba(245, 194, 122, 0.35) 0%, rgba(245, 194, 122, 0.10) 55%, transparent 75%); border-color: rgba(245, 194, 122, 0.45); }
   </style>
 </head>
 <body>
@@ -99,6 +114,7 @@
 <footer>文史哲出版社有限公司（1971年創立）｜ <a href="index.html">官方首頁</a> · <a href="about.html">關於我們</a> · <a href="president.html">關於社長</a> · <a href="contact.html">聯絡我們</a> · <a href="categories/index.html">書系總覽</a> · <a href="authors/index.html">作者名錄</a></footer>
 <script>
 (function(){
+  try{var ap=function(){document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');};ap();window.addEventListener('storage',ap);}catch(_){}
   var inp=document.getElementById('catSearch');
   if(inp){
     inp.addEventListener('input',function(){

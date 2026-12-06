@@ -3596,7 +3596,7 @@ function App() {
     style: { position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'flex-end' }
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_07', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_08', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "pointer-events-none group-hover:pointer-events-auto opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 transition-all duration-200 cursor-pointer",
@@ -3621,7 +3621,7 @@ function App() {
     style: { fontSize: '10.5px', fontWeight: 600, color: '#8C5A2B' }
   }, "進入名家典藏館 ›")), /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_07', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
+    onClick: () => { setIsRecentOpen(false); setIsContactOpen(false); setIframeModal({ isOpen: true, url: 'authors_showcase.html?v=20261206_08', title: '📚 文史哲作者典藏館｜半世紀名家與著作總覽' }); },
     title: "作者名家・進入名家典藏館",
     "aria-label": "作者名家・進入名家典藏館",
     className: "mobao-cat-btn",

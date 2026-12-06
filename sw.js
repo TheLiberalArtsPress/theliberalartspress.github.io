@@ -1,13 +1,18 @@
-﻿const CACHE_NAME = 'lapen-cache-20261206_07';
+﻿const CACHE_NAME = 'lapen-cache-20261206_08';
 const PRECACHE_URLS = [
   './',
   './manifest.json',
   './assets/icon-192.png',
+  './assets/authors_hero_clean.jpg?v=20261206_07',
   './styles.css?v=20260918_03',
   './assets/vendor/react.min.js',
   './assets/vendor/react-dom.min.js',
   './init_data.js?v=20261116_01',
-  './app.js?v=20261206_07'
+  './app.js?v=20261206_08',
+  './authors_showcase.html',
+  './about.html',
+  './president.html',
+  './contact.html'
 ];
 
 self.addEventListener('install', (event) => {

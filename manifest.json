@@ -22,5 +22,35 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "作者典藏館",
+      "short_name": "作者名家",
+      "description": "探索文史哲半世紀千餘位名家學者與代表書目",
+      "url": "./authors_showcase.html",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "全館圖書總目錄",
+      "short_name": "全館總目錄",
+      "description": "快速檢索全館 2,600+ 冊學術典籍",
+      "url": "./catalog.html",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "聯絡我們",
+      "short_name": "聯絡門市",
+      "description": "台北羅斯福路門市地址、交通地圖與函購辦法",
+      "url": "./?page=contact",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "關於社長",
+      "short_name": "關於社長",
+      "description": "彭正雄社長剪影《台灣出版界的奇人俠士》",
+      "url": "./?page=president",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    }
   ]
 }

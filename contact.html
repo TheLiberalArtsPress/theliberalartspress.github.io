@@ -599,6 +599,41 @@
   }
   .footer-nav a { color: #E8DCCE; }
   .footer-nav a:hover { color: #E8C99B; }
+
+  /* 🌙 跨分頁同步：護眼夜燈模式 (lapen_eyecare_theme) 與 字體放大 (lapen_font_large) */
+  html.font-large { font-size: 114%; }
+  html.theme-eyecare {
+    --paper: #16110E;
+    --paper-card: #211A15;
+    --paper-tint: #2A211B;
+    --border: #3F3228;
+    --dark: #FAF3E6;
+    --ink: #E8DEC9;
+    --muted: #B9AA94;
+    --primary: #E0A863;
+    --burgundy: #E58C6A;
+  }
+  html.theme-eyecare .site-header { background: rgba(24, 18, 15, 0.94); border-bottom-color: #3F3228; }
+  html.theme-eyecare .hero-veil {
+    background:
+      radial-gradient(rgba(229, 188, 126, 0.14) 1px, transparent 1px),
+      radial-gradient(ellipse 68% 82% at 50% 48%, rgba(24, 18, 15, 0.80) 0%, rgba(24, 18, 15, 0.62) 60%, rgba(24, 18, 15, 0.42) 100%);
+    background-size: 22px 22px, 100% 100%;
+  }
+  html.theme-eyecare .hero-kicker { background: rgba(28, 22, 18, 0.88); color: #E8C99B; border-color: rgba(218, 185, 134, 0.55); }
+  html.theme-eyecare .hero h1 {
+    background: linear-gradient(135deg, #D9A86A 0%, #F5D5A3 50%, #C89352 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.65));
+  }
+  html.theme-eyecare .hero-sub { color: #EFE6D8; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65); }
+  html.theme-eyecare .btn-outline, html.theme-eyecare .copy-btn { background: #2A211B; color: #EFE6D8 !important; border-color: #4A3A2E; }
+  html.theme-eyecare .ink-ripple {
+    background: radial-gradient(circle, rgba(245, 194, 122, 0.35) 0%, rgba(245, 194, 122, 0.10) 55%, transparent 75%);
+    border-color: rgba(245, 194, 122, 0.45);
+  }
 </style>
 </head>
 <body>
@@ -762,6 +797,14 @@
   </footer>
   <script>
     (function() {
+      try {
+        var applyPrefs = function() {
+          document.documentElement.classList.toggle('theme-eyecare', localStorage.getItem('lapen_eyecare_theme') === 'true');
+          document.documentElement.classList.toggle('font-large', localStorage.getItem('lapen_font_large') === 'true');
+        };
+        applyPrefs();
+        window.addEventListener('storage', applyPrefs);
+      } catch (_) {}
       var hero = document.querySelector('.hero');
       var spot = document.querySelector('.hero-spotlight');
       var inner = document.querySelector('.hero-inner');

@@ -284,6 +284,17 @@ h1{{font-family:"Noto Serif TC","PMingLiU",Georgia,serif;font-size:24px;color:#f
   .cta-bar{{grid-template-columns:1fr}}
   .related-box{{margin:0 18px 14px}}
 }}
+@media (hover: hover) and (pointer: fine){{
+  html,body,div,p,span,h1,h2,h3,h4,li,ul,ol,header,nav,main,footer,section,article{{cursor:url('../cursor_default.png?v=20261113_05') 1 0,auto !important}}
+  a,button,summary,[role="button"],.s-btn,.kb-btn,.rel-card,.cta-sec,.cta-pri,.back-to-top-btn{{cursor:url('../cursor_pointer.png?v=20261113_05') 4 0,pointer !important}}
+}}
+.ink-ripple{{position:fixed;border-radius:50%;pointer-events:none;z-index:99997;width:56px;height:56px;transform:translate3d(-50%,-50%,0) scale(0);animation:inkRippleEffect .65s cubic-bezier(.1,.8,.3,1) forwards;background:radial-gradient(circle,rgba(245,194,122,.35) 0%,rgba(245,194,122,.1) 55%,transparent 75%);border:1px solid rgba(245,194,122,.45)}}
+@keyframes inkRippleEffect{{0%{{transform:translate3d(-50%,-50%,0) scale(.1);opacity:.95}}60%{{opacity:.55}}100%{{transform:translate3d(-50%,-50%,0) scale(1);opacity:0}}}}
+html.font-large{{font-size:114%}}
+.back-to-top-btn{{position:fixed;right:16px;bottom:max(20px,env(safe-area-inset-bottom,20px));z-index:9990;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#C48E4D,#8C5A2B);color:#FFFDF8;border:2px solid #EAD1A3;box-shadow:0 8px 22px rgba(0,0,0,.38);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .22s ease,transform .22s ease}}
+.back-to-top-btn.show{{opacity:1;pointer-events:auto;transform:translateY(0)}}
+.back-to-top-btn .top-arrow{{font-size:12px;font-weight:900}}
+.back-to-top-btn .top-text{{font-size:9px;font-weight:900;letter-spacing:.8px}}
 </style>
 </head>
 <body>
@@ -347,10 +358,16 @@ h1{{font-family:"Noto Serif TC","PMingLiU",Georgia,serif;font-size:24px;color:#f
     </div>
   </article>
   <footer class="site-foot">
-    文史哲出版社有限公司 ｜ 創立於1971年 ｜ <a href="../index.html">官方首頁</a> ｜ <a href="../catalog.html">全館圖書總目錄</a> ｜ lapentw@gmail.com
+    文史哲出版社有限公司 ｜ 創立於1971年 ｜ <a href="../index.html">官方首頁</a> ｜ <a href="../about.html">關於我們</a> ｜ <a href="../contact.html">聯絡我們</a> ｜ <a href="../catalog.html">全館圖書總目錄</a> ｜ lapentw@gmail.com
   </footer>
 </div>
+<button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
 <script>
+(function(){{
+  try{{var ap=function(){{document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
+  document.addEventListener('click',function(e){{var r=document.createElement('span');r.className='ink-ripple';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(function(){{r.remove();}},680);}},{{passive:true}});
+  var tb=document.getElementById('backToTopBtn');if(tb){{var tt=function(){{if((window.scrollY||document.documentElement.scrollTop||0)>200)tb.classList.add('show');else tb.classList.remove('show');}};tb.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});window.addEventListener('scroll',tt,{{passive:true}});tt();}}
+}})();
 function copyText(t,btn){{if(navigator.clipboard){{navigator.clipboard.writeText(t).then(function(){{var o=btn.textContent;btn.textContent='✓ 已複製';setTimeout(function(){{btn.textContent=o;}},1500);}});}}}}
 function getBookMeta(){{
   var ld={{}};
@@ -492,6 +509,17 @@ body{{min-height:100vh;background:radial-gradient(circle at top,#2a2119 0%,#120e
 .b-price{{margin-top:auto;font-size:14px;font-weight:700;color:#e04f3e}}
 footer{{text-align:center;margin-top:26px;font-size:12px;color:#8e8072}}
 footer a{{color:#c7a477;text-decoration:none}}
+@media (hover: hover) and (pointer: fine){{
+  html,body,div,p,span,h1,h2,h3,h4,li,ul,ol,header,nav,main,footer,section,article{{cursor:url('../cursor_default.png?v=20261113_05') 1 0,auto !important}}
+  a,button,[role="button"],.b-card,.cta,.back-to-top-btn{{cursor:url('../cursor_pointer.png?v=20261113_05') 4 0,pointer !important}}
+}}
+.ink-ripple{{position:fixed;border-radius:50%;pointer-events:none;z-index:99997;width:56px;height:56px;transform:translate3d(-50%,-50%,0) scale(0);animation:inkRippleEffect .65s cubic-bezier(.1,.8,.3,1) forwards;background:radial-gradient(circle,rgba(245,194,122,.35) 0%,rgba(245,194,122,.1) 55%,transparent 75%);border:1px solid rgba(245,194,122,.45)}}
+@keyframes inkRippleEffect{{0%{{transform:translate3d(-50%,-50%,0) scale(.1);opacity:.95}}60%{{opacity:.55}}100%{{transform:translate3d(-50%,-50%,0) scale(1);opacity:0}}}}
+html.font-large{{font-size:114%}}
+.back-to-top-btn{{position:fixed;right:16px;bottom:max(20px,env(safe-area-inset-bottom,20px));z-index:9990;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#C48E4D,#8C5A2B);color:#FFFDF8;border:2px solid #EAD1A3;box-shadow:0 8px 22px rgba(0,0,0,.38);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .22s ease,transform .22s ease}}
+.back-to-top-btn.show{{opacity:1;pointer-events:auto;transform:translateY(0)}}
+.back-to-top-btn .top-arrow{{font-size:12px;font-weight:900}}
+.back-to-top-btn .top-text{{font-size:9px;font-weight:900;letter-spacing:.8px}}
 </style>
 </head>
 <body>
@@ -501,6 +529,8 @@ footer a{{color:#c7a477;text-decoration:none}}
     <nav class="nav">
       <a href="index.html">{parent_name}</a>
       <a href="../catalog.html">全館總目錄</a>
+      <a href="../about.html">關於我們</a>
+      <a href="../contact.html">聯絡我們</a>
       <a href="../index.html">返回首頁</a>
     </nav>
   </header>
@@ -512,8 +542,16 @@ footer a{{color:#c7a477;text-decoration:none}}
     <a class="cta" href="{cta_href}">{cta_txt}</a>
   </section>
   <main class="grid">{''.join(cards)}</main>
-  <footer>文史哲出版社有限公司 ｜ <a href="../index.html">官方首頁</a> ｜ <a href="../catalog.html">全館圖書總目錄</a></footer>
+  <footer>文史哲出版社有限公司 ｜ <a href="../index.html">官方首頁</a> ｜ <a href="../about.html">關於我們</a> ｜ <a href="../contact.html">聯絡我們</a> ｜ <a href="../catalog.html">全館圖書總目錄</a></footer>
 </div>
+<button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
+<script>
+(function(){{
+  try{{var ap=function(){{document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
+  document.addEventListener('click',function(e){{var r=document.createElement('span');r.className='ink-ripple';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(function(){{r.remove();}},680);}},{{passive:true}});
+  var tb=document.getElementById('backToTopBtn');if(tb){{var tt=function(){{if((window.scrollY||document.documentElement.scrollTop||0)>200)tb.classList.add('show');else tb.classList.remove('show');}};tb.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});window.addEventListener('scroll',tt,{{passive:true}});tt();}}
+}})();
+</script>
 </body>
 </html>"""
 
@@ -585,6 +623,19 @@ body{{min-height:100vh;background:#FAF6EF;color:#2D241E;font-family:"Noto Sans T
 .back-to-top-btn:hover{{background:linear-gradient(135deg,#8B261E,#6B1B15);transform:translateY(-2px)}}
 .back-to-top-btn .top-arrow{{font-size:12px;font-weight:900}}
 .back-to-top-btn .top-text{{font-size:9.5px;font-weight:900;letter-spacing:.8px}}
+html.font-large{{font-size:114%}}
+html.theme-eyecare body{{background:#16110E;color:#E8DEC9}}
+html.theme-eyecare .site-header{{background:rgba(24,18,15,.94);border-bottom-color:#3F3228}}
+html.theme-eyecare .brand-link,html.theme-eyecare .top-nav a{{color:#E8DEC9}}
+html.theme-eyecare .top-nav a:hover{{background:#2A211B;color:#E8C99B}}
+html.theme-eyecare .hero-veil{{background:radial-gradient(rgba(229,188,126,.14) 1px,transparent 1px),radial-gradient(ellipse 68% 82% at 50% 48%,rgba(24,18,15,.80) 0%,rgba(24,18,15,.62) 60%,rgba(24,18,15,.42) 100%);background-size:22px 22px,100% 100%}}
+html.theme-eyecare .hero-kicker{{background:rgba(28,22,18,.88);color:#E8C99B;border-color:rgba(218,185,134,.55)}}
+html.theme-eyecare .hero h1{{background:linear-gradient(135deg,#D9A86A 0%,#F5D5A3 50%,#C89352 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}}
+html.theme-eyecare .hero-sub{{color:#EFE6D8;text-shadow:0 1px 8px rgba(0,0,0,.65)}}
+html.theme-eyecare .idx-bar,html.theme-eyecare .c-card{{background:#211A15;border-color:#3F3228;color:#E8DEC9}}
+html.theme-eyecare .idx-input{{background:#16110E;border-color:#4A3A2E;color:#FAF3E6}}
+html.theme-eyecare .c-cnt{{background:#2E241D;color:#E8C99B}}
+html.theme-eyecare .ink-ripple{{background:radial-gradient(circle,rgba(245,194,122,.35) 0%,rgba(245,194,122,.1) 55%,transparent 75%);border-color:rgba(245,194,122,.45)}}
 </style>
 </head>
 <body>
@@ -622,6 +673,7 @@ body{{min-height:100vh;background:#FAF6EF;color:#2D241E;font-family:"Noto Sans T
 </footer>
 <script>
 (function(){{
+  try{{var ap=function(){{document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
   var inp=document.getElementById('idxSearch'),cnt=document.getElementById('idxCount');
   var cards=Array.prototype.slice.call(document.querySelectorAll('main.grid .c-card'));
   function norm(s){{return (s||'').toLowerCase().replace(/[\\s\\u3000]+/g,'').replace(/台/g,'臺');}}
@@ -761,6 +813,21 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
     .back-to-top-btn:hover {{ background: linear-gradient(135deg, #8B261E, #6B1B15); transform: translateY(-2px); }}
     .back-to-top-btn .top-arrow {{ font-size: 12px; font-weight: 900; }}
     .back-to-top-btn .top-text {{ font-size: 9.5px; font-weight: 900; letter-spacing: 0.8px; }}
+    html.font-large {{ font-size: 114%; }}
+    html.theme-eyecare {{ --bg: #16110E; --surface: #211A15; --text: #E8DEC9; --sub: #B9AA94; --border: #3F3228; --primary: #E58C6A; --gold: #E0A863; }}
+    html.theme-eyecare .site-header {{ background: rgba(24, 18, 15, 0.94); border-bottom-color: #3F3228; }}
+    html.theme-eyecare .brand-link, html.theme-eyecare .top-nav a {{ color: #E8DEC9; }}
+    html.theme-eyecare .top-nav a:hover {{ background: #2A211B; color: #E8C99B; }}
+    html.theme-eyecare .hero-veil {{ background: radial-gradient(rgba(229,188,126,0.14) 1px, transparent 1px), radial-gradient(ellipse 68% 82% at 50% 48%, rgba(24,18,15,0.80) 0%, rgba(24,18,15,0.62) 60%, rgba(24,18,15,0.42) 100%); background-size: 22px 22px, 100% 100%; }}
+    html.theme-eyecare .hero-kicker {{ background: rgba(28, 22, 18, 0.88); color: #E8C99B; border-color: rgba(218, 185, 134, 0.55); }}
+    html.theme-eyecare .hero h1 {{ background: linear-gradient(135deg, #D9A86A 0%, #F5D5A3 50%, #C89352 100%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 2px 10px rgba(0,0,0,0.65)); }}
+    html.theme-eyecare .hero-sub {{ color: #EFE6D8; text-shadow: 0 1px 8px rgba(0,0,0,0.65); }}
+    html.theme-eyecare .search-input {{ background: #211A15; border-color: #4A3A2E; color: #FAF3E6; }}
+    html.theme-eyecare .book-table th {{ background: #2A211B; color: #E8C99B; }}
+    html.theme-eyecare .book-table td {{ border-bottom-color: #32271F; }}
+    html.theme-eyecare .code-badge {{ background: #2E241D; color: #D6C7B2; }}
+    html.theme-eyecare .book-link {{ color: #E8B872; }}
+    html.theme-eyecare .ink-ripple {{ background: radial-gradient(circle, rgba(245, 194, 122, 0.35) 0%, rgba(245, 194, 122, 0.10) 55%, transparent 75%); border-color: rgba(245, 194, 122, 0.45); }}
   </style>
 </head>
 <body>
@@ -798,6 +865,7 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
 <footer>文史哲出版社有限公司（1971年創立）｜ <a href="index.html">官方首頁</a> · <a href="about.html">關於我們</a> · <a href="president.html">關於社長</a> · <a href="contact.html">聯絡我們</a> · <a href="categories/index.html">書系總覽</a> · <a href="authors/index.html">作者名錄</a></footer>
 <script>
 (function(){{
+  try{{var ap=function(){{document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
   var inp=document.getElementById('catSearch');
   if(inp){{
     inp.addEventListener('input',function(){{
