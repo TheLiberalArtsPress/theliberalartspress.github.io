@@ -935,6 +935,59 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
 </html>"""
 
 
+def build_llms_txt(books: list, cat_groups: list, author_groups: list) -> str:
+    top_cats = "\n".join(
+        f"- [{name}（共 {len(items)} 冊）]({BASE_URL}/categories/{slug}.html)"
+        for name, slug, items in cat_groups[:15]
+    )
+    top_authors = "\n".join(
+        f"- [{name}（{len(items)} 冊）]({BASE_URL}/authors/{slug}.html)"
+        for name, slug, items in author_groups[:20]
+        if "本社" not in name and "編委" not in name and "學會" not in name
+    )
+    recent_books = "\n".join(
+        f"- [《{b.get('title', '')}》— {b.get('author', '')}（NT$ {b.get('price', 0)}）]({BASE_URL}/books/{quote(safe_filename(str(b.get('id', '')).strip()))}.html)"
+        for b in books[:15]
+        if b.get("id") and b.get("title")
+    )
+    return f"""# 文史哲出版社有限公司（The Liberal Arts Press Co., Ltd.）
+
+> 創立於 1971 年（民國 60 年），由彭正雄先生創辦於台北，為臺灣最具代表性的人文與學術專業出版社之一。專注出版大學院校研究論著、中國古典文學、清史與滿學文獻、哲學經學、現代詩、臺灣與南洋地域史料及博碩士論文。全館現有 {len(books):,} 冊典藏書目、{len(cat_groups)} 大書系、涵蓋 {len(author_groups):,} 位學者與作家。
+
+## 核心官方頁面
+- [官方網站首頁（全館檢索與線上書包）]({BASE_URL}/): 支援書名、作者、書碼、ISBN 即時檢索與線上下單。
+- [關於我們（品牌故事與半世紀出版大事記）]({BASE_URL}/about.html): 1971 年創立沿革、創辦人師承與代表作家。
+- [關於社長（彭正雄社長剪影）]({BASE_URL}/president.html): 無名氏〔卜乃夫〕撰《台灣出版界的奇人俠士》完整原文。
+- [聯絡我們（門市地址、交通地圖與函購辦法）]({BASE_URL}/contact.html): 台北羅斯福路門市資訊、捷運指引與海內外郵購規定。
+- [文史哲作者典藏館]({BASE_URL}/authors_showcase.html): 百冊頭號作者、鎮館名家堂、經典傳世名師與全館作者書櫃。
+- [全館圖書總目錄（靜態完整書目表）]({BASE_URL}/catalog.html): 全館 {len(books):,} 冊書碼、書名、作者、ISBN 與定價一覽。
+- [全館書系分類總覽]({BASE_URL}/categories.html): 全館 {len(cat_groups)} 個主題叢書與書系分類索引。
+- [學者作者名錄]({BASE_URL}/authors.html): 全館 {len(author_groups):,} 位作者與編譯者完整索引。
+
+## 聯絡與購書資訊
+- 門市地址：100040 台北市中正區羅斯福路一段72巷4號（台北捷運中正紀念堂站 2 號南門市場出口步行約 3 分鐘）
+- 聯絡電話：+886-2-2351-1028 / +886-2-2394-1775
+- 傳真：+886-2-2396-5656
+- 電子信箱：lapentw@gmail.com
+- 營業時間：週一至週五 AM 9:00 ~ PM 6:00（國定假日公休）
+- 運費與函購：國內下單滿 NT$3,000 免運（未滿另計運費）；海外讀者可函購並另計郵費。
+
+## 熱門叢書與書系（前 15 大）
+{top_cats}
+
+## 代表名家與頭號作者
+{top_authors}
+
+## 最新上架與精選書目
+{recent_books}
+
+## 結構化索引與 Sitemap
+- [全站 Sitemap 索引]({BASE_URL}/sitemap.xml)
+- [核心頁面 Sitemap]({BASE_URL}/sitemap-pages.xml)
+- [全館單書 Sitemap（Part 1～3）]({BASE_URL}/books-part1.xml)
+"""
+
+
 def write_urlset(filename: str, entries: list):
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -1020,6 +1073,7 @@ def main():
         write_text(f"authors/{slug}.html", build_collection_page("author", name, slug, items))
 
     write_text("catalog.html", build_catalog_html(cat_groups, len(books)))
+    write_text("llms.txt", build_llms_txt(books, cat_groups, author_groups))
 
     book_entries = []
     for b in books:

@@ -1,0 +1,81 @@
+# 文史哲出版社有限公司（The Liberal Arts Press Co., Ltd.）
+
+> 創立於 1971 年（民國 60 年），由彭正雄先生創辦於台北，為臺灣最具代表性的人文與學術專業出版社之一。專注出版大學院校研究論著、中國古典文學、清史與滿學文獻、哲學經學、現代詩、臺灣與南洋地域史料及博碩士論文。全館現有 2,638 冊典藏書目、81 大書系、涵蓋 1,338 位學者與作家。
+
+## 核心官方頁面
+- [官方網站首頁（全館檢索與線上書包）](https://theliberalartspress.github.io/): 支援書名、作者、書碼、ISBN 即時檢索與線上下單。
+- [關於我們（品牌故事與半世紀出版大事記）](https://theliberalartspress.github.io/about.html): 1971 年創立沿革、創辦人師承與代表作家。
+- [關於社長（彭正雄社長剪影）](https://theliberalartspress.github.io/president.html): 無名氏〔卜乃夫〕撰《台灣出版界的奇人俠士》完整原文。
+- [聯絡我們（門市地址、交通地圖與函購辦法）](https://theliberalartspress.github.io/contact.html): 台北羅斯福路門市資訊、捷運指引與海內外郵購規定。
+- [文史哲作者典藏館](https://theliberalartspress.github.io/authors_showcase.html): 百冊頭號作者、鎮館名家堂、經典傳世名師與全館作者書櫃。
+- [全館圖書總目錄（靜態完整書目表）](https://theliberalartspress.github.io/catalog.html): 全館 2,638 冊書碼、書名、作者、ISBN 與定價一覽。
+- [全館書系分類總覽](https://theliberalartspress.github.io/categories.html): 全館 81 個主題叢書與書系分類索引。
+- [學者作者名錄](https://theliberalartspress.github.io/authors.html): 全館 1,338 位作者與編譯者完整索引。
+
+## 聯絡與購書資訊
+- 門市地址：100040 台北市中正區羅斯福路一段72巷4號（台北捷運中正紀念堂站 2 號南門市場出口步行約 3 分鐘）
+- 聯絡電話：+886-2-2351-1028 / +886-2-2394-1775
+- 傳真：+886-2-2396-5656
+- 電子信箱：lapentw@gmail.com
+- 營業時間：週一至週五 AM 9:00 ~ PM 6:00（國定假日公休）
+- 運費與函購：國內下單滿 NT$3,000 免運（未滿另計運費）；海外讀者可函購並另計郵費。
+
+## 熱門叢書與書系（前 15 大）
+- [文史哲學集成（共 734 冊）](https://theliberalartspress.github.io/categories/c-088c4e7d.html)
+- [文學叢刊（共 504 冊）](https://theliberalartspress.github.io/categories/c-82f07fc9.html)
+- [文史哲詩叢（共 160 冊）](https://theliberalartspress.github.io/categories/c-7ef7ea6e.html)
+- [史料（共 103 冊）](https://theliberalartspress.github.io/categories/c-5ee3854a.html)
+- [論叢（共 79 冊）](https://theliberalartspress.github.io/categories/c-e99cd86c.html)
+- [語言文法（共 65 冊）](https://theliberalartspress.github.io/categories/c-cb9b388f.html)
+- [詩（共 60 冊）](https://theliberalartspress.github.io/categories/c-d4050493.html)
+- [文字、聲韻、訓詁（共 50 冊）](https://theliberalartspress.github.io/categories/c-3e84ca37.html)
+- [現代文學研究叢刊（共 48 冊）](https://theliberalartspress.github.io/categories/c-78c5357e.html)
+- [哲學類（共 44 冊）](https://theliberalartspress.github.io/categories/c-c3137c2b.html)
+- [外版經銷書籍（共 40 冊）](https://theliberalartspress.github.io/categories/c-9433cdac.html)
+- [未分類（共 34 冊）](https://theliberalartspress.github.io/categories/c-f4d78103.html)
+- [圖書與資訊集成（共 29 冊）](https://theliberalartspress.github.io/categories/c-b5712125.html)
+- [法帖拓本（共 29 冊）](https://theliberalartspress.github.io/categories/c-93de8971.html)
+- [文學批評（共 28 冊）](https://theliberalartspress.github.io/categories/c-2c5ded70.html)
+
+## 代表名家與頭號作者
+- [陳福成（147 冊）](https://theliberalartspress.github.io/authors/a-391e2d29.html)
+- [莊吉發（116 冊）](https://theliberalartspress.github.io/authors/a-def754e5.html)
+- [未知作者（34 冊）](https://theliberalartspress.github.io/authors/a-9c5bde2a.html)
+- [楊鴻銘（27 冊）](https://theliberalartspress.github.io/authors/a-69f4aeb9.html)
+- [鄭樑生（23 冊）](https://theliberalartspress.github.io/authors/a-020c6315.html)
+- [楊建成（22 冊）](https://theliberalartspress.github.io/authors/a-ed6f7eb6.html)
+- [羅門（18 冊）](https://theliberalartspress.github.io/authors/a-0f8b8056.html)
+- [范耕研（16 冊）](https://theliberalartspress.github.io/authors/a-aa94239d.html)
+- [姜龍昭（16 冊）](https://theliberalartspress.github.io/authors/a-96502ed7.html)
+- [王會均（15 冊）](https://theliberalartspress.github.io/authors/a-97b1d606.html)
+- [林明理（15 冊）](https://theliberalartspress.github.io/authors/a-a031da2e.html)
+- [王更生（14 冊）](https://theliberalartspress.github.io/authors/a-7b59db41.html)
+- [林漢仕（13 冊）](https://theliberalartspress.github.io/authors/a-4a7555e7.html)
+- [張堂錡（13 冊）](https://theliberalartspress.github.io/authors/a-9e673de5.html)
+- [張仁青（12 冊）](https://theliberalartspress.github.io/authors/a-01162b75.html)
+- [方祖燊（12 冊）](https://theliberalartspress.github.io/authors/a-c0957455.html)
+- [張健（11 冊）](https://theliberalartspress.github.io/authors/a-1ba7720b.html)
+- [朱培庚（11 冊）](https://theliberalartspress.github.io/authors/a-c5bda1b9.html)
+- [汪洋萍（10 冊）](https://theliberalartspress.github.io/authors/a-481dfc86.html)
+
+## 最新上架與精選書目
+- [《中國圖書史略》— 昌彼得著（NT$ 140）](https://theliberalartspress.github.io/books/00001.html)
+- [《先秦諸子易說通考》— 胡自逢著（NT$ 320）](https://theliberalartspress.github.io/books/00002.html)
+- [《淮南論文三種》— 于大成著（NT$ 280）](https://theliberalartspress.github.io/books/00003.html)
+- [《重修增訂文心雕龍研究》— 王更生著（NT$ 560）](https://theliberalartspress.github.io/books/00004.html)
+- [《晏子春秋研究》— 王更生著（NT$ 300）](https://theliberalartspress.github.io/books/00005.html)
+- [《中國文字學叢談》— 蘇尚耀著（NT$ 300）](https://theliberalartspress.github.io/books/00006.html)
+- [《文選黃氏學》— 黃季剛著（NT$ 380）](https://theliberalartspress.github.io/books/00007.html)
+- [《漢書導讀（BOD）》— 李威熊著（NT$ 250）](https://theliberalartspress.github.io/books/00008.html)
+- [《宋代繪畫藝術成就之探研（BOD）》— 蔡秋來著（NT$ 400）](https://theliberalartspress.github.io/books/00009.html)
+- [《元吳草廬評述》— 袁 冀著（NT$ 300）](https://theliberalartspress.github.io/books/00011.html)
+- [《文心雕龍之創作論》— 黃春貴著（NT$ 300）](https://theliberalartspress.github.io/books/00012.html)
+- [《清末上海租界社會(BOD)》— 吳圳義著（NT$ 260）](https://theliberalartspress.github.io/books/00013.html)
+- [《董仲舒與西漢學術(BOD)》— 李威熊著（NT$ 350）](https://theliberalartspress.github.io/books/00014.html)
+- [《搜神後記研究》— 王國良著（NT$ 220）](https://theliberalartspress.github.io/books/00015.html)
+- [《馬遠繪畫之研究》— 高輝陽著（NT$ 350）](https://theliberalartspress.github.io/books/00018.html)
+
+## 結構化索引與 Sitemap
+- [全站 Sitemap 索引](https://theliberalartspress.github.io/sitemap.xml)
+- [核心頁面 Sitemap](https://theliberalartspress.github.io/sitemap-pages.xml)
+- [全館單書 Sitemap（Part 1～3）](https://theliberalartspress.github.io/books-part1.xml)
