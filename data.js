@@ -875,8 +875,53 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796609405809-b7gy",
+      "timestamp": "2026/12/07 10:10:05",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796609397043-5zml",
+      "timestamp": "2026/12/07 10:09:57",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王國維學術研究》(書碼: 00342) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796608932094-x20g",
+      "timestamp": "2026/12/07 10:02:12",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796608911237-x2wu",
+      "timestamp": "2026/12/07 10:01:51",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 132 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796557049941-1ly6",
+      "timestamp": "Sun Dec 06 2026 19:37:29 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796557037985-zx3h",
-      "timestamp": "2026/12/06 19:37:17",
+      "timestamp": "Sun Dec 06 2026 19:37:17 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 0 本、庫存 0 本、新增 0 本",
@@ -885,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796557017980-vh6v",
-      "timestamp": "2026/12/06 19:36:57",
+      "timestamp": "Sun Dec 06 2026 19:36:57 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 132 本、庫存 1 本、新增 17 本",
@@ -9828,51 +9873,6 @@ window.STATIC_DATA = {
       "details": "將《真空家鄉：清代民間秘密宗教史研究》加入新書上市【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190811914-4bz5",
-      "timestamp": "Mon Aug 31 2026 23:40:11 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《禮記集解 (平) 上、下冊》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190794099-lyku",
-      "timestamp": "Mon Aug 31 2026 23:39:54 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《聲韻學（下）》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190793143-9mqe",
-      "timestamp": "Mon Aug 31 2026 23:39:53 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《聲韻學（上）》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190758115-wv91",
-      "timestamp": "Mon Aug 31 2026 23:39:18 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《霧航（上 、中、下）》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190722973-5k94",
-      "timestamp": "Mon Aug 31 2026 23:38:42 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《先秦諸子易說通考》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -15145,16 +15145,16 @@ window.STATIC_DATA = {
       "title": "王國維學術研究",
       "author": "朱歧祥著",
       "year": "84年 平一",
-      "price": 280,
+      "price": 300,
       "isbn": "978-957-547-936-7",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00342.jpg",
+      "localCover": "assets/covers/00342.jpg",
       "intro": "從《人間詞話》的境界說到甲骨文與古史新證，王國維橫跨詞學、美學與古文字學，是近代學術轉型的指標人物。朱歧祥民國八十四年出版的《王國維學術研究》，列於「文史哲學集成」，著眼於王氏多元卻又內在相通的治學體系，探討其「二重證據法」與文學批評背後的思維脈絡，勾勒一代宗師的學術風範。",
-      "心得": "王國維治學之廣，往往讓後人只見其一端；朱歧祥自身深諳古文字學，剖析起王氏在甲骨金文與文史互證上的創見格外切中肯綮。全書視角開闊，讓人更能體會這位大師何以開百年風氣。",
-      "localCover": "assets/covers/00342.jpg"
+      "心得": "王國維治學之廣，往往讓後人只見其一端；朱歧祥自身深諳古文字學，剖析起王氏在甲骨金文與文史互證上的創見格外切中肯綮。全書視角開闊，讓人更能體會這位大師何以開百年風氣。"
     },
     {
       "id": "00343",
