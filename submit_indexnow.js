@@ -21,7 +21,7 @@ const urlList = [
     `https://${HOST}/authors_showcase.html`,
     `https://${HOST}/catalog.html`,
     `https://${HOST}/categories.html`,
-    `https://${HOST}/authors/`
+    `https://${HOST}/authors.html`
 ];
 
 for (const b of books) {

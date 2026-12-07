@@ -2416,7 +2416,8 @@ function App() {
       safeSetStorage('hide_china_mirror_banner', 'true');
     },
     className: "hover:bg-white/20 p-1 rounded-full transition text-white/80 hover:text-white cursor-pointer",
-    title: "不再提示"
+    title: "不再提示",
+    "aria-label": "關閉鏡像提示"
   }, /*#__PURE__*/React.createElement(Icon, {
     name: "X",
     size: 14
@@ -2531,6 +2532,7 @@ function App() {
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
     id: "main-cart-btn",
+    "aria-label": "開啟我的書包",
     onClick: () => setIsCartOpen(true),
     className: "relative bg-white/95 border border-[#DFD5C6] text-[var(--dark-color)] px-4 xl:px-5 py-2 rounded-full flex items-center gap-2 hover:bg-[var(--primary-color)] hover:text-white hover:border-[var(--primary-color)] transition-all shadow-sm font-sans font-bold group cursor-pointer overflow-visible"
   }, /*#__PURE__*/React.createElement(Icon, {
@@ -2543,6 +2545,7 @@ function App() {
     className: "cart-floating-badge"
   }, cart.length)), /*#__PURE__*/React.createElement("button", {
     type: "button",
+    "aria-label": "前往文史哲出版社官方臉書粉絲專頁",
     onClick: () => window.open('https://www.facebook.com/people/%E6%96%87%E5%8F%B2%E5%93%B2%E5%87%BA%E7%89%88%E7%A4%BE/61590146114229/?locale=zh_TW', '_blank'),
     className: "hidden sm:flex bg-[#1877F2] text-white px-4 py-2 rounded-full text-xs xl:text-sm font-sans items-center gap-1.5 hover:bg-[#145CB8] transition-all shadow-sm font-bold active:scale-95"
   }, /*#__PURE__*/React.createElement(Icon, {
@@ -2722,21 +2725,26 @@ function App() {
       className: `absolute inset-0 transition-opacity duration-1000 flex items-center justify-center ${idx === carouselIndex ? 'opacity-100 z-10' : 'opacity-0 z-0'}`
     };
     const bannerImgSrc = getCarouselImgSrc(c);
+    const shouldRenderImg = idx === carouselIndex || idx === 0;
     return /*#__PURE__*/React.createElement(SlideContainer, _extends({
       key: c.id || idx
-    }, slideProps), /*#__PURE__*/React.createElement("img", {
+    }, slideProps), shouldRenderImg && /*#__PURE__*/React.createElement("img", {
       src: bannerImgSrc,
       alt: "",
+      width: 1000,
+      height: 367,
       "aria-hidden": "true",
       loading: idx === 0 ? "eager" : "lazy",
-      fetchPriority: idx === 0 ? "high" : "auto",
+      fetchPriority: idx === 0 ? "high" : "low",
       decoding: "async",
       className: "absolute inset-0 w-full h-full object-cover blur-2xl scale-125 opacity-40 brightness-75 pointer-events-none"
-    }), /*#__PURE__*/React.createElement("img", {
+    }), shouldRenderImg && /*#__PURE__*/React.createElement("img", {
       src: bannerImgSrc,
       alt: c.title || "Banner",
+      width: 1000,
+      height: 367,
       loading: idx === 0 ? "eager" : "lazy",
-      fetchPriority: idx === 0 ? "high" : "auto",
+      fetchPriority: idx === 0 ? "high" : "low",
       decoding: "async",
       className: "relative z-10 w-full h-full object-contain mx-auto transition-transform duration-700 group-hover/slide:scale-[1.01]",
       onError: e => handleImgError(e, 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=1200')
@@ -2781,14 +2789,16 @@ function App() {
       className: "inline-flex items-center gap-1.5 bg-[#1877F2] hover:bg-[#166fe5] text-white font-sans font-bold text-xs px-4 py-2 rounded-full shadow transition-all hover:scale-105"
     }, /*#__PURE__*/React.createElement("span", null, isFbLink ? "點擊前往官方臉書粉絲專頁 ↗" : "點擊前往查看 ↗"));
   })(), carousels.length > 1 && /*#__PURE__*/React.createElement("div", {
-    className: "flex gap-1.5 ml-1"
+    className: "flex items-center gap-1 ml-1"
   }, carousels.map((_, dotIdx) => /*#__PURE__*/React.createElement("button", {
     key: dotIdx,
     type: "button",
     "aria-label": `切換至第 ${dotIdx + 1} 張輪播`,
     onClick: () => setCarouselIndex(dotIdx),
-    className: `w-2.5 h-2.5 rounded-full transition-all ${dotIdx === carouselIndex ? 'bg-[var(--primary-color)] w-6' : 'bg-stone-300 hover:bg-stone-400'}`
-  })))))), /*#__PURE__*/React.createElement("section", {
+    className: "p-2 flex items-center justify-center rounded-full"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: `block h-2.5 rounded-full transition-all ${dotIdx === carouselIndex ? 'bg-[var(--primary-color)] w-6' : 'bg-stone-400 hover:bg-stone-500 w-2.5'}`
+  }))))))), /*#__PURE__*/React.createElement("section", {
     id: "new-books",
     className: "mb-16 scroll-mt-24"
   }, /*#__PURE__*/React.createElement("div", {
@@ -2824,6 +2834,7 @@ function App() {
     className: "relative"
   }, /*#__PURE__*/React.createElement("button", {
     type: "button",
+    "aria-label": "向左捲動新書推薦",
     onClick: () => scrollSlider('left'),
     className: "absolute -left-3 md:-left-4 top-[45%] -translate-y-1/2 z-10 bg-white/90 backdrop-blur-md border border-[var(--border-color)] hover:bg-[var(--bg-light)] p-2.5 rounded-full text-[var(--text-dark)] shadow-md transition-all"
   }, /*#__PURE__*/React.createElement(Icon, {
@@ -2831,6 +2842,7 @@ function App() {
     size: 20
   })), /*#__PURE__*/React.createElement("button", {
     type: "button",
+    "aria-label": "向右捲動新書推薦",
     onClick: () => scrollSlider('right'),
     className: "absolute -right-3 md:-right-4 top-[45%] -translate-y-1/2 z-10 bg-white/90 backdrop-blur-md border border-[var(--border-color)] hover:bg-[var(--bg-light)] p-2.5 rounded-full text-[var(--text-dark)] shadow-md transition-all"
   }, /*#__PURE__*/React.createElement(Icon, {
@@ -2848,7 +2860,9 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "h-full relative group-hover/card:scale-105 transition-transform duration-500 rounded overflow-hidden shadow-md"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(getBookCoverSource(book), 400),
+    src: formatImageUrl(getBookCoverSource(book), 320),
+    width: 140,
+    height: 196,
     loading: "lazy",
     decoding: "async",
     className: "h-full w-auto object-contain rounded",
@@ -2983,7 +2997,9 @@ function App() {
   }, /*#__PURE__*/React.createElement("div", {
     className: "h-full relative group-hover:scale-105 transition-transform duration-500 rounded overflow-hidden shadow-md"
   }, /*#__PURE__*/React.createElement("img", {
-    src: formatImageUrl(getBookCoverSource(book), 400),
+    src: formatImageUrl(getBookCoverSource(book), 320),
+    width: 140,
+    height: 196,
     loading: "lazy",
     decoding: "async",
     className: "h-full w-auto object-contain rounded",
@@ -3627,8 +3643,12 @@ function App() {
     className: "mobao-cat-btn",
     style: { display: 'block', overflow: 'hidden', borderRadius: '9999px', padding: 0, cursor: 'pointer' }
   }, /*#__PURE__*/React.createElement("img", {
-    src: "assets/author_cat_avatar.png?v=20261206_02",
+    src: "assets/author_cat_avatar.png?v=20261207_02",
     alt: "作者名家典藏館",
+    width: 40,
+    height: 40,
+    loading: "lazy",
+    decoding: "async",
     className: "w-full h-full object-cover select-none pointer-events-none transition-transform duration-200 group-hover:scale-105",
     draggable: false
   }))), /* 📖 喜愛項目／最近閱讀（橫向可收折：平常收著，點左側展開鈕即可橫向滑出 🔍 搜索） */ /*#__PURE__*/React.createElement("div", {

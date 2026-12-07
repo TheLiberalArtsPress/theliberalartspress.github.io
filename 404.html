@@ -2,111 +2,195 @@
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>找不到頁面｜文史哲出版社</title>
 <meta name="robots" content="noindex, follow">
 <link rel="icon" type="image/png" href="https://theliberalartspress.github.io/mobao_avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html.font-large { font-size: 114%; }
   body {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #FAF6EF url('/assets/authors_hero_clean.jpg?v=20261206_07') center/cover no-repeat fixed;
+    color: #2D241E;
+    font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    html, body, div, p, span, h1, h2, form, main, header, nav { cursor: url('/cursor_default.png?v=20261113_05') 1 0, auto !important; }
+    a, button { cursor: url('/cursor_pointer.png?v=20261113_05') 4 0, pointer !important; }
+    input[type="text"], input[type="search"] { cursor: text !important; }
+  }
+  .ink-ripple {
+    position: fixed; border-radius: 50%; pointer-events: none; z-index: 99997; width: 56px; height: 56px;
+    transform: translate3d(-50%, -50%, 0) scale(0);
+    animation: inkRippleEffect 0.65s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+    background: radial-gradient(circle, rgba(140, 90, 43, 0.28) 0%, rgba(140, 90, 43, 0.08) 55%, transparent 75%);
+    border: 1px solid rgba(140, 90, 43, 0.35);
+  }
+  @keyframes inkRippleEffect {
+    0% { transform: translate3d(-50%, -50%, 0) scale(0.1); opacity: 0.95; }
+    60% { opacity: 0.55; }
+    100% { transform: translate3d(-50%, -50%, 0) scale(1); opacity: 0; }
+  }
+  .overlay {
+    flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 24px;
-    background: radial-gradient(circle at top, #281f18 0%, #120e0b 70%);
-    color: #efe7dc;
-    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: radial-gradient(rgba(120, 78, 36, 0.14) 1px, transparent 1px),
+                linear-gradient(180deg, rgba(250, 246, 239, 0.52) 0%, rgba(250, 246, 239, 0.72) 100%);
+    background-size: 22px 22px, 100% 100%;
   }
   .card {
     width: 100%;
-    max-width: 520px;
-    background: #1c1713;
-    border: 1px solid #352b22;
-    border-radius: 16px;
-    padding: 36px 28px;
+    max-width: 560px;
+    background: rgba(255, 253, 248, 0.94);
+    backdrop-filter: blur(14px);
+    border: 1.5px solid #DCC59A;
+    border-radius: 24px;
+    padding: 38px 28px;
     text-align: center;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    box-shadow: 0 20px 50px rgba(44, 34, 30, 0.18);
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    color: #6E471C;
+    background: rgba(255, 252, 245, 0.9);
+    border: 1px solid #C8A15E;
+    padding: 3px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
   }
   .code {
     font-family: "Noto Serif TC", Georgia, serif;
-    font-size: 56px;
-    font-weight: 700;
-    color: #e09f4c;
+    font-size: 62px;
+    font-weight: 900;
     line-height: 1;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
+    background: linear-gradient(135deg, #4B1310 0%, #8B261E 45%, #B87A35 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
   h1 {
     font-family: "Noto Serif TC", Georgia, serif;
     font-size: 22px;
+    font-weight: 900;
     margin-bottom: 10px;
-    color: #f7f1e8;
+    color: #2C221E;
   }
   p {
     font-size: 14px;
-    color: #b7aa9b;
-    line-height: 1.7;
+    color: #5C4D40;
+    line-height: 1.75;
     margin-bottom: 22px;
   }
   .search-form {
     display: flex;
     gap: 8px;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
   }
   .search-form input {
     flex: 1;
-    padding: 11px 14px;
-    border-radius: 10px;
-    border: 1px solid #3e3228;
-    background: #130f0c;
-    color: #f5efe6;
+    padding: 11px 16px;
+    border-radius: 999px;
+    border: 1.5px solid #D4B57E;
+    background: #FFFDF9;
+    color: #2D241E;
     font-size: 14px;
     outline: none;
   }
-  .search-form input:focus { border-color: #e09f4c; }
+  .search-form input:focus { border-color: #8B261E; }
   .search-form button {
-    padding: 11px 18px;
+    padding: 11px 20px;
     border: none;
-    border-radius: 10px;
-    background: #e09f4c;
-    color: #1c140d;
+    border-radius: 999px;
+    background: #8B261E;
+    color: #FFF;
     font-weight: 700;
     font-size: 14px;
-    cursor: pointer;
   }
+  .search-form button:hover { background: #6E441E; }
   .actions {
     display: flex;
-    gap: 10px;
+    gap: 9px;
     justify-content: center;
     flex-wrap: wrap;
   }
   .btn {
     display: inline-block;
-    padding: 10px 18px;
-    border-radius: 10px;
+    padding: 9px 16px;
+    border-radius: 999px;
     text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    border: 1px solid #3e3228;
-    color: #e5dacb;
-    background: #241d18;
+    font-size: 13.5px;
+    font-weight: 700;
+    border: 1px solid #DCCBB5;
+    color: #3D3126;
+    background: #F4EDE2;
+    transition: background 0.18s, color 0.18s, border-color 0.18s;
   }
-  .btn:hover { border-color: #e09f4c; color: #f6c987; }
+  .btn:hover { background: #8B261E; color: #FFF; border-color: #8B261E; }
+  .btn.primary { background: #8B261E; color: #FFF; border-color: #8B261E; }
+  .btn.primary:hover { background: #6E441E; }
+
+  html.theme-eyecare .overlay {
+    background: radial-gradient(rgba(229, 188, 126, 0.14) 1px, transparent 1px),
+                linear-gradient(180deg, rgba(22, 17, 14, 0.80) 0%, rgba(22, 17, 14, 0.90) 100%);
+    background-size: 22px 22px, 100% 100%;
+  }
+  html.theme-eyecare .card { background: rgba(33, 26, 21, 0.94); border-color: rgba(212, 175, 106, 0.45); color: #EFE6D8; }
+  html.theme-eyecare .code { background: linear-gradient(135deg, #D9A86A, #F5D5A3); -webkit-background-clip: text; background-clip: text; }
+  html.theme-eyecare h1 { color: #FAF3E6; }
+  html.theme-eyecare p { color: #C8B8A2; }
+  html.theme-eyecare .kicker { background: rgba(28, 22, 18, 0.9); color: #E8C99B; }
+  html.theme-eyecare .search-form input { background: #16110E; color: #FAF3E6; border-color: #5A4532; }
+  html.theme-eyecare .btn { background: #2A211B; color: #EFE6D8; border-color: #4A3A2E; }
+  html.theme-eyecare .btn.primary { background: #8C5A2B; color: #FFF; border-color: #D4AF6A; }
 </style>
 </head>
 <body>
+<div class="overlay">
   <main class="card">
+    <div class="kicker">THE LIBERAL ARTS PRESS · SINCE 1971</div>
     <div class="code">404</div>
     <h1>找不到這個書目或頁面</h1>
-    <p>您造訪的網址可能已搬移或不存在。您可以直接搜尋書名、作者、ISBN，或返回文史哲出版社官方首頁與全館總目錄。</p>
-    <form class="search-form" onsubmit="event.preventDefault(); var q=this.q.value.trim(); location.href=q?('/index.html?search='+encodeURIComponent(q)):'/index.html';">
-      <input type="text" name="q" placeholder="輸入書名、作者或書碼搜尋..." aria-label="搜尋全館圖書">
+    <p>您造訪的網址可能已更新或不存在。您可以直接搜尋書名、作者或書碼，或由下方快速前往文史哲出版社各分頁。</p>
+    <form class="search-form" onsubmit="event.preventDefault(); var q=this.q.value.trim(); location.href=q?('/?search='+encodeURIComponent(q)):'/';">
+      <input type="search" name="q" placeholder="輸入書名、作者或書碼搜尋…" aria-label="搜尋全館圖書">
       <button type="submit">搜尋</button>
     </form>
     <div class="actions">
-      <a href="/index.html" class="btn">🏠 返回官方首頁</a>
-      <a href="/catalog.html" class="btn">📚 瀏覽全館總目錄</a>
+      <a href="/" class="btn primary">🏠 返回官網首頁</a>
+      <a href="/catalog.html" class="btn">📚 全館總目錄</a>
+      <a href="/authors_showcase.html" class="btn">🏛️ 作者典藏館</a>
+      <a href="/categories.html" class="btn">🗂️ 書系總覽</a>
+      <a href="/contact.html" class="btn">✉️ 聯絡我們</a>
     </div>
   </main>
+</div>
+<script>
+(function(){
+  try{
+    var ap=function(){
+      document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');
+      document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');
+    };
+    ap();
+    window.addEventListener('storage',ap);
+  }catch(_){}
+  document.addEventListener('click',function(e){
+    var r=document.createElement('span');r.className='ink-ripple';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';
+    document.body.appendChild(r);setTimeout(function(){r.remove();},680);
+  },{passive:true});
+})();
+</script>
 </body>
 </html>

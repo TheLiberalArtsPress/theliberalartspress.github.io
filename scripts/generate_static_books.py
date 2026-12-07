@@ -465,7 +465,7 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "文史哲首頁", "item": f"{BASE_URL}/"},
-                    {"@type": "ListItem", "position": 2, "name": parent_name, "item": f"{BASE_URL}/categories.html" if is_cat else f"{BASE_URL}/{folder}/"},
+                    {"@type": "ListItem", "position": 2, "name": parent_name, "item": f"{BASE_URL}/categories.html" if is_cat else f"{BASE_URL}/authors.html"},
                     {"@type": "ListItem", "position": 3, "name": name, "item": page_url},
                 ],
             },
@@ -527,7 +527,7 @@ html.font-large{{font-size:114%}}
   <header class="topbar">
     <a class="brand" href="/">{brand}</a>
     <nav class="nav">
-      <a href="{"/categories.html" if is_cat else f"/{folder}/"}">{parent_name}</a>
+      <a href="{"/categories.html" if is_cat else "/authors.html"}">{parent_name}</a>
       <a href="/catalog.html">全館總目錄</a>
       <a href="/about.html">關於我們</a>
       <a href="/contact.html">聯絡我們</a>
@@ -559,10 +559,10 @@ html.font-large{{font-size:114%}}
 def build_index_page(kind: str, groups: list, total_books: int) -> str:
     is_cat = kind == "category"
     folder = "categories" if is_cat else "authors"
-    asset_prefix = "" if is_cat else "../"
-    card_prefix = "categories/" if is_cat else ""
-    canon_url = f"{BASE_URL}/categories.html" if is_cat else f"{BASE_URL}/{folder}/"
-    self_href = "/categories.html" if is_cat else f"/{folder}/"
+    asset_prefix = ""
+    card_prefix = f"{folder}/"
+    canon_url = f"{BASE_URL}/categories.html" if is_cat else f"{BASE_URL}/authors.html"
+    self_href = "/categories.html" if is_cat else "/authors.html"
     heading = f"全館書系分類總覽" if is_cat else f"學者作者名錄"
     sub = f"共 {len(groups)} 大經典書系・典藏 {total_books:,} 冊人文學術著作" if is_cat else f"匯聚 {len(groups):,} 位華文學界名師與文史作家・典藏 {total_books:,} 冊著作"
     title = f"全館書系分類總覽（共 {len(groups)} 系列）｜文史哲出版社" if is_cat else f"學者作者名錄（共 {len(groups)} 位）｜文史哲出版社"
@@ -866,7 +866,7 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
   {''.join(sections)}
 </div>
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
-<footer>文史哲出版社有限公司（1971年創立）｜ <a href="/">官方首頁</a> · <a href="/about.html">關於我們</a> · <a href="/president.html">關於社長</a> · <a href="/contact.html">聯絡我們</a> · <a href="/categories.html">書系總覽</a> · <a href="/authors/">作者名錄</a></footer>
+<footer>文史哲出版社有限公司（1971年創立）｜ <a href="/">官方首頁</a> · <a href="/about.html">關於我們</a> · <a href="/president.html">關於社長</a> · <a href="/contact.html">聯絡我們</a> · <a href="/categories.html">書系總覽</a> · <a href="/authors.html">作者名錄</a></footer>
 <script>
 (function(){{
   try{{var ap=function(){{document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
@@ -995,7 +995,11 @@ def main():
     for name, slug, items in cat_groups:
         write_text(f"categories/{slug}.html", build_collection_page("category", name, slug, items))
 
-    write_text("authors/index.html", build_index_page("author", author_groups, len(books)))
+    write_text("authors.html", build_index_page("author", author_groups, len(books)))
+    write_text(
+        "authors/index.html",
+        f'<!DOCTYPE html><html lang="zh-TW"><head><meta charset="UTF-8"><link rel="canonical" href="{BASE_URL}/authors.html"><meta http-equiv="refresh" content="0;url=/authors.html"><title>學者作者名錄｜文史哲出版社</title><script>location.replace("/authors.html");</script></head><body><a href="/authors.html">前往學者作者名錄</a></body></html>\n',
+    )
     for name, slug, items in author_groups:
         write_text(f"authors/{slug}.html", build_collection_page("author", name, slug, items))
 
@@ -1018,7 +1022,7 @@ def main():
         f"  <url><loc>{BASE_URL}/authors_showcase.html</loc></url>",
         f"  <url><loc>{BASE_URL}/catalog.html</loc></url>",
         f"  <url><loc>{BASE_URL}/categories.html</loc></url>",
-        f"  <url><loc>{BASE_URL}/authors/</loc></url>",
+        f"  <url><loc>{BASE_URL}/authors.html</loc></url>",
     ]
     write_urlset("sitemap-pages.xml", page_entries)
 

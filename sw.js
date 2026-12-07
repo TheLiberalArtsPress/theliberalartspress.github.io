@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'lapen-cache-20261207_01';
+﻿const CACHE_NAME = 'lapen-cache-20261207_02';
 const PRECACHE_URLS = [
   './',
   './manifest.json',
@@ -8,7 +8,7 @@ const PRECACHE_URLS = [
   './assets/vendor/react.min.js',
   './assets/vendor/react-dom.min.js',
   './init_data.js?v=20261116_01',
-  './app.js?v=20261207_01',
+  './app.min.js?v=20261207_02',
   './authors_showcase.html',
   './about.html',
   './president.html',
