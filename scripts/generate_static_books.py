@@ -197,6 +197,10 @@ def build_book_page(book: dict, cat_slug: str, author_slug: str, author_clean: s
     return f"""<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+<!-- Google Tag Manager -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TX6K56FD"></script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>《{esc(title)}》- {esc(author_raw)}｜文史哲出版社</title>
@@ -475,6 +479,10 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
     return f"""<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+<!-- Google Tag Manager -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TX6K56FD"></script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(title)}</title>
@@ -574,6 +582,10 @@ def build_index_page(kind: str, groups: list, total_books: int) -> str:
     return f"""<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+<!-- Google Tag Manager -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TX6K56FD"></script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>{esc(title)}</title>
@@ -756,6 +768,10 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
     return f"""<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+  <!-- Google Tag Manager -->
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}dataLayer.push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TX6K56FD"></script>
+  <!-- End Google Tag Manager -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>文史哲出版社 全館圖書總目錄（{total_books}冊學術典籍目錄與單書專頁索引）</title>

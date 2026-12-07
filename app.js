@@ -1257,6 +1257,21 @@ function App() {
       }
     } catch (e) {}
   }, [isEyeCare]);
+  useEffect(() => {
+    if (!selectedBookDetail) return;
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'view_book',
+        book_id: String(selectedBookDetail.id || ''),
+        book_title: selectedBookDetail.title || '',
+        book_author: selectedBookDetail.author || '',
+        book_category: selectedBookDetail.category || '',
+        book_price: Number(selectedBookDetail.price) || 0
+      });
+    } catch (_) {}
+  }, [selectedBookDetail]);
+
   const checkRateLimit = useCallback(() => {
     return true;
   }, []);
@@ -2141,6 +2156,15 @@ function App() {
     showMsg(`已加入書包: 《${book.title}》`);
     try {
       window.dispatchEvent(new CustomEvent('mobaoAddToCart', { detail: { title: book.title } }));
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'add_to_cart',
+        book_id: String(book.id || ''),
+        book_title: book.title || '',
+        book_author: book.author || '',
+        book_category: book.category || '',
+        book_price: Number(book.price) || 0
+      });
     } catch (_) {}
   };
   const removeFromCart = id => setCart(prev => prev.filter(i => i.id !== id));
