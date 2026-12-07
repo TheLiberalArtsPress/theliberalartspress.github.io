@@ -304,7 +304,7 @@ html.font-large{{font-size:114%}}
       <div class="head-title">📖 圖書詳細資訊</div>
       <div class="head-actions">
         <a href="../catalog.html">📚 全館總目錄</a>
-        <a href="../index.html">✕ 返回首頁</a>
+        <a href="/">✕ 返回首頁</a>
       </div>
     </div>
     <div class="modal-body">
@@ -353,12 +353,12 @@ html.font-large{{font-size:114%}}
       </div>
     </div>
     <div class="cta-bar">
-      <a href="../index.html?book={quote(bid)}" class="cta-sec">💬 讀後心得交流</a>
-      <a href="../index.html?book={quote(bid)}&amp;add=1" class="cta-pri">🛒 一鍵加入書包</a>
+      <a href="/?book={quote(bid)}" class="cta-sec">💬 讀後心得交流</a>
+      <a href="/?book={quote(bid)}&amp;add=1" class="cta-pri">🛒 一鍵加入書包</a>
     </div>
   </article>
   <footer class="site-foot">
-    文史哲出版社有限公司 ｜ 創立於1971年 ｜ <a href="../index.html">官方首頁</a> ｜ <a href="../about.html">關於我們</a> ｜ <a href="../contact.html">聯絡我們</a> ｜ <a href="../catalog.html">全館圖書總目錄</a> ｜ lapentw@gmail.com
+    文史哲出版社有限公司 ｜ 創立於1971年 ｜ <a href="/">官方首頁</a> ｜ <a href="/about.html">關於我們</a> ｜ <a href="/contact.html">聯絡我們</a> ｜ <a href="/catalog.html">全館圖書總目錄</a> ｜ lapentw@gmail.com
   </footer>
 </div>
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
@@ -421,7 +421,7 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
         desc = f"文史哲出版社〈{name}〉書系共收錄 {count} 冊學術典籍，包含《{sample_titles}》等專業著作。"
         h1 = f"〈{name}〉"
         sub = f"本系列共收錄 <strong style=\"color:#e09f4c\">{count}</strong> 冊專業學術典籍"
-        cta_href = f"../index.html?category={quote(name)}"
+        cta_href = f"/?category={quote(name)}"
         cta_txt = "🔍 在主站開啟此書系篩選"
         parent_name = "全館書系總覽"
         brand = "📚 文史哲出版社｜書系典藏"
@@ -430,7 +430,7 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
         desc = f"文史哲出版社〈{name}〉學者著作專頁，全館共收錄 {count} 冊學術典籍，包含《{sample_titles}》等。"
         h1 = name
         sub = f"本館共收錄 <strong style=\"color:#e09f4c\">{count}</strong> 冊著作"
-        cta_href = f"../index.html?author={quote(name)}"
+        cta_href = f"/?author={quote(name)}"
         cta_txt = "🔍 在主站搜尋此作者"
         parent_name = "學者作者名錄"
         brand = "👤 文史哲出版社｜學者專頁"
@@ -465,7 +465,7 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "文史哲首頁", "item": f"{BASE_URL}/"},
-                    {"@type": "ListItem", "position": 2, "name": parent_name, "item": f"{BASE_URL}/{folder}/index.html"},
+                    {"@type": "ListItem", "position": 2, "name": parent_name, "item": f"{BASE_URL}/{folder}/"},
                     {"@type": "ListItem", "position": 3, "name": name, "item": page_url},
                 ],
             },
@@ -525,13 +525,13 @@ html.font-large{{font-size:114%}}
 <body>
 <div class="wrap">
   <header class="topbar">
-    <a class="brand" href="../index.html">{brand}</a>
+    <a class="brand" href="/">{brand}</a>
     <nav class="nav">
-      <a href="index.html">{parent_name}</a>
-      <a href="../catalog.html">全館總目錄</a>
-      <a href="../about.html">關於我們</a>
-      <a href="../contact.html">聯絡我們</a>
-      <a href="../index.html">返回首頁</a>
+      <a href="/{folder}/">{parent_name}</a>
+      <a href="/catalog.html">全館總目錄</a>
+      <a href="/about.html">關於我們</a>
+      <a href="/contact.html">聯絡我們</a>
+      <a href="/">返回首頁</a>
     </nav>
   </header>
   <section class="hero">
@@ -542,7 +542,7 @@ html.font-large{{font-size:114%}}
     <a class="cta" href="{cta_href}">{cta_txt}</a>
   </section>
   <main class="grid">{''.join(cards)}</main>
-  <footer>文史哲出版社有限公司 ｜ <a href="../index.html">官方首頁</a> ｜ <a href="../about.html">關於我們</a> ｜ <a href="../contact.html">聯絡我們</a> ｜ <a href="../catalog.html">全館圖書總目錄</a></footer>
+  <footer>文史哲出版社有限公司 ｜ <a href="/">官方首頁</a> ｜ <a href="/about.html">關於我們</a> ｜ <a href="/contact.html">聯絡我們</a> ｜ <a href="/catalog.html">全館圖書總目錄</a></footer>
 </div>
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
 <script>
@@ -576,7 +576,7 @@ def build_index_page(kind: str, groups: list, total_books: int) -> str:
 <meta name="description" content="文史哲出版社全館 {total_books} 冊學術典籍索引。">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="../mobao_avatar.png">
-<link rel="canonical" href="{BASE_URL}/{folder}/index.html">
+<link rel="canonical" href="{BASE_URL}/{folder}/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
 <style>
@@ -641,15 +641,15 @@ html.theme-eyecare .ink-ripple{{background:radial-gradient(circle,rgba(245,194,1
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <a href="../index.html" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <a href="/" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
     <nav class="top-nav">
-      <a href="../index.html">官網首頁</a>
-      <a href="../about.html">關於我們</a>
-      <a href="../president.html">關於社長</a>
-      <a href="../contact.html">聯絡我們</a>
-      <a href="../authors_showcase.html">作者典藏館</a>
-      <a href="../catalog.html">全館總目錄</a>
-      <a href="index.html" class="active">{"書系總覽" if is_cat else "作者名錄"}</a>
+      <a href="/">官網首頁</a>
+      <a href="/about.html">關於我們</a>
+      <a href="/president.html">關於社長</a>
+      <a href="/contact.html">聯絡我們</a>
+      <a href="/authors_showcase.html">作者典藏館</a>
+      <a href="/catalog.html">全館總目錄</a>
+      <a href="/{folder}/" class="active">{"書系總覽" if is_cat else "作者名錄"}</a>
     </nav>
   </div>
 </header>
@@ -669,7 +669,7 @@ html.theme-eyecare .ink-ripple{{background:radial-gradient(circle,rgba(245,194,1
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
 <footer class="site-footer">
   文史哲出版社有限公司（1971年創立）｜
-  <a href="../index.html">官網首頁</a> · <a href="../about.html">關於我們</a> · <a href="../president.html">關於社長</a> · <a href="../contact.html">聯絡我們</a> · <a href="../catalog.html">全館書目</a>
+  <a href="/">官網首頁</a> · <a href="/about.html">關於我們</a> · <a href="/president.html">關於社長</a> · <a href="/contact.html">聯絡我們</a> · <a href="/catalog.html">全館書目</a>
 </footer>
 <script>
 (function(){{
@@ -833,15 +833,15 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <a href="index.html" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <a href="/" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
     <nav class="top-nav">
-      <a href="index.html">官網首頁</a>
-      <a href="about.html">關於我們</a>
-      <a href="president.html">關於社長</a>
-      <a href="contact.html">聯絡我們</a>
-      <a href="authors_showcase.html">作者典藏館</a>
-      <a href="categories/index.html">書系總覽</a>
-      <a href="catalog.html" class="active">全館總目錄</a>
+      <a href="/">官網首頁</a>
+      <a href="/about.html">關於我們</a>
+      <a href="/president.html">關於社長</a>
+      <a href="/contact.html">聯絡我們</a>
+      <a href="/authors_showcase.html">作者典藏館</a>
+      <a href="/categories/">書系總覽</a>
+      <a href="/catalog.html" class="active">全館總目錄</a>
     </nav>
   </div>
 </header>
@@ -862,7 +862,7 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
   {''.join(sections)}
 </div>
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
-<footer>文史哲出版社有限公司（1971年創立）｜ <a href="index.html">官方首頁</a> · <a href="about.html">關於我們</a> · <a href="president.html">關於社長</a> · <a href="contact.html">聯絡我們</a> · <a href="categories/index.html">書系總覽</a> · <a href="authors/index.html">作者名錄</a></footer>
+<footer>文史哲出版社有限公司（1971年創立）｜ <a href="/">官方首頁</a> · <a href="/about.html">關於我們</a> · <a href="/president.html">關於社長</a> · <a href="/contact.html">聯絡我們</a> · <a href="/categories/">書系總覽</a> · <a href="/authors/">作者名錄</a></footer>
 <script>
 (function(){{
   try{{var ap=function(){{document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
@@ -918,8 +918,7 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
 def write_urlset(filename: str, entries: list):
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-        '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     ]
     lines.extend(entries)
     lines.append("</urlset>")
@@ -994,50 +993,32 @@ def main():
 
     write_text("catalog.html", build_catalog_html(cat_groups, len(books)))
 
-    core_entries = [
-        f"  <url><loc>{BASE_URL}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>",
-        f"  <url><loc>{BASE_URL}/catalog.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>",
-        f"  <url><loc>{BASE_URL}/categories/index.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/authors/index.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>",
-    ]
-    for _, slug, _ in cat_groups:
-        core_entries.append(
-            f"  <url><loc>{BASE_URL}/categories/{slug}.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>"
-        )
-    for _, slug, _ in author_groups:
-        core_entries.append(
-            f"  <url><loc>{BASE_URL}/authors/{slug}.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>"
-        )
-
     book_entries = []
     for b in books:
         bid = str(b.get("id", "")).strip()
         if not bid:
             continue
         sf = quote(safe_filename(bid))
-        img = cover_abs_url(b)
-        title = esc(b.get("title", ""))
-        book_entries.append(
-            f"  <url><loc>{BASE_URL}/books/{sf}.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>"
-            f"<image:image><image:loc>{esc(img)}</image:loc><image:title>{title}</image:title></image:image></url>"
-        )
+        book_entries.append(f"  <url><loc>{BASE_URL}/books/{sf}.html</loc></url>")
 
-    # 1) 核心獨立頁面 Sitemap（首頁、關於我們、關於社長、聯絡我們、作者典藏館、全館總目錄）
+    # 1) 核心獨立頁面 Sitemap（首頁、關於我們、關於社長、聯絡我們、作者典藏館、全館總目錄、書系總覽、作者名錄）
     page_entries = [
-        f"  <url><loc>{BASE_URL}/</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>",
-        f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/president.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/contact.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/authors_showcase.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/catalog.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>",
+        f"  <url><loc>{BASE_URL}/</loc></url>",
+        f"  <url><loc>{BASE_URL}/about.html</loc></url>",
+        f"  <url><loc>{BASE_URL}/president.html</loc></url>",
+        f"  <url><loc>{BASE_URL}/contact.html</loc></url>",
+        f"  <url><loc>{BASE_URL}/authors_showcase.html</loc></url>",
+        f"  <url><loc>{BASE_URL}/catalog.html</loc></url>",
+        f"  <url><loc>{BASE_URL}/categories/</loc></url>",
+        f"  <url><loc>{BASE_URL}/authors/</loc></url>",
     ]
     write_urlset("sitemap-pages.xml", page_entries)
 
-    # 2) 全館獨立書籍靜態頁 (/books/ID.html)
+    # 2) 全館獨立書籍靜態頁（全新檔名 books-part1~3.xml，每檔上限 1,000 筆、無 <image:image> 極簡化）
     sub_sitemaps = ["sitemap-pages.xml"]
-    chunk_size = 900
+    chunk_size = 1000
     for idx, start in enumerate(range(0, len(book_entries), chunk_size), start=1):
-        fname = f"sitemap-books-{idx}.xml"
+        fname = f"books-part{idx}.xml"
         write_urlset(fname, book_entries[start : start + chunk_size])
         sub_sitemaps.append(fname)
 

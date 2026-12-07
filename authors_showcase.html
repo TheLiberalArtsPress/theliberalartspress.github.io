@@ -615,15 +615,15 @@ html.theme-eyecare .ink-ripple {
 <body>
 <header class="site-header">
   <div class="site-header-inner">
-    <a href="index.html" target="_top" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <a href="/" target="_top" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
     <nav class="top-nav" aria-label="主要導覽">
-      <a href="index.html" target="_top">官網首頁</a>
-      <a href="about.html" target="_top">關於我們</a>
-      <a href="president.html" target="_top">關於社長</a>
-      <a href="contact.html" target="_top">聯絡我們</a>
-      <a href="authors_showcase.html" class="active" aria-current="page">作者典藏館</a>
-      <a href="catalog.html" target="_top">全館總目錄</a>
-      <a href="categories/index.html" target="_top">書系總覽</a>
+      <a href="/" target="_top">官網首頁</a>
+      <a href="/about.html" target="_top">關於我們</a>
+      <a href="/president.html" target="_top">關於社長</a>
+      <a href="/contact.html" target="_top">聯絡我們</a>
+      <a href="/authors_showcase.html" class="active" aria-current="page">作者典藏館</a>
+      <a href="/catalog.html" target="_top">全館總目錄</a>
+      <a href="/categories/" target="_top">書系總覽</a>
     </nav>
   </div>
 </header>
@@ -844,7 +844,7 @@ function openAuthor(name) {
   document.getElementById('mBio').textContent = a.bio;
   document.getElementById('mBookCount').textContent = `全館共收錄 ${a.count} 冊著作（點擊任一書籍將開啟官網單書詳情）`;
   document.getElementById('mBooks').innerHTML = a.books.map(b => `
-    <a class="mb-item" href="index.html?book=${encodeURIComponent(b.id)}" target="_top">
+    <a class="mb-item" href="/?book=${encodeURIComponent(b.id)}" target="_top">
       <img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.display='none'">
       <div>
         <div class="mb-title">${esc(b.title)}</div>
@@ -1054,7 +1054,7 @@ document.getElementById('globalSearch').addEventListener('input', e => {
       } else if (window.history.length > 1 && document.referrer && document.referrer.indexOf(location.origin) === 0) {
         window.history.back();
       } else {
-        window.location.href = 'index.html';
+        window.location.href = '/';
       }
     });
   }
