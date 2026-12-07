@@ -875,8 +875,35 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796631881118-j2tg",
+      "timestamp": "2026/12/07 16:24:41",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《齊梁麗辭衡論》(書碼: 00138) 定價 NT$ 680、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796630933058-5i7y",
+      "timestamp": "2026/12/07 16:08:53",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 133 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796609557956-16la",
+      "timestamp": "Mon Dec 07 2026 10:12:37 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796609405809-b7gy",
-      "timestamp": "2026/12/07 10:10:05",
+      "timestamp": "Mon Dec 07 2026 10:10:05 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +912,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796609397043-5zml",
-      "timestamp": "2026/12/07 10:09:57",
+      "timestamp": "Mon Dec 07 2026 10:09:57 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《王國維學術研究》(書碼: 00342) 定價 NT$ 300、庫存 20",
@@ -894,7 +921,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796608932094-x20g",
-      "timestamp": "2026/12/07 10:02:12",
+      "timestamp": "Mon Dec 07 2026 10:02:12 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 0 本、庫存 0 本、新增 0 本",
@@ -903,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796608911237-x2wu",
-      "timestamp": "2026/12/07 10:01:51",
+      "timestamp": "Mon Dec 07 2026 10:01:51 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 132 本、庫存 1 本、新增 17 本",
@@ -9846,33 +9873,6 @@ window.STATIC_DATA = {
       "details": "修改書籍《霧航（上 、中、下）》(書碼: 08160) 定價 NT$ 1800、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190900104-3szs",
-      "timestamp": "Mon Aug 31 2026 23:41:40 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《中國文字學叢談》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190885410-w26k",
-      "timestamp": "Mon Aug 31 2026 23:41:25 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《清代祕密會黨史研究》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190862326-k3rd",
-      "timestamp": "Mon Aug 31 2026 23:41:02 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《真空家鄉：清代民間秘密宗教史研究》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -11961,16 +11961,16 @@ window.STATIC_DATA = {
       "title": "齊梁麗辭衡論",
       "author": "陳松雄著",
       "year": "75年 平一",
-      "price": 650,
+      "price": 680,
       "isbn": "978-957-547-344-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00138.jpg",
+      "localCover": "assets/covers/00138.jpg",
       "intro": "六朝文章至齊梁而臻於華美極致，對偶、聲韻、用典與色彩鋪陳皆趨於精工細密，「麗辭」遂成為衡量當時文風的核心尺度。陳松雄繼研究陸贄之後，於民國七十五年再推專著，重審《文心雕龍》以降的麗辭觀念，分析齊梁文士如何在形式雕琢中追求感官與情韻的平衡。",
-      "心得": "歷來文學批評對齊梁麗辭常存「唯美即空洞」的成見，本書則採取公允持平的「衡論」態度。作者細心剖析形式技巧背後的審美自覺，引導讀者用更寬容而內行的眼光欣賞六朝駢麗之美。",
-      "localCover": "assets/covers/00138.jpg"
+      "心得": "歷來文學批評對齊梁麗辭常存「唯美即空洞」的成見，本書則採取公允持平的「衡論」態度。作者細心剖析形式技巧背後的審美自覺，引導讀者用更寬容而內行的眼光欣賞六朝駢麗之美。"
     },
     {
       "id": "00139",
@@ -15147,14 +15147,14 @@ window.STATIC_DATA = {
       "year": "84年 平一",
       "price": 300,
       "isbn": "978-957-547-936-7",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00342.jpg",
-      "localCover": "assets/covers/00342.jpg",
       "intro": "從《人間詞話》的境界說到甲骨文與古史新證，王國維橫跨詞學、美學與古文字學，是近代學術轉型的指標人物。朱歧祥民國八十四年出版的《王國維學術研究》，列於「文史哲學集成」，著眼於王氏多元卻又內在相通的治學體系，探討其「二重證據法」與文學批評背後的思維脈絡，勾勒一代宗師的學術風範。",
-      "心得": "王國維治學之廣，往往讓後人只見其一端；朱歧祥自身深諳古文字學，剖析起王氏在甲骨金文與文史互證上的創見格外切中肯綮。全書視角開闊，讓人更能體會這位大師何以開百年風氣。"
+      "心得": "王國維治學之廣，往往讓後人只見其一端；朱歧祥自身深諳古文字學，剖析起王氏在甲骨金文與文史互證上的創見格外切中肯綮。全書視角開闊，讓人更能體會這位大師何以開百年風氣。",
+      "localCover": "assets/covers/00342.jpg"
     },
     {
       "id": "00343",
