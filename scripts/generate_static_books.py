@@ -465,7 +465,7 @@ def build_collection_page(kind: str, name: str, slug: str, items: list) -> str:
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "文史哲首頁", "item": f"{BASE_URL}/"},
-                    {"@type": "ListItem", "position": 2, "name": parent_name, "item": f"{BASE_URL}/{folder}/"},
+                    {"@type": "ListItem", "position": 2, "name": parent_name, "item": f"{BASE_URL}/categories.html" if is_cat else f"{BASE_URL}/{folder}/"},
                     {"@type": "ListItem", "position": 3, "name": name, "item": page_url},
                 ],
             },
@@ -527,7 +527,7 @@ html.font-large{{font-size:114%}}
   <header class="topbar">
     <a class="brand" href="/">{brand}</a>
     <nav class="nav">
-      <a href="/{folder}/">{parent_name}</a>
+      <a href="{"/categories.html" if is_cat else f"/{folder}/"}">{parent_name}</a>
       <a href="/catalog.html">全館總目錄</a>
       <a href="/about.html">關於我們</a>
       <a href="/contact.html">聯絡我們</a>
@@ -559,12 +559,16 @@ html.font-large{{font-size:114%}}
 def build_index_page(kind: str, groups: list, total_books: int) -> str:
     is_cat = kind == "category"
     folder = "categories" if is_cat else "authors"
+    asset_prefix = "" if is_cat else "../"
+    card_prefix = "categories/" if is_cat else ""
+    canon_url = f"{BASE_URL}/categories.html" if is_cat else f"{BASE_URL}/{folder}/"
+    self_href = "/categories.html" if is_cat else f"/{folder}/"
     heading = f"全館書系分類總覽" if is_cat else f"學者作者名錄"
     sub = f"共 {len(groups)} 大經典書系・典藏 {total_books:,} 冊人文學術著作" if is_cat else f"匯聚 {len(groups):,} 位華文學界名師與文史作家・典藏 {total_books:,} 冊著作"
     title = f"全館書系分類總覽（共 {len(groups)} 系列）｜文史哲出版社" if is_cat else f"學者作者名錄（共 {len(groups)} 位）｜文史哲出版社"
     placeholder = "🔍 搜尋書系分類名稱…" if is_cat else "🔍 搜尋作者姓名…"
     cards = "".join(
-        f'<a class="c-card" href="{slug}.html"><div class="c-name">{esc(name)}</div><div class="c-cnt">{len(items)} 冊</div></a>'
+        f'<a class="c-card" href="{card_prefix}{slug}.html"><div class="c-name">{esc(name)}</div><div class="c-cnt">{len(items)} 冊</div></a>'
         for name, slug, items in groups
     )
     return f"""<!DOCTYPE html>
@@ -575,16 +579,16 @@ def build_index_page(kind: str, groups: list, total_books: int) -> str:
 <title>{esc(title)}</title>
 <meta name="description" content="文史哲出版社全館 {total_books} 冊學術典籍索引。">
 <meta name="robots" content="index, follow">
-<link rel="icon" type="image/png" href="../mobao_avatar.png">
-<link rel="canonical" href="{BASE_URL}/{folder}/">
+<link rel="icon" type="image/png" href="{asset_prefix}mobao_avatar.png">
+<link rel="canonical" href="{canon_url}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
 <style>
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{min-height:100vh;background:#FAF6EF;color:#2D241E;font-family:"Noto Sans TC",-apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif;line-height:1.65}}
 @media (hover: hover) and (pointer: fine){{
-  html,body,div,p,span,h1,h2,h3,h4,li,ul,ol,header,nav,main,footer,section,article{{cursor:url('../cursor_default.png?v=20261113_05') 1 0,auto !important}}
-  a,button,select,[role="button"],.c-card,.top-nav a,.back-to-top-btn{{cursor:url('../cursor_pointer.png?v=20261113_05') 4 0,pointer !important}}
+  html,body,div,p,span,h1,h2,h3,h4,li,ul,ol,header,nav,main,footer,section,article{{cursor:url('{asset_prefix}cursor_default.png?v=20261113_05') 1 0,auto !important}}
+  a,button,select,[role="button"],.c-card,.top-nav a,.back-to-top-btn{{cursor:url('{asset_prefix}cursor_pointer.png?v=20261113_05') 4 0,pointer !important}}
   input[type="text"],input[type="search"],textarea{{cursor:text !important}}
 }}
 .ink-ripple{{position:fixed;border-radius:50%;pointer-events:none;z-index:99997;width:56px;height:56px;transform:translate3d(-50%,-50%,0) scale(0);animation:inkRippleEffect .65s cubic-bezier(.1,.8,.3,1) forwards;background:radial-gradient(circle,rgba(140,90,43,.28) 0%,rgba(140,90,43,.08) 55%,transparent 75%);border:1px solid rgba(140,90,43,.35)}}
@@ -597,7 +601,7 @@ body{{min-height:100vh;background:#FAF6EF;color:#2D241E;font-family:"Noto Sans T
 .top-nav a{{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;color:#3D3126;text-decoration:none;transition:background .2s,color .2s}}
 .top-nav a:hover{{background:#F4EDE2;color:#8B261E}}
 .top-nav a.active{{background:#8B261E;color:#fff}}
-.hero{{position:relative;width:100%;min-height:330px;background:#F6EFE2 url('../assets/authors_hero_clean.jpg?v=20261206_07') center/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:44px 20px 58px;text-align:center;border-bottom:3px solid #D4AF6A;overflow:hidden;user-select:none}}
+.hero{{position:relative;width:100%;min-height:330px;background:#F6EFE2 url('{asset_prefix}assets/authors_hero_clean.jpg?v=20261206_07') center/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:44px 20px 58px;text-align:center;border-bottom:3px solid #D4AF6A;overflow:hidden;user-select:none}}
 .hero-veil{{position:absolute;inset:0;background:radial-gradient(rgba(120,78,36,.16) 1px,transparent 1px),radial-gradient(ellipse 58% 72% at 50% 46%,rgba(255,251,243,.58) 0%,rgba(255,251,243,.22) 58%,rgba(255,251,243,0) 100%);background-size:22px 22px,100% 100%;pointer-events:none;z-index:1}}
 .hero-spotlight{{pointer-events:none;position:absolute;inset:-20px;background:radial-gradient(circle 320px at var(--mouse-x,50%) var(--mouse-y,50%),rgba(140,90,43,.20),rgba(212,175,106,.08) 45%,transparent 72%);opacity:0;transition:opacity .3s ease;z-index:2}}
 .hero:hover .hero-spotlight{{opacity:1}}
@@ -649,7 +653,7 @@ html.theme-eyecare .ink-ripple{{background:radial-gradient(circle,rgba(245,194,1
       <a href="/contact.html">聯絡我們</a>
       <a href="/authors_showcase.html">作者典藏館</a>
       <a href="/catalog.html">全館總目錄</a>
-      <a href="/{folder}/" class="active">{"書系總覽" if is_cat else "作者名錄"}</a>
+      <a href="{self_href}" class="active">{"書系總覽" if is_cat else "作者名錄"}</a>
     </nav>
   </div>
 </header>
@@ -840,7 +844,7 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
       <a href="/president.html">關於社長</a>
       <a href="/contact.html">聯絡我們</a>
       <a href="/authors_showcase.html">作者典藏館</a>
-      <a href="/categories/">書系總覽</a>
+      <a href="/categories.html">書系總覽</a>
       <a href="/catalog.html" class="active">全館總目錄</a>
     </nav>
   </div>
@@ -862,7 +866,7 @@ def build_catalog_html(cat_groups: list, total_books: int) -> str:
   {''.join(sections)}
 </div>
 <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部"><span class="top-arrow">▲</span><span class="top-text">TOP</span></button>
-<footer>文史哲出版社有限公司（1971年創立）｜ <a href="/">官方首頁</a> · <a href="/about.html">關於我們</a> · <a href="/president.html">關於社長</a> · <a href="/contact.html">聯絡我們</a> · <a href="/categories/">書系總覽</a> · <a href="/authors/">作者名錄</a></footer>
+<footer>文史哲出版社有限公司（1971年創立）｜ <a href="/">官方首頁</a> · <a href="/about.html">關於我們</a> · <a href="/president.html">關於社長</a> · <a href="/contact.html">聯絡我們</a> · <a href="/categories.html">書系總覽</a> · <a href="/authors/">作者名錄</a></footer>
 <script>
 (function(){{
   try{{var ap=function(){{document.documentElement.classList.toggle('theme-eyecare',localStorage.getItem('lapen_eyecare_theme')==='true');document.documentElement.classList.toggle('font-large',localStorage.getItem('lapen_font_large')==='true');}};ap();window.addEventListener('storage',ap);}}catch(_){{}}
@@ -983,7 +987,11 @@ def main():
         )
         write_text(f"books/{safe_filename(bid)}.html", html_doc)
 
-    write_text("categories/index.html", build_index_page("category", cat_groups, len(books)))
+    write_text("categories.html", build_index_page("category", cat_groups, len(books)))
+    write_text(
+        "categories/index.html",
+        f'<!DOCTYPE html><html lang="zh-TW"><head><meta charset="UTF-8"><link rel="canonical" href="{BASE_URL}/categories.html"><meta http-equiv="refresh" content="0;url=/categories.html"><title>全館書系分類總覽｜文史哲出版社</title><script>location.replace("/categories.html");</script></head><body><a href="/categories.html">前往全館書系分類總覽</a></body></html>\n',
+    )
     for name, slug, items in cat_groups:
         write_text(f"categories/{slug}.html", build_collection_page("category", name, slug, items))
 
@@ -1009,7 +1017,7 @@ def main():
         f"  <url><loc>{BASE_URL}/contact.html</loc></url>",
         f"  <url><loc>{BASE_URL}/authors_showcase.html</loc></url>",
         f"  <url><loc>{BASE_URL}/catalog.html</loc></url>",
-        f"  <url><loc>{BASE_URL}/categories/</loc></url>",
+        f"  <url><loc>{BASE_URL}/categories.html</loc></url>",
         f"  <url><loc>{BASE_URL}/authors/</loc></url>",
     ]
     write_urlset("sitemap-pages.xml", page_entries)

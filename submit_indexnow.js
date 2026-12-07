@@ -20,7 +20,7 @@ const urlList = [
     `https://${HOST}/contact.html`,
     `https://${HOST}/authors_showcase.html`,
     `https://${HOST}/catalog.html`,
-    `https://${HOST}/categories/`,
+    `https://${HOST}/categories.html`,
     `https://${HOST}/authors/`
 ];
 
