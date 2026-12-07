@@ -101,7 +101,7 @@ def write_text(rel_path: str, content: str):
         f.write(content)
 
 
-def build_book_page(book: dict, cat_slug: str, author_slug: str, author_clean: str, author_count: int, related: list) -> str:
+def build_book_page(book: dict, cat_slug: str, author_slug: str, author_clean: str, author_count: int, related: list, same_author: list = None) -> str:
     bid = str(book.get("id", "")).strip()
     title = str(book.get("title", "")).strip()
     author_raw = str(book.get("author", "")).strip() or "文史哲編輯部"
@@ -170,18 +170,35 @@ def build_book_page(book: dict, cat_slug: str, author_slug: str, author_clean: s
         ],
     }
 
+    same_author = same_author or []
+    author_cards = "".join(
+        f'<a href="{quote(safe_filename(str(ab.get("id", ""))))}.html" class="rel-card">'
+        f'<div class="rel-title">{esc(ab.get("title", ""))}</div>'
+        f'<div class="rel-meta">{esc(ab.get("category", "") or cat)} · NT$ {esc(ab.get("price", 0))}</div></a>'
+        for ab in same_author
+    )
+    same_author_html = (
+        f'<details class="related-box" open><summary><span>👤 同作者〈{esc(author_clean)}〉其他代表作 ({len(same_author)}本 / 全館共{author_count}冊)</span>'
+        f'<span class="exp-txt">收合 ▾</span></summary><div class="rel-grid">{author_cards}</div>'
+        f'<div style="margin-top:10px;text-align:right;font-size:12px;"><a href="../authors/{author_slug}.html" style="color:#e09f4c;text-decoration:none;font-weight:600;">查看 {esc(author_clean)} 全館 {author_count} 冊完整書單 →</a></div></details>'
+        if same_author
+        else ""
+    )
+
     rel_cards = "".join(
         f'<a href="{quote(safe_filename(str(rb.get("id", ""))))}.html" class="rel-card">'
         f'<div class="rel-title">{esc(rb.get("title", ""))}</div>'
         f'<div class="rel-meta">{esc(rb.get("author", ""))} · NT$ {esc(rb.get("price", 0))}</div></a>'
         for rb in related
     )
-    related_html = (
-        f'<details class="related-box"><summary><span>📖 查看同分類〈{esc(cat)}〉其他精選典籍 ({len(related)}本)</span>'
-        f'<span class="exp-txt">展開 ▾</span></summary><div class="rel-grid">{rel_cards}</div></details>'
+    same_cat_html = (
+        f'<details class="related-box" open><summary><span>📖 同書系〈{esc(cat)}〉其他精選典籍 ({len(related)}本)</span>'
+        f'<span class="exp-txt">收合 ▾</span></summary><div class="rel-grid">{rel_cards}</div>'
+        f'<div style="margin-top:10px;text-align:right;font-size:12px;"><a href="../categories/{cat_slug}.html" style="color:#e09f4c;text-decoration:none;font-weight:600;">瀏覽〈{esc(cat)}〉全部書目 →</a></div></details>'
         if related
         else ""
     )
+    related_html = same_author_html + same_cat_html
 
     review_html = (
         f'<div class="inset-box review-box"><div class="box-title">✦ 讀後心得與學術評析：</div><p>{esc(review)}</p></div>'
@@ -1045,7 +1062,12 @@ def main():
             continue
         cat = str(b.get("category", "")).strip() or "學術典籍"
         aclean = clean_author_name(b.get("author", ""))
-        same_cat = [x for x in cats[cat] if str(x.get("id", "")).strip() != bid][:4]
+        same_author = [x for x in authors[aclean] if str(x.get("id", "")).strip() != bid][:6]
+        same_author_ids = {str(x.get("id", "")).strip() for x in same_author}
+        same_cat = [
+            x for x in cats[cat]
+            if str(x.get("id", "")).strip() != bid and str(x.get("id", "")).strip() not in same_author_ids
+        ][:6]
         html_doc = build_book_page(
             b,
             cat_slug_map[cat],
@@ -1053,6 +1075,7 @@ def main():
             aclean,
             len(authors[aclean]),
             same_cat,
+            same_author,
         )
         write_text(f"books/{safe_filename(bid)}.html", html_doc)
 
