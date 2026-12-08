@@ -875,8 +875,62 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796699970328-mrwv",
+      "timestamp": "2026/12/08 11:19:30",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796699961543-gww5",
+      "timestamp": "2026/12/08 11:19:21",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《傷寒論科學化研究(BOD)》(書碼: 41002) 定價 NT$ 640、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796699955433-k3i1",
+      "timestamp": "2026/12/08 11:19:15",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《傷寒論科學化研究(精裝)》(書碼: 41003) 定價 NT$ 0、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796699807706-xjr8",
+      "timestamp": "2026/12/08 11:16:47",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 134 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796631893734-tkeg",
+      "timestamp": "Mon Dec 07 2026 16:24:53 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796631890709-aw1p",
+      "timestamp": "Mon Dec 07 2026 16:24:50 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796631881118-j2tg",
-      "timestamp": "2026/12/07 16:24:41",
+      "timestamp": "Mon Dec 07 2026 16:24:41 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《齊梁麗辭衡論》(書碼: 00138) 定價 NT$ 680、庫存 20",
@@ -884,8 +938,17 @@ window.STATIC_DATA = {
       "syncStatus": "已保存"
     },
     {
+      "id": "LOG-1796631077068-thv6",
+      "timestamp": "Mon Dec 07 2026 16:11:17 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 133 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796630933058-5i7y",
-      "timestamp": "2026/12/07 16:08:53",
+      "timestamp": "Mon Dec 07 2026 16:08:53 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 133 本、庫存 1 本、新增 17 本",
@@ -9810,69 +9873,6 @@ window.STATIC_DATA = {
       "details": "將《晏子春秋研究》移出新書上市推薦",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192594794-n3xj",
-      "timestamp": "2026/09/01 00:09:54",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《我們家 短篇小說》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788191114208-57mh",
-      "timestamp": "Mon Aug 31 2026 23:45:14 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《神仙傳新詮：葛洪得仙道認知與實踐》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788191079688-8so2",
-      "timestamp": "Mon Aug 31 2026 23:44:39 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《清末民初八旗生計與旗人生活之研究》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788191008064-gojy",
-      "timestamp": "Mon Aug 31 2026 23:43:28 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《微曦四部曲： 寒夜、鬱雲、狂飆、微曦》加入新書上市【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190992792-nsfx",
-      "timestamp": "Mon Aug 31 2026 23:43:12 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《霧航（上 、中、下）》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190978524-b1w1",
-      "timestamp": "Mon Aug 31 2026 23:42:58 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《霧航（上 、中、下）》(書碼: 08160) 定價 NT$ 0、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788190936905-7zlz",
-      "timestamp": "Mon Aug 31 2026 23:42:16 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《霧航（上 、中、下）》(書碼: 08160) 定價 NT$ 1800、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -11963,14 +11963,14 @@ window.STATIC_DATA = {
       "year": "75年 平一",
       "price": 680,
       "isbn": "978-957-547-344-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00138.jpg",
-      "localCover": "assets/covers/00138.jpg",
       "intro": "六朝文章至齊梁而臻於華美極致，對偶、聲韻、用典與色彩鋪陳皆趨於精工細密，「麗辭」遂成為衡量當時文風的核心尺度。陳松雄繼研究陸贄之後，於民國七十五年再推專著，重審《文心雕龍》以降的麗辭觀念，分析齊梁文士如何在形式雕琢中追求感官與情韻的平衡。",
-      "心得": "歷來文學批評對齊梁麗辭常存「唯美即空洞」的成見，本書則採取公允持平的「衡論」態度。作者細心剖析形式技巧背後的審美自覺，引導讀者用更寬容而內行的眼光欣賞六朝駢麗之美。"
+      "心得": "歷來文學批評對齊梁麗辭常存「唯美即空洞」的成見，本書則採取公允持平的「衡論」態度。作者細心剖析形式技巧背後的審美自覺，引導讀者用更寬容而內行的眼光欣賞六朝駢麗之美。",
+      "localCover": "assets/covers/00138.jpg"
     },
     {
       "id": "00139",
@@ -38923,30 +38923,30 @@ window.STATIC_DATA = {
       "year": "104年 平一",
       "price": 640,
       "isbn": "978-957-547-592-5",
-      "stock": "20",
+      "stock": 20,
       "category": "醫藥",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/41002.jpg",
+      "localCover": "assets/covers/41002.jpg",
       "intro": "東漢張仲景《傷寒雜病論》奠定中醫辨證論治的千古基業，然六經傳變與方證機理如何以現代科學語言加以闡釋，向來是百年中醫現代化的核心課題。戴楚雄於民國一○四年編著出版此書，嘗試運用現代生理、病理及邏輯歸納視野解析《傷寒論》架構，推動古典經方醫學與當代科學思維對話。",
-      "心得": "讓古醫書走出神秘玄談、接受現代醫學理路的檢驗，是中醫得以走向未來的關鍵一步。編著者條理清晰地疏通六經辨證與科學機制之間的橋梁，無論對醫林同道或中醫愛好者皆具啟發意義。",
-      "localCover": "assets/covers/41002.jpg"
+      "心得": "讓古醫書走出神秘玄談、接受現代醫學理路的檢驗，是中醫得以走向未來的關鍵一步。編著者條理清晰地疏通六經辨證與科學機制之間的橋梁，無論對醫林同道或中醫愛好者皆具啟發意義。"
     },
     {
       "id": "41003",
-      "title": "傷寒論科學化研究",
+      "title": "傷寒論科學化研究(精裝)",
       "author": "戴楚雄編著",
       "year": "73年 精一",
       "price": 0,
       "isbn": "978-957-547-591-8",
-      "stock": "20",
+      "stock": 20,
       "category": "醫藥",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/41003.jpg",
+      "localCover": "assets/covers/41003.jpg",
       "intro": "漢代張仲景所著《傷寒論》向為中醫臨床辨證論治之圭臬。民國七十三年戴楚雄編著此書，嘗試打破傳統注疏框架，引入現代自然科學與基礎醫學的實證視角，重新檢視六經辨證、方藥機轉與病理演變。在傳統醫理與現代科學對話的時代浪潮下，為中醫經典的當代詮釋開闢了一條理性路徑。",
-      "心得": "以科學語言轉譯古典醫籍極考驗學養。作者不拘泥於字面訓詁，試圖為六經學說尋求現代生理與病理的對應座標，展現七〇年代臺灣醫界推進中醫現代化的企圖與實踐價值。",
-      "localCover": "assets/covers/41003.jpg"
+      "心得": "以科學語言轉譯古典醫籍極考驗學養。作者不拘泥於字面訓詁，試圖為六經學說尋求現代生理與病理的對應座標，展現七〇年代臺灣醫界推進中醫現代化的企圖與實踐價值。"
     },
     {
       "id": "41004",
