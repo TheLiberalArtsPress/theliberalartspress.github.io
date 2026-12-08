@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796716756023-y1hc",
+      "timestamp": "2026/12/08 15:59:16",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796716744214-hdov",
       "timestamp": "2026/12/08 15:59:04",
       "category": "書籍庫存",
@@ -9862,15 +9871,6 @@ window.STATIC_DATA = {
       "category": "推薦書單",
       "action": "新增",
       "details": "將《清末民初八旗生計與旗人生活之研究》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192681600-5daj",
-      "timestamp": "2026/09/01 00:11:21",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《神仙傳新詮：葛洪得仙道認知與實踐》加入暢銷推薦【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
