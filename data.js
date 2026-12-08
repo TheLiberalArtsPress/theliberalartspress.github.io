@@ -875,6 +875,42 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796703293025-z53t",
+      "timestamp": "2026/12/08 12:14:53",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796703230871-vob3",
+      "timestamp": "2026/12/08 12:13:50",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《善本劇曲經眼錄》(書碼: 87001) 定價 NT$ 620、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796703178646-po9p",
+      "timestamp": "2026/12/08 12:12:58",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《善本劇曲經眼錄》(書碼: 87001) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796699981061-ajaj",
+      "timestamp": "2026/12/08 11:19:41",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796699970328-mrwv",
       "timestamp": "2026/12/08 11:19:30",
       "category": "書籍庫存",
@@ -9835,42 +9871,6 @@ window.STATIC_DATA = {
       "category": "推薦書單",
       "action": "刪除",
       "details": "將《中國文字結構析論》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192595697-3gzj",
-      "timestamp": "2026/09/01 00:09:55",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《清朝初期的八旗圈地（BOD）》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192595572-3tvb",
-      "timestamp": "2026/09/01 00:09:55",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《杜甫生平及其詩學研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192595436-bzd4",
-      "timestamp": "2026/09/01 00:09:55",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《重修增訂文心雕龍研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192595302-l9er",
-      "timestamp": "2026/09/01 00:09:55",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《晏子春秋研究》移出新書上市推薦",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -48216,17 +48216,17 @@ window.STATIC_DATA = {
       "id": "87001",
       "title": "善本劇曲經眼錄",
       "author": "張隸華著",
-      "year": "65年 平一",
-      "price": 460,
+      "year": "65年 精一",
+      "price": 620,
       "isbn": "978-986-314-662-9",
-      "stock": "20",
+      "stock": 20,
       "category": "戲曲",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/87001.jpg",
+      "localCover": "assets/covers/87001.jpg",
       "intro": "古典戲曲版本流變繁複，明清刊本與鈔本往往分藏各處，得見猶難。張隸華於民國六十五年成書的《善本劇曲經眼錄》，記錄著者親炙海內外善本曲籍的實地考察心得，詳細著錄版式行款、刊刻年代、藏印題跋與劇目異同，為戲曲目錄學與版本學留下珍貴的一手見證。",
-      "心得": "「經眼錄」三字最見學者功力，非長年坐擁書城、細心摩挲原帙者不能道其詳。張隸華以實事求是的目錄筆法，為明清戲曲版本存真留影，至今仍是戲曲文獻研究者極為仰賴的門徑。",
-      "localCover": "assets/covers/87001.jpg"
+      "心得": "「經眼錄」三字最見學者功力，非長年坐擁書城、細心摩挲原帙者不能道其詳。張隸華以實事求是的目錄筆法，為明清戲曲版本存真留影，至今仍是戲曲文獻研究者極為仰賴的門徑。"
     },
     {
       "id": "87004",
