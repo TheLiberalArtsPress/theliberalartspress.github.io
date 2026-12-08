@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796703763919-akzd",
+      "timestamp": "2026/12/08 12:22:43",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796703754303-ktin",
+      "timestamp": "2026/12/08 12:22:34",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中西諺語比較研究》(書碼: 80106) 定價 NT$ 260、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796703305385-a7y5",
+      "timestamp": "2026/12/08 12:15:05",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796703293025-z53t",
       "timestamp": "2026/12/08 12:14:53",
       "category": "書籍庫存",
@@ -9844,33 +9871,6 @@ window.STATIC_DATA = {
       "category": "推薦書單",
       "action": "刪除",
       "details": "將《搜神後記研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192596302-knps",
-      "timestamp": "2026/09/01 00:09:56",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《演出的我》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192595954-qv46",
-      "timestamp": "2026/09/01 00:09:55",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《馬遠繪畫之研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192595822-mlr1",
-      "timestamp": "2026/09/01 00:09:55",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《中國文字結構析論》移出新書上市推薦",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -44313,16 +44313,16 @@ window.STATIC_DATA = {
       "title": "中西諺語比較研究",
       "author": "周盤林著",
       "year": "64年 平一",
-      "price": 100,
+      "price": 260,
       "isbn": "978-957-547-636-6",
-      "stock": "20",
+      "stock": 20,
       "category": "語言文法",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/80106.jpg",
+      "localCover": "assets/covers/80106.jpg",
       "intro": "諺語是庶民智慧與歷史經驗的語言結晶，折射出不同民族的價值觀與思維習慣。周盤林於民國六十四年出版《中西諺語比較研究》，將漢語俗諺與西方英語諺語並置對讀，從譬喻意象、生活背景、倫理觀念與語言結構等層面展開互證，展現跨文化語境下相異卻又相通的人生哲理。",
-      "心得": "透過諺語的平行對照，本書生動呈現東西方社會在處世態度與修辭偏好的異同。在六〇年代中西文化交流漸趨頻繁之際，此類比較研究不僅饒富趣味，也為翻譯與文化理解提供豐富素材。",
-      "localCover": "assets/covers/80106.jpg"
+      "心得": "透過諺語的平行對照，本書生動呈現東西方社會在處世態度與修辭偏好的異同。在六〇年代中西文化交流漸趨頻繁之際，此類比較研究不僅饒富趣味，也為翻譯與文化理解提供豐富素材。"
     },
     {
       "id": "80107",
