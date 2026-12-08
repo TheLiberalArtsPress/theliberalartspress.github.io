@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796708899701-z04i",
+      "timestamp": "2026/12/08 13:48:19",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796708888229-9q1e",
       "timestamp": "2026/12/08 13:48:08",
       "category": "書籍庫存",
@@ -9862,15 +9871,6 @@ window.STATIC_DATA = {
       "category": "推薦書單",
       "action": "新增",
       "details": "將《聲韻學（下）》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192659136-5x2n",
-      "timestamp": "2026/09/01 00:10:59",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《聲韻學（上）》加入暢銷推薦【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
