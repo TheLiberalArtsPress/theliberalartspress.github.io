@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796716744214-hdov",
+      "timestamp": "2026/12/08 15:59:04",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796716729760-801h",
+      "timestamp": "2026/12/08 15:58:49",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《心哉美矣－漢魏六朝文心流變史》(書碼: 00294) 定價 NT$ 480、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796711977002-vjtb",
+      "timestamp": "2026/12/08 14:39:37",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796708899701-z04i",
       "timestamp": "2026/12/08 13:48:19",
       "category": "雲端同步",
@@ -9846,33 +9873,6 @@ window.STATIC_DATA = {
       "details": "將《神仙傳新詮：葛洪得仙道認知與實踐》加入暢銷推薦【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192676730-2q98",
-      "timestamp": "2026/09/01 00:11:16",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《真空家鄉：清代民間秘密宗教史研究》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192671543-ypyh",
-      "timestamp": "2026/09/01 00:11:11",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《禮記集解 (平) 上、下冊》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192660006-wiv7",
-      "timestamp": "2026/09/01 00:11:00",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《聲韻學（下）》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -14425,16 +14425,16 @@ window.STATIC_DATA = {
       "title": "心哉美矣－漢魏六朝文心流變史",
       "author": "李建中著",
       "year": "82年 平一",
-      "price": 460,
+      "price": 480,
       "isbn": "978-957-547-804-9",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00294.jpg",
+      "localCover": "assets/covers/00294.jpg",
       "intro": "「文心」二字，凝聚著中國古典美學對創作心靈與文章本體的深沉思索。李建中在八十二年印行的這部斷代文論史，追溯自兩漢經學附庸走向魏晉南北朝「文學自覺」的審美歷程，從曹丕、陸機以迄劉勰《文心雕龍》，闡明文人情感如何漸次掙脫政教束縛，綻放獨立的藝術光華。",
-      "心得": "書名取自「心哉美矣」，全書亦處處流露對魏晉風度與六朝文采的深切共鳴。作者不滿足於單純的概念羅列，而是將文論演化還原為心靈解放的歷史，寫得既有學理深度又有文氣。",
-      "localCover": "assets/covers/00294.jpg"
+      "心得": "書名取自「心哉美矣」，全書亦處處流露對魏晉風度與六朝文采的深切共鳴。作者不滿足於單純的概念羅列，而是將文論演化還原為心靈解放的歷史，寫得既有學理深度又有文氣。"
     },
     {
       "id": "00295",
