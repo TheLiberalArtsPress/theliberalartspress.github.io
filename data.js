@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796708888229-9q1e",
+      "timestamp": "2026/12/08 13:48:08",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796708864770-exw0",
+      "timestamp": "2026/12/08 13:47:44",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王陽明思想之進展》(書碼: 00091) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796708261792-uo6g",
+      "timestamp": "2026/12/08 13:37:41",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796708084531-ku4l",
       "timestamp": "2026/12/08 13:34:44",
       "category": "書籍庫存",
@@ -9846,33 +9873,6 @@ window.STATIC_DATA = {
       "details": "將《聲韻學（上）》加入暢銷推薦【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192654386-4z1h",
-      "timestamp": "2026/09/01 00:10:54",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《先秦諸子易說通考》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192647726-ktav",
-      "timestamp": "2026/09/01 00:10:47",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《達呼爾故事滿文手稿》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192641170-asl2",
-      "timestamp": "2026/09/01 00:10:41",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《中國古代公文書之流衍及範例》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -11209,16 +11209,16 @@ window.STATIC_DATA = {
       "title": "王陽明思想之進展",
       "author": "鍾彩鈞著",
       "year": "72年 平一",
-      "price": 300,
+      "price": 320,
       "isbn": "978-957-547-204-7",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00091.jpg",
+      "localCover": "assets/covers/00091.jpg",
       "intro": "本書《王陽明思想之進展》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
-      "localCover": "assets/covers/00091.jpg"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
     },
     {
       "id": "00092",
