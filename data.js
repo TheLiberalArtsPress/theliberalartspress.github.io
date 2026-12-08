@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796708084531-ku4l",
+      "timestamp": "2026/12/08 13:34:44",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796708064174-26gg",
+      "timestamp": "2026/12/08 13:34:24",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《文心雕龍與佛教關係之考辨》(書碼: 00161) 定價 NT$ 260、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796703778557-c1in",
+      "timestamp": "2026/12/08 12:22:58",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796703763919-akzd",
       "timestamp": "2026/12/08 12:22:43",
       "category": "書籍庫存",
@@ -9846,33 +9873,6 @@ window.STATIC_DATA = {
       "details": "將《中國古代公文書之流衍及範例》加入暢銷推薦【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192612978-x7qz",
-      "timestamp": "2026/09/01 00:10:12",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《微曦四部曲： 寒夜、鬱雲、狂飆、微曦》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192596918-ybp7",
-      "timestamp": "2026/09/01 00:09:56",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《淮南論文三種》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192596554-3nhh",
-      "timestamp": "2026/09/01 00:09:56",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《搜神後記研究》移出新書上市推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -12329,16 +12329,16 @@ window.STATIC_DATA = {
       "title": "文心雕龍與佛教關係之考辨",
       "author": "方元珍著",
       "year": "76年 平一",
-      "price": 250,
+      "price": 260,
       "isbn": "978-957-547-367-9",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00161.jpg",
+      "localCover": "assets/covers/00161.jpg",
       "intro": "本書《文心雕龍與佛教關係之考辨》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《文心雕龍與佛教關係之考辨》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《文心雕龍與佛教關係之考辨》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
-      "localCover": "assets/covers/00161.jpg"
+      "心得": "【詩學品讀】研讀《文心雕龍與佛教關係之考辨》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
     },
     {
       "id": "00162",
