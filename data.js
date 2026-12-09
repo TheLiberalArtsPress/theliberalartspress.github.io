@@ -875,8 +875,44 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796792101385-u7ct",
+      "timestamp": "2026/12/09 12:55:01",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796792086575-v6vu",
+      "timestamp": "2026/12/09 12:54:46",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《捻亂及清代之治捻》(書碼: 00192) 定價 NT$ 580、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796790600562-oa7y",
+      "timestamp": "2026/12/09 12:30:00",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 138 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796716987262-y8od",
+      "timestamp": "Tue Dec 08 2026 16:03:07 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796716756023-y1hc",
-      "timestamp": "2026/12/08 15:59:16",
+      "timestamp": "Tue Dec 08 2026 15:59:16 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -885,7 +921,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796716744214-hdov",
-      "timestamp": "2026/12/08 15:59:04",
+      "timestamp": "Tue Dec 08 2026 15:59:04 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -894,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796716729760-801h",
-      "timestamp": "2026/12/08 15:58:49",
+      "timestamp": "Tue Dec 08 2026 15:58:49 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《心哉美矣－漢魏六朝文心流變史》(書碼: 00294) 定價 NT$ 480、庫存 20",
@@ -903,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796711977002-vjtb",
-      "timestamp": "2026/12/08 14:39:37",
+      "timestamp": "Tue Dec 08 2026 14:39:37 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -912,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796708899701-z04i",
-      "timestamp": "2026/12/08 13:48:19",
+      "timestamp": "Tue Dec 08 2026 13:48:19 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -921,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796708888229-9q1e",
-      "timestamp": "2026/12/08 13:48:08",
+      "timestamp": "Tue Dec 08 2026 13:48:08 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -930,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796708864770-exw0",
-      "timestamp": "2026/12/08 13:47:44",
+      "timestamp": "Tue Dec 08 2026 13:47:44 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《王陽明思想之進展》(書碼: 00091) 定價 NT$ 320、庫存 20",
@@ -939,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796708261792-uo6g",
-      "timestamp": "2026/12/08 13:37:41",
+      "timestamp": "Tue Dec 08 2026 13:37:41 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -948,7 +984,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796708084531-ku4l",
-      "timestamp": "2026/12/08 13:34:44",
+      "timestamp": "Tue Dec 08 2026 13:34:44 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -957,7 +993,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796708064174-26gg",
-      "timestamp": "2026/12/08 13:34:24",
+      "timestamp": "Tue Dec 08 2026 13:34:24 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《文心雕龍與佛教關係之考辨》(書碼: 00161) 定價 NT$ 260、庫存 20",
@@ -966,7 +1002,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703778557-c1in",
-      "timestamp": "2026/12/08 12:22:58",
+      "timestamp": "Tue Dec 08 2026 12:22:58 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -975,7 +1011,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703763919-akzd",
-      "timestamp": "2026/12/08 12:22:43",
+      "timestamp": "Tue Dec 08 2026 12:22:43 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -984,7 +1020,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703754303-ktin",
-      "timestamp": "2026/12/08 12:22:34",
+      "timestamp": "Tue Dec 08 2026 12:22:34 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《中西諺語比較研究》(書碼: 80106) 定價 NT$ 260、庫存 20",
@@ -993,7 +1029,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703305385-a7y5",
-      "timestamp": "2026/12/08 12:15:05",
+      "timestamp": "Tue Dec 08 2026 12:15:05 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -1002,7 +1038,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703293025-z53t",
-      "timestamp": "2026/12/08 12:14:53",
+      "timestamp": "Tue Dec 08 2026 12:14:53 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1011,7 +1047,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703230871-vob3",
-      "timestamp": "2026/12/08 12:13:50",
+      "timestamp": "Tue Dec 08 2026 12:13:50 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《善本劇曲經眼錄》(書碼: 87001) 定價 NT$ 620、庫存 20",
@@ -1020,7 +1056,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796703178646-po9p",
-      "timestamp": "2026/12/08 12:12:58",
+      "timestamp": "Tue Dec 08 2026 12:12:58 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《善本劇曲經眼錄》(書碼: 87001) 定價 NT$ 600、庫存 20",
@@ -1029,7 +1065,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796699981061-ajaj",
-      "timestamp": "2026/12/08 11:19:41",
+      "timestamp": "Tue Dec 08 2026 11:19:41 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -1038,7 +1074,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796699970328-mrwv",
-      "timestamp": "2026/12/08 11:19:30",
+      "timestamp": "Tue Dec 08 2026 11:19:30 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1047,7 +1083,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796699961543-gww5",
-      "timestamp": "2026/12/08 11:19:21",
+      "timestamp": "Tue Dec 08 2026 11:19:21 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《傷寒論科學化研究(BOD)》(書碼: 41002) 定價 NT$ 640、庫存 20",
@@ -1056,7 +1092,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796699955433-k3i1",
-      "timestamp": "2026/12/08 11:19:15",
+      "timestamp": "Tue Dec 08 2026 11:19:15 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《傷寒論科學化研究(精裝)》(書碼: 41003) 定價 NT$ 0、庫存 20",
@@ -1065,7 +1101,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796699807706-xjr8",
-      "timestamp": "2026/12/08 11:16:47",
+      "timestamp": "Tue Dec 08 2026 11:16:47 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 134 本、庫存 1 本、新增 17 本",
@@ -9837,42 +9873,6 @@ window.STATIC_DATA = {
       "details": "成功拉取雲端數據：5 筆訂單、7 筆客服、51 筆日誌",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192757078-su0y",
-      "timestamp": "Tue Sep 01 2026 00:12:37 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192737400-j3lg",
-      "timestamp": "2026/09/01 00:12:17",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《清代祕密會黨史研究》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192695074-kd7i",
-      "timestamp": "2026/09/01 00:11:35",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《中國文字學叢談》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788192687732-vbtd",
-      "timestamp": "2026/09/01 00:11:27",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《清末民初八旗生計與旗人生活之研究》加入暢銷推薦【第 1 輪】",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -11211,14 +11211,14 @@ window.STATIC_DATA = {
       "year": "72年 平一",
       "price": 320,
       "isbn": "978-957-547-204-7",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00091.jpg",
-      "localCover": "assets/covers/00091.jpg",
       "intro": "本書《王陽明思想之進展》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
+      "localCover": "assets/covers/00091.jpg"
     },
     {
       "id": "00092",
@@ -12331,14 +12331,14 @@ window.STATIC_DATA = {
       "year": "76年 平一",
       "price": 260,
       "isbn": "978-957-547-367-9",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00161.jpg",
-      "localCover": "assets/covers/00161.jpg",
       "intro": "本書《文心雕龍與佛教關係之考辨》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《文心雕龍與佛教關係之考辨》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《文心雕龍與佛教關係之考辨》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
+      "心得": "【詩學品讀】研讀《文心雕龍與佛教關係之考辨》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
+      "localCover": "assets/covers/00161.jpg"
     },
     {
       "id": "00162",
@@ -12825,16 +12825,16 @@ window.STATIC_DATA = {
       "title": "捻亂及清代之治捻",
       "author": "柯上達著",
       "year": "77年 平一",
-      "price": 520,
+      "price": 580,
       "isbn": "978-957-547-397-6",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00192.jpg",
+      "localCover": "assets/covers/00192.jpg",
       "intro": "本書《捻亂及清代之治捻》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
-      "localCover": "assets/covers/00192.jpg"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
     },
     {
       "id": "00193",
@@ -14427,14 +14427,14 @@ window.STATIC_DATA = {
       "year": "82年 平一",
       "price": 480,
       "isbn": "978-957-547-804-9",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00294.jpg",
-      "localCover": "assets/covers/00294.jpg",
       "intro": "「文心」二字，凝聚著中國古典美學對創作心靈與文章本體的深沉思索。李建中在八十二年印行的這部斷代文論史，追溯自兩漢經學附庸走向魏晉南北朝「文學自覺」的審美歷程，從曹丕、陸機以迄劉勰《文心雕龍》，闡明文人情感如何漸次掙脫政教束縛，綻放獨立的藝術光華。",
-      "心得": "書名取自「心哉美矣」，全書亦處處流露對魏晉風度與六朝文采的深切共鳴。作者不滿足於單純的概念羅列，而是將文論演化還原為心靈解放的歷史，寫得既有學理深度又有文氣。"
+      "心得": "書名取自「心哉美矣」，全書亦處處流露對魏晉風度與六朝文采的深切共鳴。作者不滿足於單純的概念羅列，而是將文論演化還原為心靈解放的歷史，寫得既有學理深度又有文氣。",
+      "localCover": "assets/covers/00294.jpg"
     },
     {
       "id": "00295",
@@ -38923,14 +38923,14 @@ window.STATIC_DATA = {
       "year": "104年 平一",
       "price": 640,
       "isbn": "978-957-547-592-5",
-      "stock": 20,
+      "stock": "20",
       "category": "醫藥",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/41002.jpg",
-      "localCover": "assets/covers/41002.jpg",
       "intro": "東漢張仲景《傷寒雜病論》奠定中醫辨證論治的千古基業，然六經傳變與方證機理如何以現代科學語言加以闡釋，向來是百年中醫現代化的核心課題。戴楚雄於民國一○四年編著出版此書，嘗試運用現代生理、病理及邏輯歸納視野解析《傷寒論》架構，推動古典經方醫學與當代科學思維對話。",
-      "心得": "讓古醫書走出神秘玄談、接受現代醫學理路的檢驗，是中醫得以走向未來的關鍵一步。編著者條理清晰地疏通六經辨證與科學機制之間的橋梁，無論對醫林同道或中醫愛好者皆具啟發意義。"
+      "心得": "讓古醫書走出神秘玄談、接受現代醫學理路的檢驗，是中醫得以走向未來的關鍵一步。編著者條理清晰地疏通六經辨證與科學機制之間的橋梁，無論對醫林同道或中醫愛好者皆具啟發意義。",
+      "localCover": "assets/covers/41002.jpg"
     },
     {
       "id": "41003",
@@ -38939,14 +38939,14 @@ window.STATIC_DATA = {
       "year": "73年 精一",
       "price": 0,
       "isbn": "978-957-547-591-8",
-      "stock": 20,
+      "stock": "20",
       "category": "醫藥",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/41003.jpg",
-      "localCover": "assets/covers/41003.jpg",
       "intro": "漢代張仲景所著《傷寒論》向為中醫臨床辨證論治之圭臬。民國七十三年戴楚雄編著此書，嘗試打破傳統注疏框架，引入現代自然科學與基礎醫學的實證視角，重新檢視六經辨證、方藥機轉與病理演變。在傳統醫理與現代科學對話的時代浪潮下，為中醫經典的當代詮釋開闢了一條理性路徑。",
-      "心得": "以科學語言轉譯古典醫籍極考驗學養。作者不拘泥於字面訓詁，試圖為六經學說尋求現代生理與病理的對應座標，展現七〇年代臺灣醫界推進中醫現代化的企圖與實踐價值。"
+      "心得": "以科學語言轉譯古典醫籍極考驗學養。作者不拘泥於字面訓詁，試圖為六經學說尋求現代生理與病理的對應座標，展現七〇年代臺灣醫界推進中醫現代化的企圖與實踐價值。",
+      "localCover": "assets/covers/41003.jpg"
     },
     {
       "id": "41004",
@@ -44315,14 +44315,14 @@ window.STATIC_DATA = {
       "year": "64年 平一",
       "price": 260,
       "isbn": "978-957-547-636-6",
-      "stock": 20,
+      "stock": "20",
       "category": "語言文法",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/80106.jpg",
-      "localCover": "assets/covers/80106.jpg",
       "intro": "諺語是庶民智慧與歷史經驗的語言結晶，折射出不同民族的價值觀與思維習慣。周盤林於民國六十四年出版《中西諺語比較研究》，將漢語俗諺與西方英語諺語並置對讀，從譬喻意象、生活背景、倫理觀念與語言結構等層面展開互證，展現跨文化語境下相異卻又相通的人生哲理。",
-      "心得": "透過諺語的平行對照，本書生動呈現東西方社會在處世態度與修辭偏好的異同。在六〇年代中西文化交流漸趨頻繁之際，此類比較研究不僅饒富趣味，也為翻譯與文化理解提供豐富素材。"
+      "心得": "透過諺語的平行對照，本書生動呈現東西方社會在處世態度與修辭偏好的異同。在六〇年代中西文化交流漸趨頻繁之際，此類比較研究不僅饒富趣味，也為翻譯與文化理解提供豐富素材。",
+      "localCover": "assets/covers/80106.jpg"
     },
     {
       "id": "80107",
@@ -48219,14 +48219,14 @@ window.STATIC_DATA = {
       "year": "65年 精一",
       "price": 620,
       "isbn": "978-986-314-662-9",
-      "stock": 20,
+      "stock": "20",
       "category": "戲曲",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/87001.jpg",
-      "localCover": "assets/covers/87001.jpg",
       "intro": "古典戲曲版本流變繁複，明清刊本與鈔本往往分藏各處，得見猶難。張隸華於民國六十五年成書的《善本劇曲經眼錄》，記錄著者親炙海內外善本曲籍的實地考察心得，詳細著錄版式行款、刊刻年代、藏印題跋與劇目異同，為戲曲目錄學與版本學留下珍貴的一手見證。",
-      "心得": "「經眼錄」三字最見學者功力，非長年坐擁書城、細心摩挲原帙者不能道其詳。張隸華以實事求是的目錄筆法，為明清戲曲版本存真留影，至今仍是戲曲文獻研究者極為仰賴的門徑。"
+      "心得": "「經眼錄」三字最見學者功力，非長年坐擁書城、細心摩挲原帙者不能道其詳。張隸華以實事求是的目錄筆法，為明清戲曲版本存真留影，至今仍是戲曲文獻研究者極為仰賴的門徑。",
+      "localCover": "assets/covers/87001.jpg"
     },
     {
       "id": "87004",
