@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796792113176-6bwn",
+      "timestamp": "2026/12/09 12:55:13",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796792101385-u7ct",
       "timestamp": "2026/12/09 12:55:01",
       "category": "書籍庫存",
@@ -9862,15 +9871,6 @@ window.STATIC_DATA = {
       "category": "推薦書單",
       "action": "雲端同步",
       "details": "手動推送推薦書單至 Google 試算表（精選 29 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788193465211-tmm7",
-      "timestamp": "Tue Sep 01 2026 00:24:25 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "成功拉取雲端數據：5 筆訂單、7 筆客服、51 筆日誌",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
