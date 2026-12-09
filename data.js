@@ -875,8 +875,80 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796812238237-yq1p",
+      "timestamp": "2026/12/09 18:30:38",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796812225039-82ci",
+      "timestamp": "2026/12/09 18:30:25",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《善本劇曲經眼錄》(書碼: 87001) 定價 NT$ 620、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796812168756-ssj0",
+      "timestamp": "2026/12/09 18:29:28",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796812155477-u3ss",
+      "timestamp": "2026/12/09 18:29:15",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《周易詁辭》(書碼: 12016) 定價 NT$ 440、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796809333714-w43u",
+      "timestamp": "2026/12/09 17:42:13",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 140 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796794866596-btr4",
+      "timestamp": "Wed Dec 09 2026 13:41:06 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796794855585-yeh8",
+      "timestamp": "Wed Dec 09 2026 13:40:55 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《薩滿信仰的歷史考察》(書碼: 00356) 定價 NT$ 440、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796794844317-048l",
+      "timestamp": "Wed Dec 09 2026 13:40:44 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796792113176-6bwn",
-      "timestamp": "2026/12/09 12:55:13",
+      "timestamp": "Wed Dec 09 2026 12:55:13 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -885,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796792101385-u7ct",
-      "timestamp": "2026/12/09 12:55:01",
+      "timestamp": "Wed Dec 09 2026 12:55:01 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -894,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796792086575-v6vu",
-      "timestamp": "2026/12/09 12:54:46",
+      "timestamp": "Wed Dec 09 2026 12:54:46 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《捻亂及清代之治捻》(書碼: 00192) 定價 NT$ 580、庫存 20",
@@ -903,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796790600562-oa7y",
-      "timestamp": "2026/12/09 12:30:00",
+      "timestamp": "Wed Dec 09 2026 12:30:00 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 138 本、庫存 1 本、新增 17 本",
@@ -9801,78 +9873,6 @@ window.STATIC_DATA = {
       "details": "將《中國圖書史略》加入暢銷推薦【第 1 輪】",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194053400-c11b",
-      "timestamp": "Tue Sep 01 2026 00:34:13 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "雲端同步",
-      "details": "手動推送 4 張輪播圖至 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194051744-ywst",
-      "timestamp": "Tue Sep 01 2026 00:34:11 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "新增",
-      "details": "新增首頁輪播圖《XD》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194034738-j46w",
-      "timestamp": "Tue Sep 01 2026 00:33:54 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "雲端同步",
-      "details": "手動推送 3 張輪播圖至 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194009330-f02i",
-      "timestamp": "Tue Sep 01 2026 00:33:29 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788193815086-lvgm",
-      "timestamp": "Tue Sep 01 2026 00:30:15 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "雲端同步",
-      "details": "手動推送 3 張輪播圖至 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788193793066-wgx9",
-      "timestamp": "Tue Sep 01 2026 00:29:53 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788193493228-ag5s",
-      "timestamp": "Tue Sep 01 2026 00:24:53 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 29 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788193468061-qvxk",
-      "timestamp": "Tue Sep 01 2026 00:24:28 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 29 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -12827,14 +12827,14 @@ window.STATIC_DATA = {
       "year": "77年 平一",
       "price": 580,
       "isbn": "978-957-547-397-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00192.jpg",
-      "localCover": "assets/covers/00192.jpg",
       "intro": "本書《捻亂及清代之治捻》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
+      "localCover": "assets/covers/00192.jpg"
     },
     {
       "id": "00193",
@@ -15353,7 +15353,7 @@ window.STATIC_DATA = {
       "title": "薩滿信仰的歷史考察",
       "author": "莊吉發著",
       "year": "85年 平一",
-      "price": 420,
+      "price": 440,
       "isbn": "978-957-547-997-8",
       "stock": "20",
       "category": "文史哲學集成",
@@ -38075,14 +38075,14 @@ window.STATIC_DATA = {
       "year": "87年 平一",
       "price": 440,
       "isbn": "978-957-549-128-4",
-      "stock": "20",
+      "stock": 20,
       "category": "哲學類",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/12016.jpg",
+      "cover": "https://drive.google.com/file/d/1vshwgLGKxdnnuuERXMNVXAabLcc-UhTW/view?usp=sharing",
+      "localCover": "assets/covers/12016.jpg",
       "intro": "本書《周易詁辭》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
-      "localCover": "assets/covers/12016.jpg"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
     },
     {
       "id": "12017",
@@ -48219,14 +48219,14 @@ window.STATIC_DATA = {
       "year": "65年 精一",
       "price": 620,
       "isbn": "978-986-314-662-9",
-      "stock": "20",
+      "stock": 20,
       "category": "戲曲",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/87001.jpg",
+      "cover": "https://drive.google.com/file/d/1gMNBAXsFDZhtSZ8vzJLUw1w1jYOM4zDm/view?usp=sharing",
+      "localCover": "assets/covers/87001.jpg",
       "intro": "古典戲曲版本流變繁複，明清刊本與鈔本往往分藏各處，得見猶難。張隸華於民國六十五年成書的《善本劇曲經眼錄》，記錄著者親炙海內外善本曲籍的實地考察心得，詳細著錄版式行款、刊刻年代、藏印題跋與劇目異同，為戲曲目錄學與版本學留下珍貴的一手見證。",
-      "心得": "「經眼錄」三字最見學者功力，非長年坐擁書城、細心摩挲原帙者不能道其詳。張隸華以實事求是的目錄筆法，為明清戲曲版本存真留影，至今仍是戲曲文獻研究者極為仰賴的門徑。",
-      "localCover": "assets/covers/87001.jpg"
+      "心得": "「經眼錄」三字最見學者功力，非長年坐擁書城、細心摩挲原帙者不能道其詳。張隸華以實事求是的目錄筆法，為明清戲曲版本存真留影，至今仍是戲曲文獻研究者極為仰賴的門徑。"
     },
     {
       "id": "87004",
