@@ -875,6 +875,69 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796895762109-5y5i",
+      "timestamp": "2026/12/10 17:42:42",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796895750921-d151",
+      "timestamp": "2026/12/10 17:42:30",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《甲骨學導論》(書碼: 00047) 定價 NT$ 240、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796895550500-97cr",
+      "timestamp": "2026/12/10 17:39:10",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796895538604-cy35",
+      "timestamp": "2026/12/10 17:38:58",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《蘇洵言論及其文學之研究》(書碼: 00055) 定價 NT$ 440、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796895384573-nut5",
+      "timestamp": "2026/12/10 17:36:24",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796895375075-bgdz",
+      "timestamp": "2026/12/10 17:36:15",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《墨子教育思想研究》(書碼: 00061) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796894415859-fpmm",
+      "timestamp": "2026/12/10 17:20:15",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796893922766-3vi8",
       "timestamp": "2026/12/10 17:12:02",
       "category": "書籍庫存",
@@ -9810,69 +9873,6 @@ window.STATIC_DATA = {
       "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788261941202-et7v",
-      "timestamp": "Tue Sep 01 2026 19:25:41 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788261912966-ovkz",
-      "timestamp": "Tue Sep 01 2026 19:25:12 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《王更生自訂年譜初稿》(書碼: 78102) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788261894992-n8yw",
-      "timestamp": "Tue Sep 01 2026 19:24:54 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78016) 定價 NT$ 320、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788261891246-kkkb",
-      "timestamp": "Tue Sep 01 2026 19:24:51 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 520、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788258855767-ip8f",
-      "timestamp": "Tue Sep 01 2026 18:34:15 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788258851638-87k7",
-      "timestamp": "Tue Sep 01 2026 18:34:11 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "雲端同步",
-      "details": "手動推送 3 張輪播圖至 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788258842115-pzxp",
-      "timestamp": "Tue Sep 01 2026 18:34:02 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "編輯",
-      "details": "更新首頁輪播圖《慶祝~!文史哲官方及臉書正式上線！》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -10569,16 +10569,16 @@ window.STATIC_DATA = {
       "title": "甲骨學導論",
       "author": "吳 璵著",
       "year": "69年 平一",
-      "price": 200,
+      "price": 240,
       "isbn": "978-957-547-254-2",
-      "stock": "20",
+      "stock": 20,
       "category": "文字、聲韻、訓詁",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00047.jpg",
+      "localCover": "assets/covers/00047.jpg",
       "intro": "本書《甲骨學導論》為文字學、聲韻學與訓詁學（傳統小學）領域之權威考訂專著。全書博採甲骨卜辭、青銅彝銘、簡帛帛書與歷代韻書注釋，嚴格依循形音義互求之傳統考據法則，由字形演變溯其造字本旨，考訂語音流變與詞義引申之系統規律。全書材料翔實、考證確鑿，展現極高之小學考訂功力。",
-      "心得": "【考據評介】傳統小學乃通讀古典經史之金鑰匙。本書體例嚴謹、論據扎實，對疑難字形與古音古義之考辨極具說服力，展現了乾嘉樸學實事求是的深厚功力，為漢語言文字學研究者之必備工具書。",
-      "localCover": "assets/covers/00047.jpg"
+      "心得": "【考據評介】傳統小學乃通讀古典經史之金鑰匙。本書體例嚴謹、論據扎實，對疑難字形與古音古義之考辨極具說服力，展現了乾嘉樸學實事求是的深厚功力，為漢語言文字學研究者之必備工具書。"
     },
     {
       "id": "00048",
@@ -10681,16 +10681,16 @@ window.STATIC_DATA = {
       "title": "蘇洵言論及其文學之研究",
       "author": "謝武雄著",
       "year": "70年 平一",
-      "price": 420,
+      "price": 440,
       "isbn": "978-957-547-262-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00055.jpg",
+      "localCover": "assets/covers/00055.jpg",
       "intro": "北宋古文大家「三蘇」之中，蘇洵早年不事舉業而縱覽百家，直到中年方以策論文章名動京師。謝武雄於民國七十年推出此研究，將蘇洵針砭時弊、論兵談政的經世言論，與其雄奇峻峭、善用比喻設譬的散文技法相結合，揭示「老泉」文風何以能於宋文中獨樹一幟。",
-      "心得": "相較於軾轍兄弟的耀眼光芒，蘇洵常被簡化為「蘇家之父」，本書恰巧替這位大器晚成的文章宗師爭回獨立席位。著者看重其文氣背後的現實焦慮與戰國縱橫餘韻，讓讀者領會何謂「言之有物而後文勢自雄」。",
-      "localCover": "assets/covers/00055.jpg"
+      "心得": "相較於軾轍兄弟的耀眼光芒，蘇洵常被簡化為「蘇家之父」，本書恰巧替這位大器晚成的文章宗師爭回獨立席位。著者看重其文氣背後的現實焦慮與戰國縱橫餘韻，讓讀者領會何謂「言之有物而後文勢自雄」。"
     },
     {
       "id": "00057",
@@ -10761,16 +10761,16 @@ window.STATIC_DATA = {
       "title": "墨子教育思想研究",
       "author": "陳維德著",
       "year": "70年 平一",
-      "price": 420,
+      "price": 460,
       "isbn": "978-957-547-269-6",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00061.jpg",
+      "localCover": "assets/covers/00061.jpg",
       "intro": "本書《墨子教育思想研究》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
-      "localCover": "assets/covers/00061.jpg"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
     },
     {
       "id": "00062",
