@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796878551913-4873",
+      "timestamp": "2026/12/10 12:55:51",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796878543240-1j75",
+      "timestamp": "2026/12/10 12:55:43",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《楊維楨詩學研究》(書碼: 00082) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876596597-j9df",
+      "timestamp": "2026/12/10 12:23:16",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796876586266-ptlc",
       "timestamp": "2026/12/10 12:23:06",
       "category": "書籍庫存",
@@ -9846,33 +9873,6 @@ window.STATIC_DATA = {
       "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788246254501-9319",
-      "timestamp": "Tue Sep 01 2026 15:04:14 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《胡說草:.周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788246196601-b0ru",
-      "timestamp": "Tue Sep 01 2026 15:03:16 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788246169307-817t",
-      "timestamp": "Tue Sep 01 2026 15:02:49 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《胡說草》(書碼: 08883) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -11065,16 +11065,16 @@ window.STATIC_DATA = {
       "title": "楊維楨詩學研究",
       "author": "劉美華著",
       "year": "72年 平一",
-      "price": 280,
+      "price": 300,
       "isbn": "978-957-547-290-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00082.jpg",
+      "localCover": "assets/covers/00082.jpg",
       "intro": "本書《楊維楨詩學研究》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《楊維楨詩學研究》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《楊維楨詩學研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
-      "localCover": "assets/covers/00082.jpg"
+      "心得": "【詩學品讀】研讀《楊維楨詩學研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
     },
     {
       "id": "00083",
