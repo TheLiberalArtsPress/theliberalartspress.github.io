@@ -875,6 +875,69 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796889151478-kc9r",
+      "timestamp": "2026/12/10 15:52:31",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796889140766-emkh",
+      "timestamp": "2026/12/10 15:52:20",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《清史研究論藪》(書碼: 00320) 定價 NT$ 640、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796886889816-u30z",
+      "timestamp": "2026/12/10 15:14:49",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796886877340-3s1o",
+      "timestamp": "2026/12/10 15:14:37",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《魏晉南北朝研究論集》(書碼: 00095) 定價 NT$ 520、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796879531846-5f9x",
+      "timestamp": "2026/12/10 13:12:11",
+      "category": "顧客訂單",
+      "action": "狀態變更",
+      "details": "訂單 ORD-261210-7566 狀態更新為【已完成】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796879404994-rkob",
+      "timestamp": "2026/12/10 13:10:04",
+      "category": "顧客訂單",
+      "action": "狀態變更",
+      "details": "訂單 ORD-261208-4630 狀態更新為【已取消】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796878861916-le4p",
+      "timestamp": "2026/12/10 13:01:01",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796878551913-4873",
       "timestamp": "2026/12/10 12:55:51",
       "category": "書籍庫存",
@@ -9810,69 +9873,6 @@ window.STATIC_DATA = {
       "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788256038289-fcny",
-      "timestamp": "Tue Sep 01 2026 17:47:18 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788255996143-ycuy",
-      "timestamp": "Tue Sep 01 2026 17:46:36 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788254787413-84mu",
-      "timestamp": "Tue Sep 01 2026 17:26:27 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788254753901-c9s1",
-      "timestamp": "Tue Sep 01 2026 17:25:53 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《美遊散記》(書碼: 71901) 定價 NT$ 300、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788246287562-2aoi",
-      "timestamp": "Tue Sep 01 2026 15:04:47 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788246271424-bast",
-      "timestamp": "Tue Sep 01 2026 15:04:31 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788246269686-3qyr",
-      "timestamp": "Tue Sep 01 2026 15:04:29 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -11273,16 +11273,16 @@ window.STATIC_DATA = {
       "title": "魏晉南北朝研究論集",
       "author": "鄺士元著",
       "year": "73年 平一",
-      "price": 480,
+      "price": 520,
       "isbn": "978-957-547-300-6",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00095.jpg",
+      "localCover": "assets/covers/00095.jpg",
       "intro": "本書《魏晉南北朝研究論集》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
-      "localCover": "assets/covers/00095.jpg"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
     },
     {
       "id": "00096",
@@ -14793,16 +14793,16 @@ window.STATIC_DATA = {
       "title": "清史研究論藪",
       "author": "王家儉著",
       "year": "83年 平一",
-      "price": 600,
+      "price": 640,
       "isbn": "978-957-547-880-3",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00320.jpg",
+      "localCover": "assets/covers/00320.jpg",
       "intro": "資深清史學者王家儉於民國八十三年匯集多年撰述而成《清史研究論藪》，內容涵蓋有清一代政治制度、經世思潮、海防建設與近代變局諸多面向。作者治史兼重宏觀格局與微觀考辨，透過一系列專題論文，描繪出清王朝從鼎盛治世步入近代轉型陣痛期的多重歷史切面。",
-      "心得": "「論藪」之名，正見諸篇匯聚而成山海氣象。全書視野開闊、筆力穩健，尤長於梳理晚清知識分子與體制在時代劇變下的因應之道，是一部兼具厚度與可讀性的清史論文選集。",
-      "localCover": "assets/covers/00320.jpg"
+      "心得": "「論藪」之名，正見諸篇匯聚而成山海氣象。全書視野開闊、筆力穩健，尤長於梳理晚清知識分子與體制在時代劇變下的因應之道，是一部兼具厚度與可讀性的清史論文選集。"
     },
     {
       "id": "00321",
