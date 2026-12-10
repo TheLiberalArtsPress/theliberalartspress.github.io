@@ -875,6 +875,51 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796899489752-kki3",
+      "timestamp": "2026/12/10 18:44:49",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796899475861-qa4x",
+      "timestamp": "2026/12/10 18:44:35",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《魏晉風氣與六朝文學（BOD）》(書碼: 00049) 定價 NT$ 260、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796899451960-1rt4",
+      "timestamp": "2026/12/10 18:44:11",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796899440694-nvow",
+      "timestamp": "2026/12/10 18:44:00",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《說郛考》(書碼: 00030) 定價 NT$ 640、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796896429042-0qs3",
+      "timestamp": "2026/12/10 17:53:49",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796896413005-5hbh",
       "timestamp": "2026/12/10 17:53:33",
       "category": "書籍庫存",
@@ -9828,51 +9873,6 @@ window.STATIC_DATA = {
       "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262085438-kf3o",
-      "timestamp": "Tue Sep 01 2026 19:28:05 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262068919-vc2p",
-      "timestamp": "Tue Sep 01 2026 19:27:48 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《美遊散記》(書碼: 71901) 定價 NT$ 300、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262053184-pumy",
-      "timestamp": "Tue Sep 01 2026 19:27:33 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262035484-l1n0",
-      "timestamp": "Tue Sep 01 2026 19:27:15 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262021672-ix2v",
-      "timestamp": "Tue Sep 01 2026 19:27:01 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -10297,16 +10297,16 @@ window.STATIC_DATA = {
       "title": "說郛考",
       "author": "昌彼得著",
       "year": "68年 平一",
-      "price": 600,
+      "price": 640,
       "isbn": "978-957-547-238-2",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00030.jpg",
+      "localCover": "assets/covers/00030.jpg",
       "intro": "本書由當代目錄學泰斗昌彼得教授精心撰述，旨在對元末明初大儒陶宗儀所編之《說郛》進行深度考據。《說郛》被譽為「叢書之冠」，惜版本傳抄紛雜，真偽交織。昌氏運用其深厚的目錄版本學造詣，詳加辨析百卷本與百二十卷本之源流，並針對書中收錄之千餘種古籍逐一考查其原委。此作不僅釐清了文獻傳承之謬誤，更為後世輯佚、校勘工作奠定了堅實基礎，乃文史研究之必備基石。",
-      "心得": "昌教授此作盡顯傳統目錄學「辨章學術，考鏡源流」之神髓。其敘述雅潔，考證精確，將浩如煙海的《說郛》版本梳理得脈絡分明。這不僅是一部學術工具書，更是一代大師與古人對話、為往聖繼絕學的文化心誠，展現了治學之嚴謹與漢學之優雅。",
-      "localCover": "assets/covers/00030.jpg"
+      "心得": "昌教授此作盡顯傳統目錄學「辨章學術，考鏡源流」之神髓。其敘述雅潔，考證精確，將浩如煙海的《說郛》版本梳理得脈絡分明。這不僅是一部學術工具書，更是一代大師與古人對話、為往聖繼絕學的文化心誠，展現了治學之嚴謹與漢學之優雅。"
     },
     {
       "id": "00031",
@@ -10601,16 +10601,16 @@ window.STATIC_DATA = {
       "title": "魏晉風氣與六朝文學（BOD）",
       "author": "朱義雲著",
       "year": "97年 平一",
-      "price": 200,
+      "price": 260,
       "isbn": "978-957-547-256-6",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00049.jpg",
+      "localCover": "assets/covers/00049.jpg",
       "intro": "本書《魏晉風氣與六朝文學（BOD）》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
-      "localCover": "assets/covers/00049.jpg"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
     },
     {
       "id": "00050",
