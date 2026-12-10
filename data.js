@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796896413005-5hbh",
+      "timestamp": "2026/12/10 17:53:33",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796896403164-xtpa",
+      "timestamp": "2026/12/10 17:53:23",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國文字結構析論》(書碼: 00042) 定價 NT$ 380、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796895777135-k781",
+      "timestamp": "2026/12/10 17:42:57",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796895762109-5y5i",
       "timestamp": "2026/12/10 17:42:42",
       "category": "書籍庫存",
@@ -9846,33 +9873,6 @@ window.STATIC_DATA = {
       "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262002796-79bd",
-      "timestamp": "Tue Sep 01 2026 19:26:42 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 360、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788261968398-lb0q",
-      "timestamp": "Tue Sep 01 2026 19:26:08 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《美遊散記》(書碼: 71901) 定價 NT$ 300、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788261955714-kph8",
-      "timestamp": "Tue Sep 01 2026 19:25:55 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -10489,16 +10489,16 @@ window.STATIC_DATA = {
       "title": "中國文字結構析論",
       "author": "王初慶著",
       "year": "75年 平一",
-      "price": 360,
+      "price": 380,
       "isbn": "978-957-547-249-8",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00042.jpg",
+      "localCover": "assets/covers/00042.jpg",
       "intro": "漢字歷經甲骨、金文至小篆隸楷的遞嬗，筆畫背後究竟藏著怎樣的造字邏輯？王初慶於民國七十五年出版此作，從傳統「六書」說入手，將象形、指事、會意、形聲乃至轉注、假借的構形機制條分縷析，為習字與治小學者梳理出一套兼顧形體演變與表意系統的分析理路。",
-      "心得": "文字學向來門檻頗高，常因異說紛紜而令初學者卻步。本書行文平易而不失嚴正，對結構層次與偏旁組合的拆解尤為明快，讓人得以越過單純背誦說解的階段，真正體會先民「近取諸身，遠取諸物」的造字智慧。",
-      "localCover": "assets/covers/00042.jpg"
+      "心得": "文字學向來門檻頗高，常因異說紛紜而令初學者卻步。本書行文平易而不失嚴正，對結構層次與偏旁組合的拆解尤為明快，讓人得以越過單純背誦說解的階段，真正體會先民「近取諸身，遠取諸物」的造字智慧。"
     },
     {
       "id": "00043",
