@@ -875,8 +875,62 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796893922766-3vi8",
+      "timestamp": "2026/12/10 17:12:02",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796893911367-uc4p",
+      "timestamp": "2026/12/10 17:11:51",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《輕舟已過萬重山》(書碼: 08173) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796891960583-6i9q",
+      "timestamp": "2026/12/10 16:39:20",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 145 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796889386890-gh7d",
+      "timestamp": "Thu Dec 10 2026 15:56:26 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796889375216-vzac",
+      "timestamp": "Thu Dec 10 2026 15:56:15 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國文學史綱》(書碼: 83007) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796889267728-ca0q",
+      "timestamp": "Thu Dec 10 2026 15:54:27 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796889151478-kc9r",
-      "timestamp": "2026/12/10 15:52:31",
+      "timestamp": "Thu Dec 10 2026 15:52:31 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796889140766-emkh",
-      "timestamp": "2026/12/10 15:52:20",
+      "timestamp": "Thu Dec 10 2026 15:52:20 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《清史研究論藪》(書碼: 00320) 定價 NT$ 640、庫存 20",
@@ -894,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796886889816-u30z",
-      "timestamp": "2026/12/10 15:14:49",
+      "timestamp": "Thu Dec 10 2026 15:14:49 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -903,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796886877340-3s1o",
-      "timestamp": "2026/12/10 15:14:37",
+      "timestamp": "Thu Dec 10 2026 15:14:37 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《魏晉南北朝研究論集》(書碼: 00095) 定價 NT$ 520、庫存 20",
@@ -912,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796879531846-5f9x",
-      "timestamp": "2026/12/10 13:12:11",
+      "timestamp": "Thu Dec 10 2026 13:12:11 GMT+0800 (台北標準時間)",
       "category": "顧客訂單",
       "action": "狀態變更",
       "details": "訂單 ORD-261210-7566 狀態更新為【已完成】",
@@ -921,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796879404994-rkob",
-      "timestamp": "2026/12/10 13:10:04",
+      "timestamp": "Thu Dec 10 2026 13:10:04 GMT+0800 (台北標準時間)",
       "category": "顧客訂單",
       "action": "狀態變更",
       "details": "訂單 ORD-261208-4630 狀態更新為【已取消】",
@@ -930,7 +984,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796878861916-le4p",
-      "timestamp": "2026/12/10 13:01:01",
+      "timestamp": "Thu Dec 10 2026 13:01:01 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -939,7 +993,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796878551913-4873",
-      "timestamp": "2026/12/10 12:55:51",
+      "timestamp": "Thu Dec 10 2026 12:55:51 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -948,7 +1002,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796878543240-1j75",
-      "timestamp": "2026/12/10 12:55:43",
+      "timestamp": "Thu Dec 10 2026 12:55:43 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《楊維楨詩學研究》(書碼: 00082) 定價 NT$ 300、庫存 20",
@@ -957,7 +1011,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876596597-j9df",
-      "timestamp": "2026/12/10 12:23:16",
+      "timestamp": "Thu Dec 10 2026 12:23:16 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -966,7 +1020,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876586266-ptlc",
-      "timestamp": "2026/12/10 12:23:06",
+      "timestamp": "Thu Dec 10 2026 12:23:06 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -975,7 +1029,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876573449-4ds6",
-      "timestamp": "2026/12/10 12:22:53",
+      "timestamp": "Thu Dec 10 2026 12:22:53 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《菜根人生》(書碼: 08081) 定價 NT$ 280、庫存 20",
@@ -984,7 +1038,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876546042-nuop",
-      "timestamp": "2026/12/10 12:22:26",
+      "timestamp": "Thu Dec 10 2026 12:22:26 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -993,7 +1047,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876534024-zolr",
-      "timestamp": "2026/12/10 12:22:14",
+      "timestamp": "Thu Dec 10 2026 12:22:14 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《調音師》(書碼: 08110) 定價 NT$ 220、庫存 20",
@@ -1002,7 +1056,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876506892-9gg4",
-      "timestamp": "2026/12/10 12:21:46",
+      "timestamp": "Thu Dec 10 2026 12:21:46 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1011,7 +1065,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876493456-i8hu",
-      "timestamp": "2026/12/10 12:21:33",
+      "timestamp": "Thu Dec 10 2026 12:21:33 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《昨夜不是夢》(書碼: 08802) 定價 NT$ 220、庫存 20",
@@ -1020,7 +1074,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876480725-tic9",
-      "timestamp": "2026/12/10 12:21:20",
+      "timestamp": "Thu Dec 10 2026 12:21:20 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1029,7 +1083,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876468002-a2si",
-      "timestamp": "2026/12/10 12:21:08",
+      "timestamp": "Thu Dec 10 2026 12:21:08 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《蘋果之傷》(書碼: 08831) 定價 NT$ 200、庫存 20",
@@ -1038,7 +1092,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876439949-ahlp",
-      "timestamp": "2026/12/10 12:20:39",
+      "timestamp": "Thu Dec 10 2026 12:20:39 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《雲語—無限緣起》(書碼: 08840) 定價 NT$ 250、庫存 20",
@@ -1047,7 +1101,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876396769-9yj3",
-      "timestamp": "2026/12/10 12:19:56",
+      "timestamp": "Thu Dec 10 2026 12:19:56 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1056,7 +1110,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876382114-vqrw",
-      "timestamp": "2026/12/10 12:19:42",
+      "timestamp": "Thu Dec 10 2026 12:19:42 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《天帝教第二人間使命: 上帝加持中國統一之路》(書碼: 09400) 定價 NT$ 460、庫存 20",
@@ -1065,7 +1119,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876345636-spps",
-      "timestamp": "2026/12/10 12:19:05",
+      "timestamp": "Thu Dec 10 2026 12:19:05 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1074,7 +1128,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796876326521-4psh",
-      "timestamp": "2026/12/10 12:18:46",
+      "timestamp": "Thu Dec 10 2026 12:18:46 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《驀然回首》(書碼: 08003) 定價 NT$ 280、庫存 20",
@@ -1083,7 +1137,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796873349941-zmtt",
-      "timestamp": "2026/12/10 11:29:09",
+      "timestamp": "Thu Dec 10 2026 11:29:09 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -1092,7 +1146,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796873004415-8ny8",
-      "timestamp": "2026/12/10 11:23:24",
+      "timestamp": "Thu Dec 10 2026 11:23:24 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -1101,7 +1155,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796872992939-mm6w",
-      "timestamp": "2026/12/10 11:23:12",
+      "timestamp": "Thu Dec 10 2026 11:23:12 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1110,7 +1164,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796872983356-1c29",
-      "timestamp": "2026/12/10 11:23:03",
+      "timestamp": "Thu Dec 10 2026 11:23:03 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《王漁洋詩論之研究》(書碼: 00043) 定價 NT$ 360、庫存 20",
@@ -1118,8 +1172,17 @@ window.STATIC_DATA = {
       "syncStatus": "已保存"
     },
     {
+      "id": "LOG-1796872978393-i6ao",
+      "timestamp": "Thu Dec 10 2026 11:22:58 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 140 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796872977229-or7a",
-      "timestamp": "2026/12/10 11:22:57",
+      "timestamp": "Thu Dec 10 2026 11:22:57 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 140 本、庫存 1 本、新增 17 本",
@@ -9810,69 +9873,6 @@ window.STATIC_DATA = {
       "details": "更新首頁輪播圖《慶祝~!文史哲官方及臉書正式上線！》",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788258794290-ir79",
-      "timestamp": "Tue Sep 01 2026 18:33:14 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "刪除",
-      "details": "刪除首頁輪播圖《測試》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788257570856-m3na",
-      "timestamp": "Tue Sep 01 2026 18:12:50 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788257517578-7vyh",
-      "timestamp": "Tue Sep 01 2026 18:11:57 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 520、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788257378139-hlg2",
-      "timestamp": "Tue Sep 01 2026 18:09:38 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78016) 定價 NT$ 320、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788257193789-eth4",
-      "timestamp": "Tue Sep 01 2026 18:06:33 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《王更生自訂年譜初稿》(書碼: 78102) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788256164943-bpp0",
-      "timestamp": "Tue Sep 01 2026 17:49:24 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788256144479-5vjl",
-      "timestamp": "Tue Sep 01 2026 17:49:04 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -10507,14 +10507,14 @@ window.STATIC_DATA = {
       "year": "69年 平一",
       "price": 360,
       "isbn": "978-957-547-250-4",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00043.jpg",
-      "localCover": "assets/covers/00043.jpg",
       "intro": "清初康熙朝詩壇，王士禛憑藉「神韻說」引領風騷數十年，令無數詩人傾心追摹，卻也招致「清空少實」的譏評。黃景進在民國六十九年推出這部專論，上溯滄浪妙悟與司空表聖二十四詩品，下探漁洋「不著一字，盡得風流」的美學內涵，重估其在清代詩學史上的座標。",
-      "心得": "「神韻」二字玄妙難言，稍有不慎便流於空談意境。黃景進難得能以清晰概念層層剝繭，辨明王漁洋所謂含蓄清遠並非避世逃實，而是詩歌語言節制後的餘響，將飄渺的審美直覺轉化為可被討論的理論命題。"
+      "心得": "「神韻」二字玄妙難言，稍有不慎便流於空談意境。黃景進難得能以清晰概念層層剝繭，辨明王漁洋所謂含蓄清遠並非避世逃實，而是詩歌語言節制後的餘響，將飄渺的審美直覺轉化為可被討論的理論命題。",
+      "localCover": "assets/covers/00043.jpg"
     },
     {
       "id": "00044",
@@ -11067,14 +11067,14 @@ window.STATIC_DATA = {
       "year": "72年 平一",
       "price": 300,
       "isbn": "978-957-547-290-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00082.jpg",
-      "localCover": "assets/covers/00082.jpg",
       "intro": "本書《楊維楨詩學研究》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《楊維楨詩學研究》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《楊維楨詩學研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
+      "心得": "【詩學品讀】研讀《楊維楨詩學研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
+      "localCover": "assets/covers/00082.jpg"
     },
     {
       "id": "00083",
@@ -11275,14 +11275,14 @@ window.STATIC_DATA = {
       "year": "73年 平一",
       "price": 520,
       "isbn": "978-957-547-300-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00095.jpg",
-      "localCover": "assets/covers/00095.jpg",
       "intro": "本書《魏晉南北朝研究論集》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
+      "localCover": "assets/covers/00095.jpg"
     },
     {
       "id": "00096",
@@ -14795,14 +14795,14 @@ window.STATIC_DATA = {
       "year": "83年 平一",
       "price": 640,
       "isbn": "978-957-547-880-3",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00320.jpg",
-      "localCover": "assets/covers/00320.jpg",
       "intro": "資深清史學者王家儉於民國八十三年匯集多年撰述而成《清史研究論藪》，內容涵蓋有清一代政治制度、經世思潮、海防建設與近代變局諸多面向。作者治史兼重宏觀格局與微觀考辨，透過一系列專題論文，描繪出清王朝從鼎盛治世步入近代轉型陣痛期的多重歷史切面。",
-      "心得": "「論藪」之名，正見諸篇匯聚而成山海氣象。全書視野開闊、筆力穩健，尤長於梳理晚清知識分子與體制在時代劇變下的因應之道，是一部兼具厚度與可讀性的清史論文選集。"
+      "心得": "「論藪」之名，正見諸篇匯聚而成山海氣象。全書視野開闊、筆力穩健，尤長於梳理晚清知識分子與體制在時代劇變下的因應之道，是一部兼具厚度與可讀性的清史論文選集。",
+      "localCover": "assets/covers/00320.jpg"
     },
     {
       "id": "00321",
@@ -25179,14 +25179,14 @@ window.STATIC_DATA = {
       "year": "71年 平一",
       "price": 280,
       "isbn": "978-957-547-432-4",
-      "stock": 20,
+      "stock": "20",
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1jHfdFxwFxFjSzvy7QLXPR5qsHQwIKZ1v/view?usp=sharing",
-      "localCover": "assets/covers/08003.jpg",
       "intro": "殷正慈所著散文集《驀然回首》，於民國七十一年列入本社文學叢刊出版。書名化用辛棄疾名句，蘊含在歲月流轉中回望來時路的深情；作者以細膩敏銳的感知捕捉生活吉光片羽，從親情羈絆、友誼聚散到青春記憶，交織出一幅清麗而真摯的心靈風景。",
-      "心得": "人生許多微小的感動，往往要在回首之際才顯出清晰的輪廓。本書筆調抒情而不流於甜膩，作者誠實面對成長中的困惑與釋懷，讓每位走過類似年華的讀者，都能在字句間尋得共鳴。"
+      "心得": "人生許多微小的感動，往往要在回首之際才顯出清晰的輪廓。本書筆調抒情而不流於甜膩，作者誠實面對成長中的困惑與釋懷，讓每位走過類似年華的讀者，都能在字句間尋得共鳴。",
+      "localCover": "assets/covers/08003.jpg"
     },
     {
       "id": "08004",
@@ -26427,14 +26427,14 @@ window.STATIC_DATA = {
       "year": "87年 平一",
       "price": 280,
       "isbn": "978-957-549-173-4",
-      "stock": 20,
+      "stock": "20",
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1r0Sfk6NW1aFayHwyZ_qIZLIgZ-bF5Hs3/view?usp=sharing",
-      "localCover": "assets/covers/08081.jpg",
       "intro": "「咬得菜根，則百事可做」的古訓，在現代社會裡更顯清澄可貴。呂大朋於民國八十七年推出的《菜根人生》收列「文學叢刊」，從日常飲食起居與人際磨礪中提煉處世哲理，筆法平易懇切，引導讀者在平淡樸實的生活滋味裡，體會知足與自省的人生真諦。",
-      "心得": "呂大朋寫人生哲理從不擺出高深姿態，而是貼近市井煙火，將甘苦得失化作一則則平易近人的小品。翻讀《菜根人生》，就像在浮躁日常裡添上一份清醒劑，樸實卻格外受用。"
+      "心得": "呂大朋寫人生哲理從不擺出高深姿態，而是貼近市井煙火，將甘苦得失化作一則則平易近人的小品。翻讀《菜根人生》，就像在浮躁日常裡添上一份清醒劑，樸實卻格外受用。",
+      "localCover": "assets/covers/08081.jpg"
     },
     {
       "id": "08082",
@@ -26891,14 +26891,14 @@ window.STATIC_DATA = {
       "year": "89年 平一",
       "price": 220,
       "isbn": "978-957-549-298-4",
-      "stock": 20,
+      "stock": "20",
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1Q2swEe2_pDjRLFwudSJlQXtQVasZlAAx/view?usp=sharing",
-      "localCover": "assets/covers/08110.jpg",
       "intro": "弦音的準確與否，端賴調音師敏銳的雙耳；人心深處的幽微悸動，亦須細膩的筆觸方能校準共鳴。柯玉雪於民國八十九年推出《調音師》，以富於音樂感與畫面張力的文字，編織出貼近現代人情感與生活境遇的文學作品。全書善於捕捉人際關係中的微妙失衡與和解時刻，風格清麗細緻，極具現代都市的抒情氣息。",
-      "心得": "書名「調音師」本身便是一則極佳的文學隱喻。作者對人物心理與聲音細節的描摹十分敏銳，行文節奏宛如樂曲起伏，讀者在字裡行間總能聽見自己內心某根心弦被輕輕撥動的回響。"
+      "心得": "書名「調音師」本身便是一則極佳的文學隱喻。作者對人物心理與聲音細節的描摹十分敏銳，行文節奏宛如樂曲起伏，讀者在字裡行間總能聽見自己內心某根心弦被輕輕撥動的回響。",
+      "localCover": "assets/covers/08110.jpg"
     },
     {
       "id": "08111",
@@ -27849,16 +27849,16 @@ window.STATIC_DATA = {
       "title": "輕舟已過萬重山",
       "author": "文曉村著",
       "year": "94年 平一",
-      "price": 360,
+      "price": 460,
       "isbn": "978-957-549-614-2",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/08173.jpg",
+      "localCover": "assets/covers/08173.jpg",
       "intro": "走過半生風浪之後，回望當年涉險的峽谷，才懂得李白筆下那葉輕舟何以如此豁達。資深詩人文曉村於民國九十四年「文學叢刊」推出的《輕舟已過萬重山》，凝結數十年詩壇耕耘與人生歷練的心境結晶，文字明朗誠摯而自帶從容氣度，映照出一位詩人歷盡千帆後的澄澈與釋懷。",
-      "心得": "文曉村長年主張詩歌應明朗感人，此作正是其文學理念與晚年心境的映證。書中少了年輕時的銳氣衝撞，多了回首世事的寬厚與輕盈，讀來如見老詩人佇立岸邊微笑看潮，格外讓人動容。",
-      "localCover": "assets/covers/08173.jpg"
+      "心得": "文曉村長年主張詩歌應明朗感人，此作正是其文學理念與晚年心境的映證。書中少了年輕時的銳氣衝撞，多了回首世事的寬厚與輕盈，讀來如見老詩人佇立岸邊微笑看潮，格外讓人動容。"
     },
     {
       "id": "08174",
@@ -31515,14 +31515,14 @@ window.STATIC_DATA = {
       "year": "80年 平一",
       "price": 220,
       "isbn": "978-957-547-092-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲詩叢",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/12DuNyv3_O6fW0Lw7BjNfR_NwegPrW3OU/view?usp=sharing",
-      "localCover": "assets/covers/08802.jpg",
       "intro": "詩人藍海文於民國八十年在《文史哲詩叢》推出《昨夜不是夢》，以夢境與真實的交錯為詩意軸線，記錄游走於歷史記憶、人間情懷與精神追尋之間的心靈迴響。詩作善於捕捉恍惚卻無比清晰的感官瞬間，在真幻相生中寫出對生命存在與時代印記的深情確認。",
-      "心得": "題稱「不是夢」，反襯出詩人對過往經歷與內心執著的鄭重確認。藍海文語言節奏鏗鏘而富於畫面流動感，在浪漫抒情底色裡透出清醒的現代感，令人讀後久久回味。"
+      "心得": "題稱「不是夢」，反襯出詩人對過往經歷與內心執著的鄭重確認。藍海文語言節奏鏗鏘而富於畫面流動感，在浪漫抒情底色裡透出清醒的現代感，令人讀後久久回味。",
+      "localCover": "assets/covers/08802.jpg"
     },
     {
       "id": "08803",
@@ -31979,14 +31979,14 @@ window.STATIC_DATA = {
       "year": "87年 平一",
       "price": 200,
       "isbn": "978-957-549-152-9",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲詩叢",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1rXg0W8wUk-uT79Z30Nr2YoOzFGIy_UDB/view?usp=sharing",
-      "localCover": "assets/covers/08831.jpg",
       "intro": "圓潤的蘋果一旦刻下傷痕，既喚起誘惑與失落的神話隱喻，也道出美好事物的脆弱本質。林雅玫與雨弦於民國八十七年合著《蘋果之傷》，列入「文史哲詩叢」。兩人以雙聲對話展開書寫，圍繞情感刺痛、生命缺憾與存在思辨，在甜美與傷痛的交鋒裡，探觸現代心靈的幽微處。",
-      "心得": "兩位風格鮮明的作者同書共寫，使詩集中充滿視角碰撞與情感對位。「蘋果之傷」作為核心意象極具現代感，雨弦的冷峻哲思與林雅玫的細膩感知互相激盪，令全書呈現深沉而迷人的張力。"
+      "心得": "兩位風格鮮明的作者同書共寫，使詩集中充滿視角碰撞與情感對位。「蘋果之傷」作為核心意象極具現代感，雨弦的冷峻哲思與林雅玫的細膩感知互相激盪，令全書呈現深沉而迷人的張力。",
+      "localCover": "assets/covers/08831.jpg"
     },
     {
       "id": "08832",
@@ -32107,14 +32107,14 @@ window.STATIC_DATA = {
       "year": "89年 平一",
       "price": 250,
       "isbn": "978-957-549-329-5",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲詩叢",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1az24SofF7J27TSRVb4UgHzmnN-VZCzWO/view?usp=sharing",
-      "localCover": "assets/covers/08840.jpg",
       "intro": "浮雲聚散無常，仰首之人總能從其舒卷變幻中讀出無聲啟示。簡婉於民國八十九年推出《雲語》，納入「文史哲詩叢」。作者將行旅見聞、人間聚散與淡泊心境寄寓於行雲，藉雲影的輕盈流轉傾聽天地絮語。全書色調清遠雅淨，猶如隨風展開的散墨手卷，為喧囂世代留出一片澄明。",
-      "心得": "雲的意象自古容易流於空泛，簡婉卻能從日常感觸切入，讓飄忽的雲氣落實為可感的心境映照。文字簡靜溫潤、節奏舒徐，讀後如見長空晴雲過眼，令人塵慮漸消，餘味清甜。"
+      "心得": "雲的意象自古容易流於空泛，簡婉卻能從日常感觸切入，讓飄忽的雲氣落實為可感的心境映照。文字簡靜溫潤、節奏舒徐，讀後如見長空晴雲過眼，令人塵慮漸消，餘味清甜。",
+      "localCover": "assets/covers/08840.jpg"
     },
     {
       "id": "08841",
@@ -35947,14 +35947,14 @@ window.STATIC_DATA = {
       "year": "108年 平一",
       "price": 460,
       "isbn": "978-986-314-454-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1ooXIlITl3vWdOIB3CvxHskOEtm1bfgNl/view?usp=sharing",
-      "localCover": "assets/covers/09400.jpg",
       "intro": "陳福成於民國一〇八年在「文學叢刊」出版此書，從宗教信仰與時代關懷交會的角度，探討天帝教所謂「第二人間使命」的精神內涵及其對兩岸統一願景的祈願。全書融合教義詮釋、祈祝情懷與家國論述，呈現特定宗教團體在台灣當代社會中獨特的文化意識與和平訴求。",
-      "心得": "本書展現了作者將信仰語言轉化為公共家國關懷的嘗試，視角頗為獨特。無論讀者宗教立場如何，皆可透過書中敘述理解台灣民間宗教思想如何回應歷史課題，是一份饒富時代印記的紀錄。"
+      "心得": "本書展現了作者將信仰語言轉化為公共家國關懷的嘗試，視角頗為獨特。無論讀者宗教立場如何，皆可透過書中敘述理解台灣民間宗教思想如何回應歷史課題，是一份饒富時代印記的紀錄。",
+      "localCover": "assets/covers/09400.jpg"
     },
     {
       "id": "09401",
@@ -46201,7 +46201,7 @@ window.STATIC_DATA = {
       "title": "中國文學史綱",
       "author": "吳復生編著",
       "year": "83年 平一",
-      "price": 480,
+      "price": 600,
       "isbn": "978-957-547-849-0",
       "stock": "20",
       "category": "文學總論",
