@@ -875,6 +875,132 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796876586266-ptlc",
+      "timestamp": "2026/12/10 12:23:06",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876573449-4ds6",
+      "timestamp": "2026/12/10 12:22:53",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《菜根人生》(書碼: 08081) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876546042-nuop",
+      "timestamp": "2026/12/10 12:22:26",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876534024-zolr",
+      "timestamp": "2026/12/10 12:22:14",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《調音師》(書碼: 08110) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876506892-9gg4",
+      "timestamp": "2026/12/10 12:21:46",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876493456-i8hu",
+      "timestamp": "2026/12/10 12:21:33",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《昨夜不是夢》(書碼: 08802) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876480725-tic9",
+      "timestamp": "2026/12/10 12:21:20",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876468002-a2si",
+      "timestamp": "2026/12/10 12:21:08",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《蘋果之傷》(書碼: 08831) 定價 NT$ 200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876439949-ahlp",
+      "timestamp": "2026/12/10 12:20:39",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《雲語—無限緣起》(書碼: 08840) 定價 NT$ 250、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876396769-9yj3",
+      "timestamp": "2026/12/10 12:19:56",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876382114-vqrw",
+      "timestamp": "2026/12/10 12:19:42",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《天帝教第二人間使命: 上帝加持中國統一之路》(書碼: 09400) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876345636-spps",
+      "timestamp": "2026/12/10 12:19:05",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796876326521-4psh",
+      "timestamp": "2026/12/10 12:18:46",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《驀然回首》(書碼: 08003) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796873349941-zmtt",
+      "timestamp": "2026/12/10 11:29:09",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796873004415-8ny8",
       "timestamp": "2026/12/10 11:23:24",
       "category": "雲端同步",
@@ -9745,132 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《胡說草》(書碼: 08883) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788234266584-gty3",
-      "timestamp": "Tue Sep 01 2026 11:44:26 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788234252707-x3o5",
-      "timestamp": "Tue Sep 01 2026 11:44:12 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788234078613-r58d",
-      "timestamp": "Tue Sep 01 2026 11:41:18 GMT+0800 (台北標準時間)",
-      "category": "顧客訂單",
-      "action": "刪除",
-      "details": "刪除訂單 ORD20260825001",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788220287275-kkwy",
-      "timestamp": "Tue Sep 01 2026 07:51:27 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194615419-0e6s",
-      "timestamp": "Tue Sep 01 2026 00:43:35 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "雲端同步",
-      "details": "手動推送 5 張輪播圖至 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194612112-9sdk",
-      "timestamp": "Tue Sep 01 2026 00:43:32 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "新增",
-      "details": "新增首頁輪播圖《ASGAG》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194600553-96ds",
-      "timestamp": "Tue Sep 01 2026 00:43:20 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "編輯",
-      "details": "更新首頁輪播圖《ASF》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194597659-m9js",
-      "timestamp": "Tue Sep 01 2026 00:43:17 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "編輯",
-      "details": "更新首頁輪播圖《ASF》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194591948-llvu",
-      "timestamp": "Tue Sep 01 2026 00:43:11 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "編輯",
-      "details": "更新首頁輪播圖《QWE》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194358427-3iq0",
-      "timestamp": "Tue Sep 01 2026 00:39:18 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "雲端同步",
-      "details": "手動推送 4 張輪播圖至 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194355400-6k7r",
-      "timestamp": "Tue Sep 01 2026 00:39:15 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "新增",
-      "details": "新增首頁輪播圖《測試》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194169592-bm6j",
-      "timestamp": "Tue Sep 01 2026 00:36:09 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194167904-a9td",
-      "timestamp": "Tue Sep 01 2026 00:36:07 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "刪除",
-      "details": "將《中國圖書史略》移出精選推薦",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194159183-kmg6",
-      "timestamp": "Tue Sep 01 2026 00:35:59 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "雲端同步",
-      "details": "手動推送推薦書單至 Google 試算表（精選 18 本、暢銷 12 本）",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -25179,14 +25179,14 @@ window.STATIC_DATA = {
       "year": "71年 平一",
       "price": 280,
       "isbn": "978-957-547-432-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08003.jpg",
+      "cover": "https://drive.google.com/file/d/1jHfdFxwFxFjSzvy7QLXPR5qsHQwIKZ1v/view?usp=sharing",
+      "localCover": "assets/covers/08003.jpg",
       "intro": "殷正慈所著散文集《驀然回首》，於民國七十一年列入本社文學叢刊出版。書名化用辛棄疾名句，蘊含在歲月流轉中回望來時路的深情；作者以細膩敏銳的感知捕捉生活吉光片羽，從親情羈絆、友誼聚散到青春記憶，交織出一幅清麗而真摯的心靈風景。",
-      "心得": "人生許多微小的感動，往往要在回首之際才顯出清晰的輪廓。本書筆調抒情而不流於甜膩，作者誠實面對成長中的困惑與釋懷，讓每位走過類似年華的讀者，都能在字句間尋得共鳴。",
-      "localCover": "assets/covers/08003.jpg"
+      "心得": "人生許多微小的感動，往往要在回首之際才顯出清晰的輪廓。本書筆調抒情而不流於甜膩，作者誠實面對成長中的困惑與釋懷，讓每位走過類似年華的讀者，都能在字句間尋得共鳴。"
     },
     {
       "id": "08004",
@@ -26427,14 +26427,14 @@ window.STATIC_DATA = {
       "year": "87年 平一",
       "price": 280,
       "isbn": "978-957-549-173-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08081.jpg",
+      "cover": "https://drive.google.com/file/d/1r0Sfk6NW1aFayHwyZ_qIZLIgZ-bF5Hs3/view?usp=sharing",
+      "localCover": "assets/covers/08081.jpg",
       "intro": "「咬得菜根，則百事可做」的古訓，在現代社會裡更顯清澄可貴。呂大朋於民國八十七年推出的《菜根人生》收列「文學叢刊」，從日常飲食起居與人際磨礪中提煉處世哲理，筆法平易懇切，引導讀者在平淡樸實的生活滋味裡，體會知足與自省的人生真諦。",
-      "心得": "呂大朋寫人生哲理從不擺出高深姿態，而是貼近市井煙火，將甘苦得失化作一則則平易近人的小品。翻讀《菜根人生》，就像在浮躁日常裡添上一份清醒劑，樸實卻格外受用。",
-      "localCover": "assets/covers/08081.jpg"
+      "心得": "呂大朋寫人生哲理從不擺出高深姿態，而是貼近市井煙火，將甘苦得失化作一則則平易近人的小品。翻讀《菜根人生》，就像在浮躁日常裡添上一份清醒劑，樸實卻格外受用。"
     },
     {
       "id": "08082",
@@ -26891,14 +26891,14 @@ window.STATIC_DATA = {
       "year": "89年 平一",
       "price": 220,
       "isbn": "978-957-549-298-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08110.jpg",
+      "cover": "https://drive.google.com/file/d/1Q2swEe2_pDjRLFwudSJlQXtQVasZlAAx/view?usp=sharing",
+      "localCover": "assets/covers/08110.jpg",
       "intro": "弦音的準確與否，端賴調音師敏銳的雙耳；人心深處的幽微悸動，亦須細膩的筆觸方能校準共鳴。柯玉雪於民國八十九年推出《調音師》，以富於音樂感與畫面張力的文字，編織出貼近現代人情感與生活境遇的文學作品。全書善於捕捉人際關係中的微妙失衡與和解時刻，風格清麗細緻，極具現代都市的抒情氣息。",
-      "心得": "書名「調音師」本身便是一則極佳的文學隱喻。作者對人物心理與聲音細節的描摹十分敏銳，行文節奏宛如樂曲起伏，讀者在字裡行間總能聽見自己內心某根心弦被輕輕撥動的回響。",
-      "localCover": "assets/covers/08110.jpg"
+      "心得": "書名「調音師」本身便是一則極佳的文學隱喻。作者對人物心理與聲音細節的描摹十分敏銳，行文節奏宛如樂曲起伏，讀者在字裡行間總能聽見自己內心某根心弦被輕輕撥動的回響。"
     },
     {
       "id": "08111",
@@ -31515,14 +31515,14 @@ window.STATIC_DATA = {
       "year": "80年 平一",
       "price": 220,
       "isbn": "978-957-547-092-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲詩叢",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08802.jpg",
+      "cover": "https://drive.google.com/file/d/12DuNyv3_O6fW0Lw7BjNfR_NwegPrW3OU/view?usp=sharing",
+      "localCover": "assets/covers/08802.jpg",
       "intro": "詩人藍海文於民國八十年在《文史哲詩叢》推出《昨夜不是夢》，以夢境與真實的交錯為詩意軸線，記錄游走於歷史記憶、人間情懷與精神追尋之間的心靈迴響。詩作善於捕捉恍惚卻無比清晰的感官瞬間，在真幻相生中寫出對生命存在與時代印記的深情確認。",
-      "心得": "題稱「不是夢」，反襯出詩人對過往經歷與內心執著的鄭重確認。藍海文語言節奏鏗鏘而富於畫面流動感，在浪漫抒情底色裡透出清醒的現代感，令人讀後久久回味。",
-      "localCover": "assets/covers/08802.jpg"
+      "心得": "題稱「不是夢」，反襯出詩人對過往經歷與內心執著的鄭重確認。藍海文語言節奏鏗鏘而富於畫面流動感，在浪漫抒情底色裡透出清醒的現代感，令人讀後久久回味。"
     },
     {
       "id": "08803",
@@ -31979,14 +31979,14 @@ window.STATIC_DATA = {
       "year": "87年 平一",
       "price": 200,
       "isbn": "978-957-549-152-9",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲詩叢",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08831.jpg",
+      "cover": "https://drive.google.com/file/d/1rXg0W8wUk-uT79Z30Nr2YoOzFGIy_UDB/view?usp=sharing",
+      "localCover": "assets/covers/08831.jpg",
       "intro": "圓潤的蘋果一旦刻下傷痕，既喚起誘惑與失落的神話隱喻，也道出美好事物的脆弱本質。林雅玫與雨弦於民國八十七年合著《蘋果之傷》，列入「文史哲詩叢」。兩人以雙聲對話展開書寫，圍繞情感刺痛、生命缺憾與存在思辨，在甜美與傷痛的交鋒裡，探觸現代心靈的幽微處。",
-      "心得": "兩位風格鮮明的作者同書共寫，使詩集中充滿視角碰撞與情感對位。「蘋果之傷」作為核心意象極具現代感，雨弦的冷峻哲思與林雅玫的細膩感知互相激盪，令全書呈現深沉而迷人的張力。",
-      "localCover": "assets/covers/08831.jpg"
+      "心得": "兩位風格鮮明的作者同書共寫，使詩集中充滿視角碰撞與情感對位。「蘋果之傷」作為核心意象極具現代感，雨弦的冷峻哲思與林雅玫的細膩感知互相激盪，令全書呈現深沉而迷人的張力。"
     },
     {
       "id": "08832",
@@ -32102,19 +32102,19 @@ window.STATIC_DATA = {
     },
     {
       "id": "08840",
-      "title": "雲語",
+      "title": "雲語—無限緣起",
       "author": "簡 婉著",
       "year": "89年 平一",
       "price": 250,
       "isbn": "978-957-549-329-5",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲詩叢",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08840.jpg",
+      "cover": "https://drive.google.com/file/d/1az24SofF7J27TSRVb4UgHzmnN-VZCzWO/view?usp=sharing",
+      "localCover": "assets/covers/08840.jpg",
       "intro": "浮雲聚散無常，仰首之人總能從其舒卷變幻中讀出無聲啟示。簡婉於民國八十九年推出《雲語》，納入「文史哲詩叢」。作者將行旅見聞、人間聚散與淡泊心境寄寓於行雲，藉雲影的輕盈流轉傾聽天地絮語。全書色調清遠雅淨，猶如隨風展開的散墨手卷，為喧囂世代留出一片澄明。",
-      "心得": "雲的意象自古容易流於空泛，簡婉卻能從日常感觸切入，讓飄忽的雲氣落實為可感的心境映照。文字簡靜溫潤、節奏舒徐，讀後如見長空晴雲過眼，令人塵慮漸消，餘味清甜。",
-      "localCover": "assets/covers/08840.jpg"
+      "心得": "雲的意象自古容易流於空泛，簡婉卻能從日常感觸切入，讓飄忽的雲氣落實為可感的心境映照。文字簡靜溫潤、節奏舒徐，讀後如見長空晴雲過眼，令人塵慮漸消，餘味清甜。"
     },
     {
       "id": "08841",
@@ -35947,14 +35947,14 @@ window.STATIC_DATA = {
       "year": "108年 平一",
       "price": 460,
       "isbn": "978-986-314-454-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/09400.jpg",
+      "cover": "https://drive.google.com/file/d/1ooXIlITl3vWdOIB3CvxHskOEtm1bfgNl/view?usp=sharing",
+      "localCover": "assets/covers/09400.jpg",
       "intro": "陳福成於民國一〇八年在「文學叢刊」出版此書，從宗教信仰與時代關懷交會的角度，探討天帝教所謂「第二人間使命」的精神內涵及其對兩岸統一願景的祈願。全書融合教義詮釋、祈祝情懷與家國論述，呈現特定宗教團體在台灣當代社會中獨特的文化意識與和平訴求。",
-      "心得": "本書展現了作者將信仰語言轉化為公共家國關懷的嘗試，視角頗為獨特。無論讀者宗教立場如何，皆可透過書中敘述理解台灣民間宗教思想如何回應歷史課題，是一份饒富時代印記的紀錄。",
-      "localCover": "assets/covers/09400.jpg"
+      "心得": "本書展現了作者將信仰語言轉化為公共家國關懷的嘗試，視角頗為獨特。無論讀者宗教立場如何，皆可透過書中敘述理解台灣民間宗教思想如何回應歷史課題，是一份饒富時代印記的紀錄。"
     },
     {
       "id": "09401",
