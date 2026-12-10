@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796873004415-8ny8",
+      "timestamp": "2026/12/10 11:23:24",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796872992939-mm6w",
       "timestamp": "2026/12/10 11:23:12",
       "category": "書籍庫存",
@@ -9862,15 +9871,6 @@ window.STATIC_DATA = {
       "category": "推薦書單",
       "action": "雲端同步",
       "details": "手動推送推薦書單至 Google 試算表（精選 18 本、暢銷 12 本）",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788194155906-pmh5",
-      "timestamp": "Tue Sep 01 2026 00:35:55 GMT+0800 (台北標準時間)",
-      "category": "推薦書單",
-      "action": "新增",
-      "details": "將《中國圖書史略》加入精選書單",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
