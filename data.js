@@ -875,6 +875,60 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796972964493-jfvv",
+      "timestamp": "2026/12/11 15:09:24",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796972953170-g6yu",
+      "timestamp": "2026/12/11 15:09:13",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《花延年室詩》(書碼: 85201) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796972930130-bm8h",
+      "timestamp": "2026/12/11 15:08:50",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《花延年室詩》(書碼: 85205) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796963187801-ebc3",
+      "timestamp": "2026/12/11 12:26:27",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796963175816-hiqx",
+      "timestamp": "2026/12/11 12:26:15",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《元代畫家作品題跋詩文彙編》(書碼: 92021) 定價 NT$ 1600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796963012880-qtvj",
+      "timestamp": "2026/12/11 12:23:32",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796961262566-qrpo",
       "timestamp": "2026/12/11 11:54:22",
       "category": "書籍庫存",
@@ -9817,60 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788331699026-h2ox",
-      "timestamp": "Wed Sep 02 2026 14:48:19 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788331693166-2kqs",
-      "timestamp": "Wed Sep 02 2026 14:48:13 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《古體應用文》(書碼: 80008) 定價 NT$ 320、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788331493831-1fhw",
-      "timestamp": "Wed Sep 02 2026 14:44:53 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788331476872-ps0v",
-      "timestamp": "Wed Sep 02 2026 14:44:36 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《史記會注考證（再版）》(書碼: 61008) 定價 NT$ 1000、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788314364064-kd2j",
-      "timestamp": "Wed Sep 02 2026 09:59:24 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788274461103-idnp",
-      "timestamp": "Tue Sep 01 2026 22:54:21 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -46911,7 +46911,7 @@ window.STATIC_DATA = {
       "category": "詩",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/85201.jpg",
+      "cover": "https://drive.google.com/file/d/15yQGlOusRNtQbiGUAHscjy4Km_1lZSiH/view?usp=sharing",
       "localCover": "assets/covers/85201.jpg",
       "intro": "現代古典詩壇名家李漁叔少承湘學餘緒，來台後執教大學並主詩壇盟席，造詣深湛。民國六十一年精裝問世的《花延年室詩》，集結其多年來感時撫事、懷鄉念舊與題詠山川之作。詩風沉鬱頓挫而辭采清麗，在離亂歲月裡為台灣古典詩歌樹立了極高的藝術標竿。",
       "心得": "精裝典藏的《花延年室詩》承載著一代渡海詩人的家國記憶與文化守成。李漁叔熔鑄唐宋神韻於當代心境之中，格律嚴整卻毫無陳腐氣，字字皆見真性情與深厚詩功。"
@@ -46939,14 +46939,14 @@ window.STATIC_DATA = {
       "year": "61年 平一",
       "price": 300,
       "isbn": "978-957-547-711-0",
-      "stock": "20",
+      "stock": 20,
       "category": "詩",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/85205.jpg",
+      "cover": "https://drive.google.com/file/d/1PbxdiFjjTJlE_9nb883dHhyvb0sQX4-i/view?usp=sharing",
+      "localCover": "assets/covers/85205.jpg",
       "intro": "與精裝本同於民國六十一年問世的《花延年室詩》平裝版，以更親近讀者的裝幀流布李漁叔的古典詩作。詩人經歷近代世變與海隅歲月，筆下既有懷念故園的深沉低迴，亦不乏對台灣風物與師友交誼的溫潤刻畫，展現出二十世紀下半葉傳統詩人難得的氣象與詩藝。",
-      "心得": "平裝版本便於攜帶翻吟，讓《花延年室詩》得以進入更多青年學子與詩詞同好的書囊。詩中那股清剛而不失溫厚的聲調，讀來齒頰留香，是台灣古典詩史中不可忽略的佳作。",
-      "localCover": "assets/covers/85205.jpg"
+      "心得": "平裝版本便於攜帶翻吟，讓《花延年室詩》得以進入更多青年學子與詩詞同好的書囊。詩中那股清剛而不失溫厚的聲調，讀來齒頰留香，是台灣古典詩史中不可忽略的佳作。"
     },
     {
       "id": "85206",
@@ -49880,17 +49880,17 @@ window.STATIC_DATA = {
       "id": "92021",
       "title": "元代畫家作品題跋詩文彙編",
       "author": "佘城, 王邦彥, 卓之玉編著",
-      "year": "110年7月平裝一套",
+      "year": "110年7月 平二",
       "price": 1600,
       "isbn": "978-986-314-560-8",
-      "stock": "20",
+      "stock": 20,
       "category": "未分類",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/92021.jpg",
+      "localCover": "assets/covers/92021.jpg",
       "intro": "元代文人畫大興，畫面上題詩作跋蔚為風尚，遂成「詩書畫印」融為一體的藝術高峰。由佘城、王邦彥、卓之玉共同編著，民國一一〇年七月平裝成套出版的本編，專門輯錄元代畫家存世畫作上之題跋詩文，為讀畫與讀詩之間搭起一座翔實的文獻橋梁。",
-      "心得": "元畫的魅力，有一半藏在畫幅空白處的墨跡與詩心裡。編者群將這些原本依附於圖像、散見各處的題跋文字完整彙編，讓讀者得以透過當時名士的唱和與品評，還原元代藝壇鮮活的交遊網絡與美學對話。",
-      "localCover": "assets/covers/92021.jpg"
+      "心得": "元畫的魅力，有一半藏在畫幅空白處的墨跡與詩心裡。編者群將這些原本依附於圖像、散見各處的題跋文字完整彙編，讓讀者得以透過當時名士的唱和與品評，還原元代藝壇鮮活的交遊網絡與美學對話。"
     },
     {
       "id": "92022",
