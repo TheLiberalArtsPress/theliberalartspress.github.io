@@ -875,6 +875,42 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796982551184-6u0z",
+      "timestamp": "2026/12/11 17:49:11",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796982534173-yq52",
+      "timestamp": "2026/12/11 17:48:54",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《航運策略與法律論叢》(書碼: 01755) 定價 NT$ 400、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796982502091-pvdv",
+      "timestamp": "2026/12/11 17:48:22",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國詩學的越界思考》(書碼: 01750) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796981788836-eh2z",
+      "timestamp": "2026/12/11 17:36:28",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796981778256-cjhv",
       "timestamp": "2026/12/11 17:36:18",
       "category": "書籍庫存",
@@ -9835,42 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 19 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788428296410-x86m",
-      "timestamp": "Thu Sep 03 2026 17:38:16 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788428283885-wjr7",
-      "timestamp": "Thu Sep 03 2026 17:38:03 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《強者的塑造》(書碼: 88401) 定價 NT$ 120、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788424416592-sojf",
-      "timestamp": "Thu Sep 03 2026 16:33:36 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《歷代文選述解》(書碼: 84121) 定價 NT$ 460、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788418663045-3aky",
-      "timestamp": "Thu Sep 03 2026 14:57:43 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -22107,14 +22107,14 @@ window.STATIC_DATA = {
       "year": "113年 平一",
       "price": 460,
       "isbn": "978-986-314-646-9",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/01750.jpg",
+      "cover": "https://drive.google.com/file/d/1q1SzIFuY3WTM-YOwWVeokliEWncF2MAL/view?usp=sharing",
+      "localCover": "",
       "intro": "本書《中國詩學的越界思考》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《中國詩學的越界思考》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《中國詩學的越界思考》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
-      "localCover": ""
+      "心得": "【詩學品讀】研讀《中國詩學的越界思考》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
     },
     {
       "id": "01751",
@@ -22187,14 +22187,14 @@ window.STATIC_DATA = {
       "year": "113年 平一",
       "price": 400,
       "isbn": "978-986-314-676-6",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/01755.jpg",
+      "cover": "https://drive.google.com/file/d/1JXhoghuPzSHfu85m9FKyerLz5te5m6K3/view?usp=sharing",
+      "localCover": "",
       "intro": "國際貿易動脈奔流於萬頃波濤之上，背後的營運布局與規範架構缺一不可。彭銘淵於民國一一三年出版的《航運策略與法律論叢》，編入「文史哲學集成」，彙整海運策略與海商法制專論，從產業實務與法理原則雙軌切入，梳理航運業在風險控管與跨國制度調適上的核心課題。",
-      "心得": "航運向來是技術、資本與國際法交錯的場域，論述若偏廢一端便難免隔靴搔癢。這部論叢將經營思維納入法制視野之中，條理分明且貼近實務脈動，對海事法律與航運管理研究者皆具紮實的參考價值。",
-      "localCover": ""
+      "心得": "航運向來是技術、資本與國際法交錯的場域，論述若偏廢一端便難免隔靴搔癢。這部論叢將經營思維納入法制視野之中，條理分明且貼近實務脈動，對海事法律與航運管理研究者皆具紮實的參考價值。"
     },
     {
       "id": "01756",
