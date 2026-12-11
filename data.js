@@ -875,6 +875,123 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796975052678-ymbv",
+      "timestamp": "2026/12/11 15:44:12",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796975043475-ty8h",
+      "timestamp": "2026/12/11 15:44:03",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《閑情記舊三集》(書碼: 08150) 定價 NT$ 380、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796975028785-kmyf",
+      "timestamp": "2026/12/11 15:43:48",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796975018645-wnwr",
+      "timestamp": "2026/12/11 15:43:38",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《雲影》(書碼: 08004) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974989190-49r3",
+      "timestamp": "2026/12/11 15:43:09",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974978910-8pkc",
+      "timestamp": "2026/12/11 15:42:58",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《湖畔隨筆》(書碼: 08034) 定價 NT$ 260、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974956174-4uap",
+      "timestamp": "2026/12/11 15:42:36",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974937415-bi2i",
+      "timestamp": "2026/12/11 15:42:17",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王蒙小說與蘇俄文學（BOD）》(書碼: 08339) 定價 NT$ 420、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974906367-0dkn",
+      "timestamp": "2026/12/11 15:41:46",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974895499-4o3g",
+      "timestamp": "2026/12/11 15:41:35",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《這一世我們乘佛法行過神州大地: 生身中國人的難得與光榮史詩》(書碼: 10432) 定價 NT$ 580、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974884798-l2pp",
+      "timestamp": "2026/12/11 15:41:24",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796974867095-1vz3",
+      "timestamp": "2026/12/11 15:41:07",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《跟台大登山會這些年》(書碼: 10481) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796972977173-p3hb",
+      "timestamp": "2026/12/11 15:09:37",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796972964493-jfvv",
       "timestamp": "2026/12/11 15:09:24",
       "category": "書籍庫存",
@@ -9754,123 +9871,6 @@ window.STATIC_DATA = {
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788339988963-bosr",
-      "timestamp": "Wed Sep 02 2026 17:06:28 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《周金文選（BOD）》(書碼: 81102) 定價 NT$ 280、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788337969865-i2l5",
-      "timestamp": "Wed Sep 02 2026 16:32:49 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788337954610-idw6",
-      "timestamp": "Wed Sep 02 2026 16:32:34 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《中國文學史》(書碼: 83001) 定價 NT$ 380、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788337542288-1r29",
-      "timestamp": "Wed Sep 02 2026 16:25:42 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788337527173-v6zb",
-      "timestamp": "Wed Sep 02 2026 16:25:27 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《清真詞韻考》(書碼: 81204) 定價 NT$ 220、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788334712017-1vz3",
-      "timestamp": "Wed Sep 02 2026 15:38:32 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788334698737-01lz",
-      "timestamp": "Wed Sep 02 2026 15:38:18 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 10 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788334691355-zd6w",
-      "timestamp": "Wed Sep 02 2026 15:38:11 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《六十年來之聲韻學》(書碼: 81203) 定價 NT$ 200、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788333467812-f1nq",
-      "timestamp": "Wed Sep 02 2026 15:17:47 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 11 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788333453671-vj8p",
-      "timestamp": "Wed Sep 02 2026 15:17:33 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788333444232-sxsu",
-      "timestamp": "Wed Sep 02 2026 15:17:24 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《實用國文修辭學》(書碼: 80101) 定價 NT$ 220、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788331719652-wo7r",
-      "timestamp": "Wed Sep 02 2026 14:48:39 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788331705392-qmae",
-      "timestamp": "Wed Sep 02 2026 14:48:25 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -25195,14 +25195,14 @@ window.STATIC_DATA = {
       "year": "74年 平一",
       "price": 320,
       "isbn": "978-957-547-433-1",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08004.jpg",
+      "cover": "https://drive.google.com/file/d/1qj0nEM27UFOcyR7zun5dJ2k1RsUjN62L/view?usp=sharing",
+      "localCover": "assets/covers/08004.jpg",
       "intro": "《雲影》為曾幼川先生於民國七十四年交由本社文學叢刊印行之文學作品集。宛若天光雲影掠過水面，作者以輕靈舒緩的文字記錄生命裡忽明忽暗的片刻思緒，無論是旅途所見的流嵐山色，抑或日常靜處的心境起伏，皆在素淨筆觸中展現出悠遠留白的詩意美感。",
-      "心得": "雲聚雲散原是自然常態，本書最迷人之處，在於作者捕捉那份「不定」與「短暫」的從容氣度。讀來節奏舒朗，如同午後仰望浮雲變幻，在淡淡的惆悵裡自有一份清澄與釋然。",
-      "localCover": "assets/covers/08004.jpg"
+      "心得": "雲聚雲散原是自然常態，本書最迷人之處，在於作者捕捉那份「不定」與「短暫」的從容氣度。讀來節奏舒朗，如同午後仰望浮雲變幻，在淡淡的惆悵裡自有一份清澄與釋然。"
     },
     {
       "id": "08005",
@@ -25675,14 +25675,14 @@ window.STATIC_DATA = {
       "year": "79年 平一",
       "price": 260,
       "isbn": "978-957-547-458-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08034.jpg",
+      "cover": "https://drive.google.com/file/d/1G_82TOa7KWFHikchKsF5a3GzjwvUvu3f/view?usp=sharing",
+      "localCover": "assets/covers/08034.jpg",
       "intro": "與《紐約湖畔》同年刊行的《湖畔隨筆》，可視為李佩徵湖居歲月的姊妹篇章。作者以更貼近生活肌理的隨筆形式，信手記錄讀書隨想、友朋交往、異地風俗與家庭點滴。筆端不尚奇崛，卻有一種沉靜溫潤的質地，讓讀者隨之走進湖水映照的日常時光。",
-      "心得": "隨筆貴在真切自然，此書正好展現了作者從容不迫的敘事節奏。讀這些散落於湖畔時光裡的文字，宛如在午後陽光下翻閱朋友寄來的長信，平淡之中自有深味。",
-      "localCover": "assets/covers/08034.jpg"
+      "心得": "隨筆貴在真切自然，此書正好展現了作者從容不迫的敘事節奏。讀這些散落於湖畔時光裡的文字，宛如在午後陽光下翻閱朋友寄來的長信，平淡之中自有深味。"
     },
     {
       "id": "08035",
@@ -27483,14 +27483,14 @@ window.STATIC_DATA = {
       "year": "92年 平一",
       "price": 380,
       "isbn": "978-957-549-508-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08150.jpg",
+      "cover": "https://drive.google.com/file/d/1BwLM5OSZQHDefXR_x8jAwe_M8gLHd2OG/view?usp=sharing",
+      "localCover": "assets/covers/08150.jpg",
       "intro": "時光走遠之後，往日種種往往沉澱為最耐人尋味的閑談資料。魏彥才民國九十二年出版於「文學叢刊」的《閑情記舊三集》，承續前作的懷舊脈絡，以從容淡定的隨筆體裁追憶故人舊事、昔日風俗與生活掌故。沒有激越控訴，唯有歷經滄桑後對過往歲月的溫情凝望與珍重記錄。",
-      "心得": "「閑情」與「記舊」兩詞點出了整部文集的氣質底色。作者筆墨節制而富有人情味，在看似零散的回憶片段裡，悄悄保存了一代人的生活記憶與處世風度，讀來如對老友夜話般親切。",
-      "localCover": "assets/covers/08150.jpg"
+      "心得": "「閑情」與「記舊」兩詞點出了整部文集的氣質底色。作者筆墨節制而富有人情味，在看似零散的回憶片段裡，悄悄保存了一代人的生活記憶與處世風度，讀來如對老友夜話般親切。"
     },
     {
       "id": "08151",
@@ -30411,14 +30411,14 @@ window.STATIC_DATA = {
       "year": "100年 平一",
       "price": 420,
       "isbn": "978-978-957-549-959-4",
-      "stock": "20",
+      "stock": 20,
       "category": "現代文學研究叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08339.jpg",
+      "cover": "https://drive.google.com/file/d/1-ywvOmInqIznBwDp7dGTMGzxwSZqkICY/view?usp=sharing",
+      "localCover": "assets/covers/08339.jpg",
       "intro": "王蒙筆下那股獨特的抒情節奏與知識分子氣息，與蘇俄文學有著千絲萬縷的淵源。朱靜宇於民國一百年推出這部比較研究，仔細梳理俄蘇古典與蘇聯時期文學如何滋養王蒙的語言實驗、心理描寫與時代情結，進而在中國當代語境中轉化為別具一格的敘事美學。",
-      "心得": "跨文化影響研究最忌流於表層比附，本書難得之處在於看見王蒙對蘇俄文學的吸收與轉化。透過細膩的文本對讀，呈現出一代中國作家如何將外來資源化為本土創作的養分。",
-      "localCover": "assets/covers/08339.jpg"
+      "心得": "跨文化影響研究最忌流於表層比附，本書難得之處在於看見王蒙對蘇俄文學的吸收與轉化。透過細膩的文本對讀，呈現出一代中國作家如何將外來資源化為本土創作的養分。"
     },
     {
       "id": "08340",
@@ -36603,14 +36603,14 @@ window.STATIC_DATA = {
       "year": "110年 平一",
       "price": 580,
       "isbn": "978-986-314-547-9",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/10432.jpg",
+      "cover": "https://drive.google.com/file/d/1DPN-GRrhBAPX7JItPyIJCVCjU1LvSpGz/view?usp=sharing",
+      "localCover": "assets/covers/10432.jpg",
       "intro": "本書《這一世我們乘佛法行過神州大地: 生身中國人的難得與光榮史詩》為宗教哲學、教義源流與修持思想史之專題力作。著者廣泛研考大藏經典、宗派語錄與碑刻史料，系統梳理教理判釋、心性論辨及修行實踐之演進脈絡。全書融義理剖析、歷史考據與心性自覺於一爐，展現開闊深邃之宗教思想史視角。",
-      "心得": "【宗教學札記】本書對佛教/道教核心教義與歷史流變之梳理通透精湛。文字平實客觀且具哲思深度，既能廓清繁複名相之義理脈絡，復能啟迪對生命本質之精神省察，實為研習宗教哲學之優秀讀本。",
-      "localCover": "assets/covers/10432.jpg"
+      "心得": "【宗教學札記】本書對佛教/道教核心教義與歷史流變之梳理通透精湛。文字平實客觀且具哲思深度，既能廓清繁複名相之義理脈絡，復能啟迪對生命本質之精神省察，實為研習宗教哲學之優秀讀本。"
     },
     {
       "id": "10433",
@@ -37387,14 +37387,14 @@ window.STATIC_DATA = {
       "year": "113年 平一",
       "price": 360,
       "isbn": "978-986-314-674-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/10481.jpg",
+      "cover": "https://drive.google.com/file/d/1KWyZ6goQelcXbx2YQReu8egiS1G-p4AR/view?usp=sharing",
+      "localCover": "",
       "intro": "山林不只是地理高度，更是青春與歲月交會的舞台。陳福成於民國一一三年出版的這部紀實散文，細數與臺灣大學登山社同好並肩踏查山岳的長年歷程。書中描繪山徑風雲、營地夜話與山友扶持的點滴，為台灣山岳文化與社團情誼留下生動而真切的生命紀錄。",
-      "心得": "字句間彷彿飄散著高山冷杉與營火的氣息，讀來格外暢快。作者以真摯筆調記錄登山人的汗水與默契，不只是一段社團記憶，更是一曲獻給台灣百岳與長存友情的動人山林之歌。",
-      "localCover": ""
+      "心得": "字句間彷彿飄散著高山冷杉與營火的氣息，讀來格外暢快。作者以真摯筆調記錄登山人的汗水與默契，不只是一段社團記憶，更是一曲獻給台灣百岳與長存友情的動人山林之歌。"
     },
     {
       "id": "10482",
