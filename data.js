@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796957454978-nm2t",
+      "timestamp": "2026/12/11 10:50:54",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796957440278-1j8k",
+      "timestamp": "2026/12/11 10:50:40",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《老兵的故事》(書碼: 78822) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796954534739-b5ig",
+      "timestamp": "2026/12/11 10:02:14",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796954512866-v7ug",
       "timestamp": "2026/12/11 10:01:52",
       "category": "書籍庫存",
@@ -9844,33 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788271242364-9o3o",
-      "timestamp": "Tue Sep 01 2026 22:00:42 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 2 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788271209721-o56r",
-      "timestamp": "Tue Sep 01 2026 22:00:09 GMT+0800 (台北標準時間)",
-      "category": "首頁輪播",
-      "action": "新增",
-      "details": "新增首頁輪播圖《測試》",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262215982-z311",
-      "timestamp": "Tue Sep 01 2026 19:30:15 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -43849,16 +43849,16 @@ window.STATIC_DATA = {
       "title": "老兵的故事",
       "author": "曹介甫著",
       "year": "108年7月平裝一冊",
-      "price": 300,
+      "price": 340,
       "isbn": "978-986-314-481-6",
-      "stock": "20",
+      "stock": 20,
       "category": "傳記叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/78822.jpg",
+      "localCover": "assets/covers/78822.jpg",
       "intro": "隨著歲月流逝，曾走過戰火與遷徙的榮民老兵逐漸凋零，他們的故事亟待文字留存。曹介甫於民國一○八年七月出版《老兵的故事》，收入「傳記叢刊」，以樸實深情的筆調，記載老兵群體在戰場上的出生入死、來台後的開荒闢土與晚年安頓，為時代無名英雄立下平實的紀念碑。",
-      "心得": "老兵的生命故事承載著集體創傷與沉默奉獻。作者不採悲情渲染，而是讓平實的記憶自己說話，字裡行間流露對同袍的深切敬意，為台灣戰後社會史保留了珍貴而溫熱的庶民群像。",
-      "localCover": "assets/covers/78822.jpg"
+      "心得": "老兵的生命故事承載著集體創傷與沉默奉獻。作者不採悲情渲染，而是讓平實的記憶自己說話，字裡行間流露對同袍的深切敬意，為台灣戰後社會史保留了珍貴而溫熱的庶民群像。"
     },
     {
       "id": "78823",
