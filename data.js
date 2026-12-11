@@ -875,8 +875,62 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796954512866-v7ug",
+      "timestamp": "2026/12/11 10:01:52",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796954500064-y89g",
+      "timestamp": "2026/12/11 10:01:40",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《現代小說名作選》(書碼: 89212) 定價 NT$ 200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796954472570-21jf",
+      "timestamp": "2026/12/11 10:01:12",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796954460975-rrbd",
+      "timestamp": "2026/12/11 10:01:00",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《世說新語校箋 (平)》(書碼: 89202) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796954356575-29mh",
+      "timestamp": "2026/12/11 09:59:16",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 152 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796899500680-vn14",
+      "timestamp": "Thu Dec 10 2026 18:45:00 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796899489752-kki3",
-      "timestamp": "2026/12/10 18:44:49",
+      "timestamp": "Thu Dec 10 2026 18:44:49 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796899475861-qa4x",
-      "timestamp": "2026/12/10 18:44:35",
+      "timestamp": "Thu Dec 10 2026 18:44:35 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《魏晉風氣與六朝文學（BOD）》(書碼: 00049) 定價 NT$ 260、庫存 20",
@@ -894,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796899451960-1rt4",
-      "timestamp": "2026/12/10 18:44:11",
+      "timestamp": "Thu Dec 10 2026 18:44:11 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -903,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796899440694-nvow",
-      "timestamp": "2026/12/10 18:44:00",
+      "timestamp": "Thu Dec 10 2026 18:44:00 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《說郛考》(書碼: 00030) 定價 NT$ 640、庫存 20",
@@ -912,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796896429042-0qs3",
-      "timestamp": "2026/12/10 17:53:49",
+      "timestamp": "Thu Dec 10 2026 17:53:49 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -921,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796896413005-5hbh",
-      "timestamp": "2026/12/10 17:53:33",
+      "timestamp": "Thu Dec 10 2026 17:53:33 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -930,7 +984,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796896403164-xtpa",
-      "timestamp": "2026/12/10 17:53:23",
+      "timestamp": "Thu Dec 10 2026 17:53:23 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《中國文字結構析論》(書碼: 00042) 定價 NT$ 380、庫存 20",
@@ -939,7 +993,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895777135-k781",
-      "timestamp": "2026/12/10 17:42:57",
+      "timestamp": "Thu Dec 10 2026 17:42:57 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -948,7 +1002,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895762109-5y5i",
-      "timestamp": "2026/12/10 17:42:42",
+      "timestamp": "Thu Dec 10 2026 17:42:42 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -957,7 +1011,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895750921-d151",
-      "timestamp": "2026/12/10 17:42:30",
+      "timestamp": "Thu Dec 10 2026 17:42:30 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《甲骨學導論》(書碼: 00047) 定價 NT$ 240、庫存 20",
@@ -966,7 +1020,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895550500-97cr",
-      "timestamp": "2026/12/10 17:39:10",
+      "timestamp": "Thu Dec 10 2026 17:39:10 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -975,7 +1029,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895538604-cy35",
-      "timestamp": "2026/12/10 17:38:58",
+      "timestamp": "Thu Dec 10 2026 17:38:58 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《蘇洵言論及其文學之研究》(書碼: 00055) 定價 NT$ 440、庫存 20",
@@ -984,7 +1038,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895384573-nut5",
-      "timestamp": "2026/12/10 17:36:24",
+      "timestamp": "Thu Dec 10 2026 17:36:24 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -993,7 +1047,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796895375075-bgdz",
-      "timestamp": "2026/12/10 17:36:15",
+      "timestamp": "Thu Dec 10 2026 17:36:15 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《墨子教育思想研究》(書碼: 00061) 定價 NT$ 460、庫存 20",
@@ -1002,7 +1056,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796894415859-fpmm",
-      "timestamp": "2026/12/10 17:20:15",
+      "timestamp": "Thu Dec 10 2026 17:20:15 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -1011,7 +1065,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796893922766-3vi8",
-      "timestamp": "2026/12/10 17:12:02",
+      "timestamp": "Thu Dec 10 2026 17:12:02 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1020,7 +1074,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796893911367-uc4p",
-      "timestamp": "2026/12/10 17:11:51",
+      "timestamp": "Thu Dec 10 2026 17:11:51 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《輕舟已過萬重山》(書碼: 08173) 定價 NT$ 460、庫存 20",
@@ -1029,7 +1083,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796891960583-6i9q",
-      "timestamp": "2026/12/10 16:39:20",
+      "timestamp": "Thu Dec 10 2026 16:39:20 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 145 本、庫存 1 本、新增 17 本",
@@ -9819,60 +9873,6 @@ window.STATIC_DATA = {
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262197095-f419",
-      "timestamp": "Tue Sep 01 2026 19:29:57 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262172227-lmuw",
-      "timestamp": "Tue Sep 01 2026 19:29:32 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 520、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262169220-h7nf",
-      "timestamp": "Tue Sep 01 2026 19:29:29 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78016) 定價 NT$ 320、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262158170-e7rj",
-      "timestamp": "Tue Sep 01 2026 19:29:18 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 320、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262146333-r957",
-      "timestamp": "Tue Sep 01 2026 19:29:06 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《王更生自訂年譜初稿》(書碼: 78102) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788262105960-26k8",
-      "timestamp": "Tue Sep 01 2026 19:28:25 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -10299,14 +10299,14 @@ window.STATIC_DATA = {
       "year": "68年 平一",
       "price": 640,
       "isbn": "978-957-547-238-2",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00030.jpg",
-      "localCover": "assets/covers/00030.jpg",
       "intro": "本書由當代目錄學泰斗昌彼得教授精心撰述，旨在對元末明初大儒陶宗儀所編之《說郛》進行深度考據。《說郛》被譽為「叢書之冠」，惜版本傳抄紛雜，真偽交織。昌氏運用其深厚的目錄版本學造詣，詳加辨析百卷本與百二十卷本之源流，並針對書中收錄之千餘種古籍逐一考查其原委。此作不僅釐清了文獻傳承之謬誤，更為後世輯佚、校勘工作奠定了堅實基礎，乃文史研究之必備基石。",
-      "心得": "昌教授此作盡顯傳統目錄學「辨章學術，考鏡源流」之神髓。其敘述雅潔，考證精確，將浩如煙海的《說郛》版本梳理得脈絡分明。這不僅是一部學術工具書，更是一代大師與古人對話、為往聖繼絕學的文化心誠，展現了治學之嚴謹與漢學之優雅。"
+      "心得": "昌教授此作盡顯傳統目錄學「辨章學術，考鏡源流」之神髓。其敘述雅潔，考證精確，將浩如煙海的《說郛》版本梳理得脈絡分明。這不僅是一部學術工具書，更是一代大師與古人對話、為往聖繼絕學的文化心誠，展現了治學之嚴謹與漢學之優雅。",
+      "localCover": "assets/covers/00030.jpg"
     },
     {
       "id": "00031",
@@ -10491,14 +10491,14 @@ window.STATIC_DATA = {
       "year": "75年 平一",
       "price": 380,
       "isbn": "978-957-547-249-8",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00042.jpg",
-      "localCover": "assets/covers/00042.jpg",
       "intro": "漢字歷經甲骨、金文至小篆隸楷的遞嬗，筆畫背後究竟藏著怎樣的造字邏輯？王初慶於民國七十五年出版此作，從傳統「六書」說入手，將象形、指事、會意、形聲乃至轉注、假借的構形機制條分縷析，為習字與治小學者梳理出一套兼顧形體演變與表意系統的分析理路。",
-      "心得": "文字學向來門檻頗高，常因異說紛紜而令初學者卻步。本書行文平易而不失嚴正，對結構層次與偏旁組合的拆解尤為明快，讓人得以越過單純背誦說解的階段，真正體會先民「近取諸身，遠取諸物」的造字智慧。"
+      "心得": "文字學向來門檻頗高，常因異說紛紜而令初學者卻步。本書行文平易而不失嚴正，對結構層次與偏旁組合的拆解尤為明快，讓人得以越過單純背誦說解的階段，真正體會先民「近取諸身，遠取諸物」的造字智慧。",
+      "localCover": "assets/covers/00042.jpg"
     },
     {
       "id": "00043",
@@ -10571,14 +10571,14 @@ window.STATIC_DATA = {
       "year": "69年 平一",
       "price": 240,
       "isbn": "978-957-547-254-2",
-      "stock": 20,
+      "stock": "20",
       "category": "文字、聲韻、訓詁",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00047.jpg",
-      "localCover": "assets/covers/00047.jpg",
       "intro": "本書《甲骨學導論》為文字學、聲韻學與訓詁學（傳統小學）領域之權威考訂專著。全書博採甲骨卜辭、青銅彝銘、簡帛帛書與歷代韻書注釋，嚴格依循形音義互求之傳統考據法則，由字形演變溯其造字本旨，考訂語音流變與詞義引申之系統規律。全書材料翔實、考證確鑿，展現極高之小學考訂功力。",
-      "心得": "【考據評介】傳統小學乃通讀古典經史之金鑰匙。本書體例嚴謹、論據扎實，對疑難字形與古音古義之考辨極具說服力，展現了乾嘉樸學實事求是的深厚功力，為漢語言文字學研究者之必備工具書。"
+      "心得": "【考據評介】傳統小學乃通讀古典經史之金鑰匙。本書體例嚴謹、論據扎實，對疑難字形與古音古義之考辨極具說服力，展現了乾嘉樸學實事求是的深厚功力，為漢語言文字學研究者之必備工具書。",
+      "localCover": "assets/covers/00047.jpg"
     },
     {
       "id": "00048",
@@ -10603,14 +10603,14 @@ window.STATIC_DATA = {
       "year": "97年 平一",
       "price": 260,
       "isbn": "978-957-547-256-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00049.jpg",
-      "localCover": "assets/covers/00049.jpg",
       "intro": "本書《魏晉風氣與六朝文學（BOD）》深入探討中國斷代歷史演變、政治制度變革與社會經濟結構。全書廣泛蒐羅傳世官修正史、起居注、檔案奏摺、文集筆記及民間碑刻，針對政務運作機制、階層流動、邊疆經營及重大歷史事件展開多視角實證考辨，力求還原歷史決策之深層背景與制度實態。",
-      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。"
+      "心得": "【史學評析】本書史料挖掘繁富、考辨精細，既具宏觀制度史之格局，亦具微觀事件考證之深度。著者於紛繁史料中抽絲剝繭，論斷客觀審慎，為深入了解該歷史時期發展軌跡之重要學術著作。",
+      "localCover": "assets/covers/00049.jpg"
     },
     {
       "id": "00050",
@@ -10683,14 +10683,14 @@ window.STATIC_DATA = {
       "year": "70年 平一",
       "price": 440,
       "isbn": "978-957-547-262-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00055.jpg",
-      "localCover": "assets/covers/00055.jpg",
       "intro": "北宋古文大家「三蘇」之中，蘇洵早年不事舉業而縱覽百家，直到中年方以策論文章名動京師。謝武雄於民國七十年推出此研究，將蘇洵針砭時弊、論兵談政的經世言論，與其雄奇峻峭、善用比喻設譬的散文技法相結合，揭示「老泉」文風何以能於宋文中獨樹一幟。",
-      "心得": "相較於軾轍兄弟的耀眼光芒，蘇洵常被簡化為「蘇家之父」，本書恰巧替這位大器晚成的文章宗師爭回獨立席位。著者看重其文氣背後的現實焦慮與戰國縱橫餘韻，讓讀者領會何謂「言之有物而後文勢自雄」。"
+      "心得": "相較於軾轍兄弟的耀眼光芒，蘇洵常被簡化為「蘇家之父」，本書恰巧替這位大器晚成的文章宗師爭回獨立席位。著者看重其文氣背後的現實焦慮與戰國縱橫餘韻，讓讀者領會何謂「言之有物而後文勢自雄」。",
+      "localCover": "assets/covers/00055.jpg"
     },
     {
       "id": "00057",
@@ -10763,14 +10763,14 @@ window.STATIC_DATA = {
       "year": "70年 平一",
       "price": 460,
       "isbn": "978-957-547-269-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00061.jpg",
-      "localCover": "assets/covers/00061.jpg",
       "intro": "本書《墨子教育思想研究》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
+      "localCover": "assets/covers/00061.jpg"
     },
     {
       "id": "00062",
@@ -27851,14 +27851,14 @@ window.STATIC_DATA = {
       "year": "94年 平一",
       "price": 460,
       "isbn": "978-957-549-614-2",
-      "stock": 20,
+      "stock": "20",
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/08173.jpg",
-      "localCover": "assets/covers/08173.jpg",
       "intro": "走過半生風浪之後，回望當年涉險的峽谷，才懂得李白筆下那葉輕舟何以如此豁達。資深詩人文曉村於民國九十四年「文學叢刊」推出的《輕舟已過萬重山》，凝結數十年詩壇耕耘與人生歷練的心境結晶，文字明朗誠摯而自帶從容氣度，映照出一位詩人歷盡千帆後的澄澈與釋懷。",
-      "心得": "文曉村長年主張詩歌應明朗感人，此作正是其文學理念與晚年心境的映證。書中少了年輕時的銳氣衝撞，多了回首世事的寬厚與輕盈，讀來如見老詩人佇立岸邊微笑看潮，格外讓人動容。"
+      "心得": "文曉村長年主張詩歌應明朗感人，此作正是其文學理念與晚年心境的映證。書中少了年輕時的銳氣衝撞，多了回首世事的寬厚與輕盈，讀來如見老詩人佇立岸邊微笑看潮，格外讓人動容。",
+      "localCover": "assets/covers/08173.jpg"
     },
     {
       "id": "08174",
@@ -48985,16 +48985,16 @@ window.STATIC_DATA = {
       "title": "世說新語校箋 (平)",
       "author": "徐震堮著",
       "year": "74年 平一",
-      "price": 500,
+      "price": 600,
       "isbn": "978-957-547-745-5",
-      "stock": "20",
+      "stock": 20,
       "category": "小說",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/89202.jpg",
+      "localCover": "assets/covers/89202.jpg",
       "intro": "南朝劉義慶編撰的《世說新語》，以簡練雋永的筆鋒定格魏晉名士的風流言行與時代氣韻。徐震堮先生費心校訂諸家舊本，並匯集劉孝標注與歷代考辨成果撰成《世說新語校箋》，民國七十四年推出平裝本，釐清字詞典故與人物事蹟，為這部筆記經典立下堅實的讀本基礎。",
-      "心得": "讀《世說》最重語境與典實，失之毫釐便難解名士機鋒。徐先生校箋審慎精當，既不繁瑣蔓衍，又處處切中肯綮，堪稱現代人讀魏晉清談的理想門徑。",
-      "localCover": "assets/covers/89202.jpg"
+      "心得": "讀《世說》最重語境與典實，失之毫釐便難解名士機鋒。徐先生校箋審慎精當，既不繁瑣蔓衍，又處處切中肯綮，堪稱現代人讀魏晉清談的理想門徑。"
     },
     {
       "id": "89203",
@@ -49145,9 +49145,9 @@ window.STATIC_DATA = {
       "title": "現代小說名作選",
       "author": "張堂錡著",
       "year": "99年 平一",
-      "price": 160,
+      "price": 200,
       "isbn": "978-957-549-928-0",
-      "stock": "20",
+      "stock": 20,
       "category": "小說",
       "isNew": false,
       "isLast": false,
