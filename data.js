@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796977516218-v9q8",
+      "timestamp": "2026/12/11 16:25:16",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796977507365-qysj",
+      "timestamp": "2026/12/11 16:25:07",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《滿文原檔<<滿文原檔>>選讀譯注 太祖朝(一)》(書碼: 65137) 定價 NT$ 680、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796976684500-rsx9",
+      "timestamp": "2026/12/11 16:11:24",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796976674475-5546",
       "timestamp": "2026/12/11 16:11:14",
       "category": "書籍庫存",
@@ -35494,7 +35521,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "65137",
-      "title": "滿文原檔:<<滿文原檔>>選讀譯注 太祖朝(一)",
+      "title": "滿文原檔<<滿文原檔>>選讀譯注 太祖朝(一)",
       "author": "莊吉發譯注",
       "year": "109年4月平裝一冊",
       "price": 680,
