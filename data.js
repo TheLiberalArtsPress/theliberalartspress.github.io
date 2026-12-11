@@ -875,6 +875,60 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796984988897-fjlx",
+      "timestamp": "2026/12/11 18:29:48",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796984969184-0ww7",
+      "timestamp": "2026/12/11 18:29:29",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《馬遠繪畫之研究》(書碼: 00018) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796984960357-42sz",
+      "timestamp": "2026/12/11 18:29:20",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《文選黃氏學》(書碼: 00007) 定價 NT$ 400、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796984959462-aj3i",
+      "timestamp": "2026/12/11 18:29:19",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796984947954-4n62",
+      "timestamp": "2026/12/11 18:29:07",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國圖書史略》(書碼: 00001) 定價 NT$ 220、庫存 19",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796983353906-5g2o",
+      "timestamp": "2026/12/11 18:02:33",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796983273887-gukf",
       "timestamp": "2026/12/11 18:01:13",
       "category": "書籍庫存",
@@ -9819,60 +9873,6 @@ window.STATIC_DATA = {
       "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788751667427-lvnd",
-      "timestamp": "Mon Sep 07 2026 11:27:47 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《藝術概論》(書碼: 90001) 定價 NT$ 260、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788751655297-vdmg",
-      "timestamp": "Mon Sep 07 2026 11:27:35 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788751634601-ud8b",
-      "timestamp": "Mon Sep 07 2026 11:27:14 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788751623275-ugpa",
-      "timestamp": "Mon Sep 07 2026 11:27:03 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《古文分類選註》(書碼: 88306) 定價 NT$ 360、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788751609089-e4gi",
-      "timestamp": "Mon Sep 07 2026 11:26:49 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 20 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788503847562-mp7w",
-      "timestamp": "Fri Sep 04 2026 14:37:27 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -9881,16 +9881,16 @@ window.STATIC_DATA = {
       "title": "中國圖書史略",
       "author": "昌彼得著",
       "year": "82年 平一",
-      "price": 140,
+      "price": 220,
       "isbn": "978-957-547-143-9",
-      "stock": "19",
+      "stock": 19,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00001.jpg",
+      "localCover": "assets/covers/00001.jpg",
       "intro": "本書由版本目錄學名家昌彼得先生所著，收錄於《文史哲學集成》。書中系統性地論述了中國圖書的起源與演變，從早期的甲骨、簡策、縑帛，到印刷術發明後的雕版與活字，乃至裝幀形制的流變。作者以精確筆觸，將數千年書史演進娓娓道來，考據嚴詳且條理分明，展現了中華文化承載之物質精粹，是研究文獻學與圖書史的經典入門著作。",
-      "心得": "昌彼得先生治學嚴謹，此作雖稱「史略」，實則涵蓋宏富、見地深遠。編輯過程中，最感佩於作者能將生澀的版本考據轉化為清晰的歷史脈絡。這是一部致敬傳統、溫潤如玉的學術之作，於今日數位閱讀時代，更提醒我們圖書作為文明薪火，其背後沉積的工藝美學與文化定力實不可忽視。",
-      "localCover": "assets/covers/00001.jpg"
+      "心得": "昌彼得先生治學嚴謹，此作雖稱「史略」，實則涵蓋宏富、見地深遠。編輯過程中，最感佩於作者能將生澀的版本考據轉化為清晰的歷史脈絡。這是一部致敬傳統、溫潤如玉的學術之作，於今日數位閱讀時代，更提醒我們圖書作為文明薪火，其背後沉積的工藝美學與文化定力實不可忽視。"
     },
     {
       "id": "00002",
@@ -9977,16 +9977,16 @@ window.STATIC_DATA = {
       "title": "文選黃氏學",
       "author": "黃季剛著",
       "year": "66年 平一",
-      "price": 380,
+      "price": 400,
       "isbn": "978-957-547-148-4",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00007.jpg",
+      "localCover": "assets/covers/00007.jpg",
       "intro": "本書輯錄國學大師黃季剛先生對《昭明文選》之研治精華。季剛先生承章太炎先生之衣缽，以小學為基石，深究文選之音韻、訓詁與義理。其學不囿於前人注疏，更於文本考據中見其獨到之文學批評觀。全書體系嚴謹，將漢魏六朝之辭章美學與乾嘉考據之學完美融合，實為現代「選學」研究之巔峰巨著，亦是探尋中華古典文學演進規律之必讀經典。",
-      "心得": "觀乎季剛先生之學，在於其能由細微處洞見大義。此書不僅是文獻考據之集成，更展現了一位漢學大家對古典文體演變的深刻省思。其治學態度嚴謹，字裡行間流露出一種沉靜且恢弘的學者氣象。對於今日致力於古典文學與文獻學者而言，此書如同一盞明燈，指引著回溯傳統文學本源的蹊徑。",
-      "localCover": "assets/covers/00007.jpg"
+      "心得": "觀乎季剛先生之學，在於其能由細微處洞見大義。此書不僅是文獻考據之集成，更展現了一位漢學大家對古典文體演變的深刻省思。其治學態度嚴謹，字裡行間流露出一種沉靜且恢弘的學者氣象。對於今日致力於古典文學與文獻學者而言，此書如同一盞明燈，指引著回溯傳統文學本源的蹊徑。"
     },
     {
       "id": "00008",
@@ -10105,16 +10105,16 @@ window.STATIC_DATA = {
       "title": "馬遠繪畫之研究",
       "author": "高輝陽著",
       "year": "67年 平一",
-      "price": 350,
+      "price": 360,
       "isbn": "978-957-547-225-2",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00018.jpg",
+      "localCover": "assets/covers/00018.jpg",
       "intro": "本書深入探討南宋繪畫大師馬遠之藝術成就，從其家族傳承、時代風尚至筆墨技法均有詳盡考證。馬遠以「馬一角」構圖聞名，其山水剛勁簡練，意境深遠。高輝陽先生透過對傳世作品的嚴謹辨析，系統性梳理出馬氏在山水、人物及花鳥畫中的美學特徵與歷史地位，是研究宋代院體畫與南宋美學不可或缺的學術里程碑。",
-      "心得": "此書展現了深厚的史學造詣與鑑賞眼力。作者以嚴謹的學術筆法，將馬遠的藝術生命置於兩宋交替的宏觀視野中。論述條理井然，對「虛實相生」之美學洞見尤為精湛，誠為漢學藝術史研究之典範之作。",
-      "localCover": "assets/covers/00018.jpg"
+      "心得": "此書展現了深厚的史學造詣與鑑賞眼力。作者以嚴謹的學術筆法，將馬遠的藝術生命置於兩宋交替的宏觀視野中。論述條理井然，對「虛實相生」之美學洞見尤為精湛，誠為漢學藝術史研究之典範之作。"
     },
     {
       "id": "00019",
