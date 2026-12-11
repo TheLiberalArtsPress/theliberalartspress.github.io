@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796961216800-d63z",
+      "timestamp": "2026/12/11 11:53:36",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796961206095-mfn0",
+      "timestamp": "2026/12/11 11:53:26",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《花延年室詩》(書碼: 85201) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796957665489-2xaj",
+      "timestamp": "2026/12/11 10:54:25",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796957465345-5q4l",
       "timestamp": "2026/12/11 10:51:05",
       "category": "雲端同步",
@@ -9844,33 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788273100848-wdmt",
-      "timestamp": "Tue Sep 01 2026 22:31:40 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788273020983-7b14",
-      "timestamp": "2026/09/01 22:30:20",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788271889513-pflp",
-      "timestamp": "Tue Sep 01 2026 22:11:29 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -46905,16 +46905,16 @@ window.STATIC_DATA = {
       "title": "花延年室詩",
       "author": "李漁叔著",
       "year": "61年 精一",
-      "price": 400,
+      "price": 500,
       "isbn": "",
-      "stock": "20",
+      "stock": 20,
       "category": "詩",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/85201.jpg",
+      "localCover": "assets/covers/85201.jpg",
       "intro": "現代古典詩壇名家李漁叔少承湘學餘緒，來台後執教大學並主詩壇盟席，造詣深湛。民國六十一年精裝問世的《花延年室詩》，集結其多年來感時撫事、懷鄉念舊與題詠山川之作。詩風沉鬱頓挫而辭采清麗，在離亂歲月裡為台灣古典詩歌樹立了極高的藝術標竿。",
-      "心得": "精裝典藏的《花延年室詩》承載著一代渡海詩人的家國記憶與文化守成。李漁叔熔鑄唐宋神韻於當代心境之中，格律嚴整卻毫無陳腐氣，字字皆見真性情與深厚詩功。",
-      "localCover": "assets/covers/85201.jpg"
+      "心得": "精裝典藏的《花延年室詩》承載著一代渡海詩人的家國記憶與文化守成。李漁叔熔鑄唐宋神韻於當代心境之中，格律嚴整卻毫無陳腐氣，字字皆見真性情與深厚詩功。"
     },
     {
       "id": "85204",
