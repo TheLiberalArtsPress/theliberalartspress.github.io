@@ -875,6 +875,24 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796976674475-5546",
+      "timestamp": "2026/12/11 16:11:14",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796976645601-hhi1",
+      "timestamp": "2026/12/11 16:10:45",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796976634797-ajie",
       "timestamp": "2026/12/11 16:10:34",
       "category": "書籍庫存",
