@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796985000293-xx2s",
+      "timestamp": "2026/12/11 18:30:00",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796984988897-fjlx",
       "timestamp": "2026/12/11 18:29:48",
       "category": "書籍庫存",
@@ -9859,15 +9868,6 @@ window.STATIC_DATA = {
     {
       "id": "LOG-1788751904535-3p3z",
       "timestamp": "Mon Sep 07 2026 11:31:44 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788751725374-zwfr",
-      "timestamp": "Mon Sep 07 2026 11:28:45 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
