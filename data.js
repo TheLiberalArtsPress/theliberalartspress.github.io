@@ -875,8 +875,44 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1796983273887-gukf",
+      "timestamp": "2026/12/11 18:01:13",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796983263613-ct30",
+      "timestamp": "2026/12/11 18:01:03",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《重校增訂音略證補》(書碼: 00019) 定價 NT$ 680、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796983059596-dpn5",
+      "timestamp": "2026/12/11 17:57:39",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 156 本、庫存 1 本、新增 17 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1796982562781-yixn",
+      "timestamp": "Fri Dec 11 2026 17:49:22 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1796982551184-6u0z",
-      "timestamp": "2026/12/11 17:49:11",
+      "timestamp": "Fri Dec 11 2026 17:49:11 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -885,7 +921,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796982534173-yq52",
-      "timestamp": "2026/12/11 17:48:54",
+      "timestamp": "Fri Dec 11 2026 17:48:54 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《航運策略與法律論叢》(書碼: 01755) 定價 NT$ 400、庫存 20",
@@ -894,7 +930,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796982502091-pvdv",
-      "timestamp": "2026/12/11 17:48:22",
+      "timestamp": "Fri Dec 11 2026 17:48:22 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《中國詩學的越界思考》(書碼: 01750) 定價 NT$ 460、庫存 20",
@@ -903,7 +939,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981788836-eh2z",
-      "timestamp": "2026/12/11 17:36:28",
+      "timestamp": "Fri Dec 11 2026 17:36:28 GMT+0800 (台北標準時間)",
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
@@ -912,7 +948,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981778256-cjhv",
-      "timestamp": "2026/12/11 17:36:18",
+      "timestamp": "Fri Dec 11 2026 17:36:18 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -921,7 +957,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981765717-iz47",
-      "timestamp": "2026/12/11 17:36:05",
+      "timestamp": "Fri Dec 11 2026 17:36:05 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《蘇轍學術思想述評》(書碼: 00440) 定價 NT$ 480、庫存 20",
@@ -930,7 +966,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981731077-mnns",
-      "timestamp": "2026/12/11 17:35:31",
+      "timestamp": "Fri Dec 11 2026 17:35:31 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -939,7 +975,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981719833-aiad",
-      "timestamp": "2026/12/11 17:35:19",
+      "timestamp": "Fri Dec 11 2026 17:35:19 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《中日韓朱子學陽明學之研究》(書碼: 00443) 定價 NT$ 540、庫存 20",
@@ -948,7 +984,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981665852-58nr",
-      "timestamp": "2026/12/11 17:34:25",
+      "timestamp": "Fri Dec 11 2026 17:34:25 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -957,7 +993,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981655759-pqbi",
-      "timestamp": "2026/12/11 17:34:15",
+      "timestamp": "Fri Dec 11 2026 17:34:15 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《莊學研究》(書碼: 00336) 定價 NT$ 650、庫存 20",
@@ -966,7 +1002,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981632161-ymho",
-      "timestamp": "2026/12/11 17:33:52",
+      "timestamp": "Fri Dec 11 2026 17:33:52 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -975,7 +1011,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981622004-wfjp",
-      "timestamp": "2026/12/11 17:33:42",
+      "timestamp": "Fri Dec 11 2026 17:33:42 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《文心雕龍術語探析》(書碼: 00144) 定價 NT$ 340、庫存 20",
@@ -984,7 +1020,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981583062-iny4",
-      "timestamp": "2026/12/11 17:33:03",
+      "timestamp": "Fri Dec 11 2026 17:33:03 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -993,7 +1029,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981571897-5rpj",
-      "timestamp": "2026/12/11 17:32:51",
+      "timestamp": "Fri Dec 11 2026 17:32:51 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《修辭析論》(書碼: 00258) 定價 NT$ 540、庫存 20",
@@ -1002,7 +1038,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981529740-tklo",
-      "timestamp": "2026/12/11 17:32:09",
+      "timestamp": "Fri Dec 11 2026 17:32:09 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
@@ -1011,7 +1047,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796981517841-bycc",
-      "timestamp": "2026/12/11 17:31:57",
+      "timestamp": "Fri Dec 11 2026 17:31:57 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《退溪學論集》(書碼: 00250) 定價 NT$ 520、庫存 20",
@@ -1020,7 +1056,7 @@ window.STATIC_DATA = {
     },
     {
       "id": "LOG-1796980591455-68y0",
-      "timestamp": "2026/12/11 17:16:31",
+      "timestamp": "Fri Dec 11 2026 17:16:31 GMT+0800 (台北標準時間)",
       "category": "書籍庫存",
       "action": "資料同步",
       "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2638 本，變更價格 156 本、庫存 1 本、新增 17 本",
@@ -9837,42 +9873,6 @@ window.STATIC_DATA = {
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788488287561-7dln",
-      "timestamp": "Fri Sep 04 2026 10:18:07 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788488273966-mhtp",
-      "timestamp": "Fri Sep 04 2026 10:17:53 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《歲久彌光的「龍學」家--楊明照先生》(書碼: 00438) 定價 NT$ 220、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788488244026-cpu0",
-      "timestamp": "Fri Sep 04 2026 10:17:24 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 19 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788487942954-ljb7",
-      "timestamp": "Fri Sep 04 2026 10:12:22 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 19 本、庫存 0 本、新增 0 本",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -10121,16 +10121,16 @@ window.STATIC_DATA = {
       "title": "重校增訂音略證補",
       "author": "陳新雄著",
       "year": "76年 平一",
-      "price": 480,
+      "price": 680,
       "isbn": "978-957-547-072-2",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/00019.jpg",
+      "localCover": "assets/covers/00019.jpg",
       "intro": "黃侃《音略》素為近代漢語音韻學圭臬，言簡而意賅，初學者每苦於無從索解。陳新雄承襲章黃師門治學路數，逐條為之疏通例證、補苴罅漏，並於民國七十六年重加校訂增補。書中就古聲十九紐與古韻二十八部諸端詳加比勘，使幽微的古音理論化作可按圖索驥的實證階梯。",
-      "心得": "古音之學最忌空談推衍，本書可貴處在於既守住季剛先生精嚴的音理架構，又以豐富的反切與諧聲材料充實其說。重校本條理更顯豁，堪稱打通傳統聲韻門徑的津梁，讀來不覺枯澀，反而處處見字音流轉之妙。",
-      "localCover": "assets/covers/00019.jpg"
+      "心得": "古音之學最忌空談推衍，本書可貴處在於既守住季剛先生精嚴的音理架構，又以豐富的反切與諧聲材料充實其說。重校本條理更顯豁，堪稱打通傳統聲韻門徑的津梁，讀來不覺枯澀，反而處處見字音流轉之妙。"
     },
     {
       "id": "00020",
@@ -12059,14 +12059,14 @@ window.STATIC_DATA = {
       "year": "75年 平一",
       "price": 340,
       "isbn": "978-957-547-350-1",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1_Eo4cJb8NQIzcp2gdD9-hv5ZX1LpmCmD/view?usp=sharing",
-      "localCover": "assets/covers/00144.jpg",
       "intro": "本書《文心雕龍術語探析》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《文心雕龍術語探析》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《文心雕龍術語探析》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
+      "心得": "【詩學品讀】研讀《文心雕龍術語探析》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
+      "localCover": "assets/covers/00144.jpg"
     },
     {
       "id": "00145",
@@ -13723,14 +13723,14 @@ window.STATIC_DATA = {
       "year": "81年 平一",
       "price": 520,
       "isbn": "978-957-547-100-2",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/18nchGLtn2jWE6VpCAVJhKx3NbGOajxpc/view?usp=sharing",
-      "localCover": "assets/covers/00250.jpg",
       "intro": "朝鮮王朝大儒李滉（號退溪）深研程朱理學，其「理氣互發」說與「敬」字工夫論在韓國儒學史上地位崇隆。王甦於本書系統闡釋退溪哲學的心性論結構、四端七情之辨以及《聖學十圖》的教育意涵，並探討其學說如何融合朱子理路與朝鮮儒門的精神傳統。",
-      "心得": "退溪學是理解韓國傳統文化精神的鑰匙之一。作者對「四七之辨」與居敬涵養工夫的解析清澈深刻，讓華文讀者看見宋明理學在域外土壤開花結果後的精微思辨。"
+      "心得": "退溪學是理解韓國傳統文化精神的鑰匙之一。作者對「四七之辨」與居敬涵養工夫的解析清澈深刻，讓華文讀者看見宋明理學在域外土壤開花結果後的精微思辨。",
+      "localCover": "assets/covers/00250.jpg"
     },
     {
       "id": "00251",
@@ -13851,14 +13851,14 @@ window.STATIC_DATA = {
       "year": "81年 平一",
       "price": 540,
       "isbn": "978-957-547-131-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1gb2iEGve8BHjADagEZonkb60ShfwYEH7/view?usp=sharing",
-      "localCover": "assets/covers/00258.jpg",
       "intro": "漢語文章講求聲色相兼與言外餘韻，修辭正是煉字鍛句、傳情達意的關鍵技藝。國學與修辭學者董季棠融貫古今修辭理論，挑選譬喻、對偶、誇飾、雙關、倒裝等常見辭格，佐以經史詩詞與現代散文例證細加剖析，揭示漢語表達在節奏、形象與張力上的微妙運作。",
-      "心得": "好文章往往勝在詞句轉折間的無聲驚雷。作者說理深入淺出，例證信手拈來皆成文章，無論是研習古典詩文的學子，或盼望錘鍊筆鋒的現代寫作者，都能從中領悟語言之美。"
+      "心得": "好文章往往勝在詞句轉折間的無聲驚雷。作者說理深入淺出，例證信手拈來皆成文章，無論是研習古典詩文的學子，或盼望錘鍊筆鋒的現代寫作者，都能從中領悟語言之美。",
+      "localCover": "assets/covers/00258.jpg"
     },
     {
       "id": "00259",
@@ -15051,14 +15051,14 @@ window.STATIC_DATA = {
       "year": "88年 平一",
       "price": 650,
       "isbn": "978-957-549-922-0",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1W-4jkWl6VN-s1omAxHNSOZdZeMIe5rbO/view?usp=sharing",
-      "localCover": "assets/covers/00336.jpg",
       "intro": "兩千餘年來，《莊子》以汪洋恣肆的寓言吸引無數哲人與文士反覆詮釋。崔大華著、民國八十八年刊行的《莊學研究》，列於「文史哲學集成」，不僅止於剖析莊周本人的思想系統，更將目光延伸至歷代莊學的傳衍與流變。書中探討各時代如何借莊子回應當下困境，展現莊學作為活水傳統的思想張力。",
-      "心得": "把《莊子》放回兩千年的詮釋史中閱讀，別有一番開闊氣象。本書既精準把握莊子「齊物」「逍遙」的哲學底蘊，也點出歷代注家借題發揮的時代心曲，讀來令人對道家精神的韌性肅然起敬。"
+      "心得": "把《莊子》放回兩千年的詮釋史中閱讀，別有一番開闊氣象。本書既精準把握莊子「齊物」「逍遙」的哲學底蘊，也點出歷代注家借題發揮的時代心曲，讀來令人對道家精神的韌性肅然起敬。",
+      "localCover": "assets/covers/00336.jpg"
     },
     {
       "id": "00337",
@@ -16523,14 +16523,14 @@ window.STATIC_DATA = {
       "year": "90年 平一",
       "price": 480,
       "isbn": "978-957-549-355-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/14wSPivx5gNH_gMYqTSJPfUdy1ZXaG5zh/view?usp=sharing",
-      "localCover": "assets/covers/00440.jpg",
       "intro": "在光芒耀眼的「三蘇」之中，蘇轍性情沖淡深沉，其學問涵蓋經解、史論與三教會通，別具一格。陳正雄將蘇轍從兄長蘇軾的盛名陰影中獨立出來，系統考察其《詩》《書》《春秋》《老子》諸家解經主張與政治歷史觀，為北宋蜀學補上重要一環。",
-      "心得": "世人多熟知東坡才情，卻常低估子由的學養深度。本書平實公允地評價蘇轍的學術成就，尤能見出他調和儒道、內斂務實的思維特質，既還予蘇轍應有的思想史地位，也讓讀者更立體地認識北宋士大夫的精神世界。"
+      "心得": "世人多熟知東坡才情，卻常低估子由的學養深度。本書平實公允地評價蘇轍的學術成就，尤能見出他調和儒道、內斂務實的思維特質，既還予蘇轍應有的思想史地位，也讓讀者更立體地認識北宋士大夫的精神世界。",
+      "localCover": "assets/covers/00440.jpg"
     },
     {
       "id": "00441",
@@ -16571,14 +16571,14 @@ window.STATIC_DATA = {
       "year": "90年 平一",
       "price": 540,
       "isbn": "978-957-549-351-8",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1UbRL2WBQE6L3FTZ17kQ22sYTwa7L_-iL/view?usp=sharing",
-      "localCover": "assets/covers/00443.jpg",
       "intro": "本書《中日韓朱子學陽明學之研究》為中國哲學思想史與古典義理體系之重要專著。全書緊扣原典章句與概念範疇，深入探討天道、心性、名教、知行及本體論之根本命題。著者兼採義理推演、文獻考據與哲學思辨，打破傳統門戶之見，條分縷析概念生成與思想演變之內在邏輯，揭示先哲體系之精神精髓與當代轉化價值。",
-      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。"
+      "心得": "【哲學導讀】研讀本書，最能體會著者精準之概念辨析與嚴密之論證架構。全書於字裡行間貫穿對宇宙秩序與人生終極價值之深邃省思，持論精闢、發人深省，為研習中國哲學與思想史必備之案頭佳構。",
+      "localCover": "assets/covers/00443.jpg"
     },
     {
       "id": "00444",
@@ -22107,14 +22107,14 @@ window.STATIC_DATA = {
       "year": "113年 平一",
       "price": 460,
       "isbn": "978-986-314-646-9",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1q1SzIFuY3WTM-YOwWVeokliEWncF2MAL/view?usp=sharing",
-      "localCover": "",
       "intro": "本書《中國詩學的越界思考》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《中國詩學的越界思考》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《中國詩學的越界思考》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
+      "心得": "【詩學品讀】研讀《中國詩學的越界思考》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
+      "localCover": ""
     },
     {
       "id": "01751",
@@ -22187,14 +22187,14 @@ window.STATIC_DATA = {
       "year": "113年 平一",
       "price": 400,
       "isbn": "978-986-314-676-6",
-      "stock": 20,
+      "stock": "20",
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://drive.google.com/file/d/1JXhoghuPzSHfu85m9FKyerLz5te5m6K3/view?usp=sharing",
-      "localCover": "",
       "intro": "國際貿易動脈奔流於萬頃波濤之上，背後的營運布局與規範架構缺一不可。彭銘淵於民國一一三年出版的《航運策略與法律論叢》，編入「文史哲學集成」，彙整海運策略與海商法制專論，從產業實務與法理原則雙軌切入，梳理航運業在風險控管與跨國制度調適上的核心課題。",
-      "心得": "航運向來是技術、資本與國際法交錯的場域，論述若偏廢一端便難免隔靴搔癢。這部論叢將經營思維納入法制視野之中，條理分明且貼近實務脈動，對海事法律與航運管理研究者皆具紮實的參考價值。"
+      "心得": "航運向來是技術、資本與國際法交錯的場域，論述若偏廢一端便難免隔靴搔癢。這部論叢將經營思維納入法制視野之中，條理分明且貼近實務脈動，對海事法律與航運管理研究者皆具紮實的參考價值。",
+      "localCover": ""
     },
     {
       "id": "01756",
