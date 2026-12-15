@@ -875,6 +875,51 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1797322645957-rr77",
+      "timestamp": "2026/12/15 16:17:25",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797322632488-29xn",
+      "timestamp": "2026/12/15 16:17:12",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《莊學新探》(書碼: 00083) 定價 NT$ 880、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797322613669-81nf",
+      "timestamp": "2026/12/15 16:16:53",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797322601678-aq2o",
+      "timestamp": "2026/12/15 16:16:41",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《韓非子研議》(書碼: 00025) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797321623245-f855",
+      "timestamp": "2026/12/15 16:00:23",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1797321610480-asik",
       "timestamp": "2026/12/15 16:00:10",
       "category": "雲端同步",
@@ -4396,14 +4441,14 @@ window.STATIC_DATA = {
       "year": "68年 平一",
       "price": 340,
       "isbn": "978-957-547-231-3",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/00025.jpg",
+      "cover": "https://drive.google.com/file/d/1J4F5WAoLdVPk_eWCJIbkmAJcFLNRkI_g/view?usp=sharing",
+      "localCover": "assets/covers/00025.jpg",
       "intro": "本書深入探討先秦法家集大成者韓非之思想精髓，詳析其「法、術、勢」三位一體之政治哲學。作者吳秀英女士以嚴謹的學術態度，梳理韓非思想之淵源，並對其論政風格、人性觀及歷史觀進行系統性之研議。書中不僅析論韓非對前期法家學說之繼承與變革，更深入剖析其在冷峻現實主義下的治世良方，堪稱研究韓非思想之重要學術著作。",
-      "心得": "此作於民國六十年代問世，展現了當時學術界對先秦哲思的嚴謹探究。吳教授筆觸冷靜深邃，能透視韓非權力制衡之奧秘，非僅止於訓詁，更具政治哲學洞見。對於欲理解中國古代帝王學內理，以及法家如何轉化道、儒思想而自成一家者，本書乃推開法家堂奧之關鍵。",
-      "localCover": "assets/covers/00025.jpg"
+      "心得": "此作於民國六十年代問世，展現了當時學術界對先秦哲思的嚴謹探究。吳教授筆觸冷靜深邃，能透視韓非權力制衡之奧秘，非僅止於訓詁，更具政治哲學洞見。對於欲理解中國古代帝王學內理，以及法家如何轉化道、儒思想而自成一家者，本書乃推開法家堂奧之關鍵。"
     },
     {
       "id": "00026",
@@ -5260,14 +5305,14 @@ window.STATIC_DATA = {
       "year": "73年 平一",
       "price": 880,
       "isbn": "978-957-547-073-9",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/00083.jpg",
+      "cover": "https://drive.google.com/file/d/1HntEkmKgsHSy4xc1rs6fspobwC7YixJ1/view?usp=sharing",
+      "localCover": "assets/covers/00083.jpg",
       "intro": "在現代人忙於工具理性與焦慮競逐的時代，先秦《莊子》所言的「齊物」「逍遙」與「心齋」，益發顯出安頓心靈的幽深力量。陳品卿於民國七十三年發表《莊學新探》，試圖跨過單純的字義訓詁，從哲學思辨與生命體驗重新叩問莊周思想的核心命題與當代意義。",
-      "心得": "讀《莊子》最怕被奇詭寓言迷住而失其理路，或者只剩枯槁的概念拆解。這本集子難得兼顧義理推敲與人生體悟，既辨析莊子打破成心的認知方法，也讓人從「無用之用」裡照見自我束縛的由來，思致清澈。",
-      "localCover": "assets/covers/00083.jpg"
+      "心得": "讀《莊子》最怕被奇詭寓言迷住而失其理路，或者只剩枯槁的概念拆解。這本集子難得兼顧義理推敲與人生體悟，既辨析莊子打破成心的認知方法，也讓人從「無用之用」裡照見自我束縛的由來，思致清澈。"
     },
     {
       "id": "00084",
