@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1797321599750-fvj0",
+      "timestamp": "2026/12/15 15:59:59",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797321581172-0tea",
+      "timestamp": "2026/12/15 15:59:41",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《昭明文選研究》(書碼: 88001) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797321143075-a5m6",
+      "timestamp": "2026/12/15 15:52:23",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1797321112128-fby2",
       "timestamp": "2026/12/15 15:51:52",
       "category": "書籍庫存",
@@ -42728,14 +42755,14 @@ window.STATIC_DATA = {
       "year": "75年 平一",
       "price": 340,
       "isbn": "978-957-547-731-8",
-      "stock": "20",
+      "stock": 20,
       "category": "騷賦駢散",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/88001.jpg",
+      "cover": "https://drive.google.com/file/d/1V7OaLqYHZt338uxG4QzSqBG_lSbCnkzq/view?usp=sharing",
+      "localCover": "assets/covers/88001.jpg",
       "intro": "本書《昭明文選研究》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《昭明文選研究》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《昭明文選研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
-      "localCover": "assets/covers/88001.jpg"
+      "心得": "【詩學品讀】研讀《昭明文選研究》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
     },
     {
       "id": "88002",
