@@ -875,6 +875,69 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1797571044246-9r21",
+      "timestamp": "2026/12/18 13:17:24",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《紀念許世瑛先生九十冥誕學術研討會論文集》(書碼: 07079) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797570986212-g1a2",
+      "timestamp": "2026/12/18 13:16:26",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797570977024-fhnw",
+      "timestamp": "2026/12/18 13:16:17",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《紀念許世瑛先生九十冥誕學術研討會論文集》(書碼: 07079) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797570959291-oj90",
+      "timestamp": "2026/12/18 13:15:59",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《紀念許世瑛先生九十冥誕學術研討會論文集》(書碼: 07079) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797569960955-u20f",
+      "timestamp": "2026/12/18 12:59:20",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797569823636-pjj5",
+      "timestamp": "2026/12/18 12:57:03",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《紀念許世瑛先生九十冥誕學術研討會論文集》(書碼: 07079) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797568908242-qu01",
+      "timestamp": "2026/12/18 12:41:48",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1797568209884-1t0s",
       "timestamp": "2026/12/18 12:30:09",
       "category": "雲端同步",
@@ -9808,69 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《詩經學》(書碼: B0018) 定價 NT$ 240、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788929199223-a8q4",
-      "timestamp": "Wed Sep 09 2026 12:46:39 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788929174585-d42c",
-      "timestamp": "Wed Sep 09 2026 12:46:14 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788929157896-xf1p",
-      "timestamp": "Wed Sep 09 2026 12:45:57 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《中國名勝古蹟楹聯集錦（上、下）》(書碼: T9320) 定價 NT$ 1000、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788928702198-3z7n",
-      "timestamp": "Wed Sep 09 2026 12:38:22 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788928649712-npy8",
-      "timestamp": "Wed Sep 09 2026 12:37:29 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788928634738-p808",
-      "timestamp": "Wed Sep 09 2026 12:37:14 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《宋詞精選會注評箋》(書碼: 86202) 定價 NT$ 1000、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788928347401-8ofv",
-      "timestamp": "Wed Sep 09 2026 12:32:27 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -24057,16 +24057,16 @@ window.STATIC_DATA = {
       "title": "紀念許世瑛先生九十冥誕學術研討會論文集",
       "author": "未知作者",
       "year": "88年 平一",
-      "price": 450,
+      "price": 500,
       "isbn": "978-957-549-231-1",
-      "stock": "20",
+      "stock": 20,
       "category": "論叢",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/07079.jpg",
+      "cover": "https://drive.google.com/file/d/1ZEdob2ozh5x3TwaRdhJ9wSclMTMMednr/view?usp=sharing",
+      "localCover": "assets/covers/07079.jpg",
       "intro": "許世瑛先生為著名漢語文法學家與聲韻學者，畢生獻身語言教學與學術著述，影響戰後臺灣中文學界至深。民國八十八年值先生九十冥誕，學界舉辦專題研討會並將發表論文結集成冊。書中論題緊扣古代漢語語法結構、修辭規律與聲韻演變，藉嚴謹的歸納分析法，續寫漢語語言學的實證傳統。",
-      "心得": "許世瑛先生當年以現代語言學視野剖析古文句法，曾啟迪無數後進。透過這本紀念研討會論文集，讀者得以看到其開創的方法論如何在新一輩學者手中延續、修正並深化，見證了學脈不絕的生命力。",
-      "localCover": "assets/covers/07079.jpg"
+      "心得": "許世瑛先生當年以現代語言學視野剖析古文句法，曾啟迪無數後進。透過這本紀念研討會論文集，讀者得以看到其開創的方法論如何在新一輩學者手中延續、修正並深化，見證了學脈不絕的生命力。"
     },
     {
       "id": "07080",
