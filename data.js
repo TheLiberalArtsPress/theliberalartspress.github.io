@@ -875,6 +875,15 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1797568209884-1t0s",
+      "timestamp": "2026/12/18 12:30:09",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1797568198309-2e8b",
       "timestamp": "2026/12/18 12:29:58",
       "category": "書籍庫存",
@@ -9862,15 +9871,6 @@ window.STATIC_DATA = {
       "category": "雲端同步",
       "action": "雲端同步",
       "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788928253769-pgtu",
-      "timestamp": "Wed Sep 09 2026 12:30:53 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "資料同步",
-      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 29 本、庫存 0 本、新增 0 本",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
