@@ -875,6 +875,78 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1797571211886-gnyp",
+      "timestamp": "2026/12/18 13:20:11",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571201553-ygqn",
+      "timestamp": "2026/12/18 13:20:01",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王任光教授七秩嵩慶論文集》(書碼: 07008) 定價 NT$ 700、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571168547-agm6",
+      "timestamp": "2026/12/18 13:19:28",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571160052-a9oj",
+      "timestamp": "2026/12/18 13:19:20",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《清懷詞稿．和蘇樂府》(書碼: 08102) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571153998-mu71",
+      "timestamp": "2026/12/18 13:19:13",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《清懷詞稿．和蘇樂府》(書碼: 08102) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571129287-dool",
+      "timestamp": "2026/12/18 13:18:49",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571119572-ye4k",
+      "timestamp": "2026/12/18 13:18:39",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《慶祝莆田黃天成先生七秩誕辰論》(書碼: 07014) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571054765-d94o",
+      "timestamp": "2026/12/18 13:17:34",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1797571044246-9r21",
       "timestamp": "2026/12/18 13:17:24",
       "category": "書籍庫存",
@@ -9799,78 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "編輯",
       "details": "修改書籍《詩學理論與評賞－趣味之部》(書碼: 84006) 定價 NT$ 180、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943732266-0990",
-      "timestamp": "Wed Sep 09 2026 16:48:52 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943711860-xfim",
-      "timestamp": "Wed Sep 09 2026 16:48:31 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943698193-twyo",
-      "timestamp": "Wed Sep 09 2026 16:48:18 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《三蘇文選校注評析新編》(書碼: 84116) 定價 NT$ 380、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943336407-zsu2",
-      "timestamp": "Wed Sep 09 2026 16:42:16 GMT+0800 (台北標準時間)",
-      "category": "雲端同步",
-      "action": "雲端同步",
-      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943327712-atir",
-      "timestamp": "Wed Sep 09 2026 16:42:07 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943315168-lxu9",
-      "timestamp": "Wed Sep 09 2026 16:41:55 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《安魂曲研究─縱觀一個西方樂》(書碼: 91001) 定價 NT$ 600、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788942066202-frp8",
-      "timestamp": "Wed Sep 09 2026 16:21:06 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788942054562-u59q",
-      "timestamp": "Wed Sep 09 2026 16:20:54 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《詩經學》(書碼: B0018) 定價 NT$ 240、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
@@ -23339,14 +23339,14 @@ window.STATIC_DATA = {
       "year": "77年 精一",
       "price": 700,
       "isbn": "978-957-547-569-7",
-      "stock": "20",
+      "stock": 20,
       "category": "論叢",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/07008.jpg",
+      "cover": "https://drive.google.com/file/d/1BTa6A1LUgn-LzMkMonSfs_g2VNiXuy84/view?usp=sharing",
+      "localCover": "assets/covers/07008.jpg",
       "intro": "臺灣西洋史與中古史研究重鎮王任光教授，長年主持輔仁大學歷史系所，啟迪後學甚眾。民國七十七年輔大歷史系所同仁與弟子合力編印精裝祝壽論文集，廣邀中西史學界學者共撰專論，內容兼涉歐洲中古史、基督教史、中西交通及中國近代史，視野開闊。",
-      "心得": "不同於多數偏重傳統國學的祝壽文集，本書充分展現王任光先生深植臺灣西洋史研究的深遠影響。各篇史論立足一手外文或漢籍材料，呈現出中西史學並進的蓬勃朝氣。",
-      "localCover": "assets/covers/07008.jpg"
+      "心得": "不同於多數偏重傳統國學的祝壽文集，本書充分展現王任光先生深植臺灣西洋史研究的深遠影響。各篇史論立足一手外文或漢籍材料，呈現出中西史學並進的蓬勃朝氣。"
     },
     {
       "id": "07009",
@@ -23419,14 +23419,14 @@ window.STATIC_DATA = {
       "year": "80年 精一",
       "price": 600,
       "isbn": "978-957-547-049-4",
-      "stock": "20",
+      "stock": 20,
       "category": "論叢",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/07014.jpg",
+      "cover": "https://drive.google.com/file/d/12pm-be4a8JQkuNorgU27GOXiTmw9zE8G/view?usp=sharing",
+      "localCover": "assets/covers/07014.jpg",
       "intro": "莆田黃天成教授執教講壇多年，學養醇厚，素為士林敬仰。民國八十年由師大中文系編纂的《慶祝莆田黃天成先生七秩誕辰論》精裝問世，集結學界同道與門生在文字訓詁、經義疏通、史傳考評及古典詩文領域之論著，共賀先生七秩華誕。",
-      "心得": "師大國文系向來以傳統國學根底深厚著稱，此集正好見證該系學人的紮實功力。文字間洋溢著尊師重道的古典情懷，每篇考論皆有據有守，頗具參考價值。",
-      "localCover": "assets/covers/07014.jpg"
+      "心得": "師大國文系向來以傳統國學根底深厚著稱，此集正好見證該系學人的紮實功力。文字間洋溢著尊師重道的古典情懷，每篇考論皆有據有守，頗具參考價值。"
     },
     {
       "id": "07015",
@@ -26763,14 +26763,14 @@ window.STATIC_DATA = {
       "year": "88年 平一",
       "price": 300,
       "isbn": "978-957-549-254-0",
-      "stock": "20",
+      "stock": 20,
       "category": "文學叢刊",
       "isNew": false,
       "isLast": false,
-      "cover": "https://theliberalartspress.github.io/assets/covers/08102.jpg",
+      "cover": "https://drive.google.com/file/d/1mWS4Ae8lASSrW0-cMhmHRoP71lLMOHO2/view?usp=sharing",
+      "localCover": "assets/covers/08102.jpg",
       "intro": "本書《清懷詞稿．和蘇樂府》為古典詩詞與文體美學領域之精研專著。全書立足於歷代箋註與詩學批評傳統，從音律格調、意象結構、篇章章法及創作心態出發，對《清懷詞稿．和蘇樂府》的藝術造詣與思想境界進行全面剖析。著者深入考索作品產生之時代文化語境，辨析其在古典詩歌流變史中的轉折與承拓，論述兼具文獻考訂之扎實與審美闡發之敏銳。",
-      "心得": "【詩學品讀】研讀《清懷詞稿．和蘇樂府》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。",
-      "localCover": "assets/covers/08102.jpg"
+      "心得": "【詩學品讀】研讀《清懷詞稿．和蘇樂府》，令人深感著者對古典詩歌意境與格律之精微把握。書中不尚空談，緊扣字句聲調與典故源流，使古典詩詞的音律美與情感張力躍然紙上，對提升古典文學素養及詩詞創作鑑賞能力深具助益。"
     },
     {
       "id": "08103",
