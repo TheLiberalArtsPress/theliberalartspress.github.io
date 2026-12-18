@@ -875,6 +875,33 @@ window.STATIC_DATA = {
   ],
   "logs": [
     {
+      "id": "LOG-1797571274918-2rx4",
+      "timestamp": "2026/12/18 13:21:14",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2638 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571265632-cdqx",
+      "timestamp": "2026/12/18 13:21:05",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《紀念許世瑛先生九十冥誕學術研討會論文集》(書碼: 07079) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1797571224455-e8t5",
+      "timestamp": "2026/12/18 13:20:24",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
       "id": "LOG-1797571211886-gnyp",
       "timestamp": "2026/12/18 13:20:11",
       "category": "書籍庫存",
@@ -9844,33 +9871,6 @@ window.STATIC_DATA = {
       "category": "書籍庫存",
       "action": "回同步試算表",
       "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788946684340-dsk1",
-      "timestamp": "Wed Sep 09 2026 17:38:04 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《看清宮檔案說歷史故事》(書碼: 01763) 定價 NT$ 500、庫存 20",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943869885-81k3",
-      "timestamp": "Wed Sep 09 2026 16:51:09 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "回同步試算表",
-      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
-      "operator": "管理員 (Admin)",
-      "syncStatus": "已保存"
-    },
-    {
-      "id": "LOG-1788943857975-5982",
-      "timestamp": "Wed Sep 09 2026 16:50:57 GMT+0800 (台北標準時間)",
-      "category": "書籍庫存",
-      "action": "編輯",
-      "details": "修改書籍《詩學理論與評賞－趣味之部》(書碼: 84006) 定價 NT$ 180、庫存 20",
       "operator": "管理員 (Admin)",
       "syncStatus": "已保存"
     }
