@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<!-- Google Tag Manager -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TX6K56FD"></script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>文史哲作者典藏館｜半世紀名家與著作總覽｜文史哲出版社</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #7B1E1A;
+  --primary-soft: rgba(123, 30, 26, 0.10);
+  --emerald: #234E3C;
+  --emerald-soft: rgba(35, 78, 60, 0.12);
+  --gold: #9A6B2F;
+  --gold-light: #D4AF6A;
+  --surface: rgba(255, 253, 248, 0.90);
+  --surface-strong: rgba(255, 253, 248, 0.96);
+  --surface-2: rgba(246, 249, 244, 0.92);
+  --text: #222B24;
+  --sub: #536056;
+  --border: rgba(196, 174, 134, 0.55);
+  --shadow: 0 12px 32px rgba(18, 42, 28, 0.14);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;
+  color: var(--text);
+  line-height: 1.65;
+  background-color: #1B3024;
+  background-image: linear-gradient(180deg, rgba(244,249,242,0.72) 0%, rgba(235,244,234,0.80) 45%, rgba(226,238,228,0.84) 100%), url('assets/authors_forest_bg.jpg?v=20261206_03');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* 🖋️ 與官網一致的文史哲古典滑鼠游標＋點擊水墨漣漪特效 */
+@media (hover: hover) and (pointer: fine) {
+  html, body, div, p, span, h1, h2, h3, h4, h5, h6, li, ul, ol, header, nav, main, footer, section, article {
+    cursor: url('cursor_default.png?v=20261113_05') 1 0, auto !important;
+  }
+  a, button, select, summary, [role="button"], .master-card, .top2-card, .dir-card, .tab-btn, .f-pill, .mb-item, .floating-close-btn, .back-to-top-btn {
+    cursor: url('cursor_pointer.png?v=20261113_05') 4 0, pointer !important;
+  }
+  input[type="text"], input[type="search"], textarea {
+    cursor: text !important;
+  }
+}
+.ink-ripple {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99997;
+  width: 56px;
+  height: 56px;
+  transform: translate3d(-50%, -50%, 0) scale(0);
+  animation: inkRippleEffect 0.65s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+  background: radial-gradient(circle, rgba(140, 90, 43, 0.28) 0%, rgba(140, 90, 43, 0.08) 55%, transparent 75%);
+  border: 1px solid rgba(140, 90, 43, 0.35);
+}
+@keyframes inkRippleEffect {
+  0% { transform: translate3d(-50%, -50%, 0) scale(0.1); opacity: 0.95; }
+  60% { opacity: 0.55; }
+  100% { transform: translate3d(-50%, -50%, 0) scale(1); opacity: 0; }
+}
+
+/* Hero Banner — 晨曦山水貓咪涼亭無字淨版底圖 ＋ 官網點陣紋理 ＋ 滑鼠聚光燈與3D磁吸視差 */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  min-height: 430px;
+  background-color: #F6EFE2;
+  background-image: url('assets/authors_hero_clean.jpg?v=20261206_07');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(48px + env(safe-area-inset-top, 0px)) 20px 64px;
+  overflow: hidden;
+  border-bottom: 3px solid #D4AF6A;
+  user-select: none;
+}
+.hero-veil {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(rgba(120, 78, 36, 0.16) 1px, transparent 1px),
+    radial-gradient(ellipse 58% 72% at 50% 46%, rgba(255, 251, 243, 0.56) 0%, rgba(255, 251, 243, 0.22) 58%, rgba(255, 251, 243, 0.0) 100%);
+  background-size: 22px 22px, 100% 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+.hero-spotlight {
+  pointer-events: none;
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(circle 320px at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(140, 90, 43, 0.20), rgba(212, 175, 106, 0.08) 45%, transparent 72%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+.hero-banner:hover .hero-spotlight {
+  opacity: 1;
+}
+.hero-inner {
+  position: relative;
+  z-index: 3;
+  max-width: 840px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.18s ease-out;
+  will-change: transform;
+}
+.hero-tag {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 2.4px;
+  color: #6E471C;
+  background: rgba(255, 252, 245, 0.88);
+  border: 1.5px solid rgba(196, 152, 86, 0.85);
+  padding: 4px 18px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(140, 90, 43, 0.14);
+  transition: transform 0.25s ease-out;
+}
+.hero-inner h1 {
+  font-family: "Noto Serif TC", Georgia, serif;
+  font-size: clamp(32px, 4.8vw, 50px);
+  font-weight: 900;
+  letter-spacing: 5px;
+  margin-bottom: 12px;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #4B1310 0%, #7B1E1A 35%, #B87A35 50%, #7B1E1A 65%, #4B1310 100%);
+  background-size: 200% auto;
+  background-position: 50% 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(255, 250, 240, 0.92));
+  transition: background-position 0.2s ease-out, transform 0.2s ease-out;
+}
+.hero-inner p {
+  color: #3D2B1F;
+  max-width: 620px;
+  margin: 0 auto 22px;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-shadow: 0 1px 8px rgba(255, 252, 245, 0.95);
+  transition: transform 0.25s ease-out;
+}
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 12px;
+  max-width: 740px;
+  margin: 0 auto 22px;
+}
+@media(max-width: 640px) { .stats-row { grid-template-columns: repeat(2, 1fr); } }
+.stat-pill {
+  background: rgba(255, 252, 246, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid #DCC59A;
+  border-radius: 16px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 6px 18px rgba(92, 58, 24, 0.14);
+}
+.stat-ico { font-size: 22px; }
+.stat-num {
+  font-family: "Noto Serif TC", serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: #6F1D19;
+  line-height: 1.15;
+  text-align: left;
+}
+.stat-lbl { font-size: 11px; color: #5C4735; text-align: left; font-weight: 600; }
+.hero-search {
+  max-width: 550px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 254, 250, 0.95);
+  border: 2px solid #D4B57E;
+  border-radius: 999px;
+  padding: 5px 6px 5px 18px;
+  box-shadow: 0 10px 26px rgba(92, 58, 24, 0.18);
+  user-select: text;
+}
+.hero-search input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: #2A1E17;
+  font-size: 14.5px;
+  outline: none;
+}
+.hero-search button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #7B1E1A;
+  color: #FFF;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+/* 頂部統一導覽列 UI（與官網其他分頁完全一致） */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(250, 246, 239, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #E5D9C8;
+}
+.site-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #2C221E;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 17px;
+  letter-spacing: 0.08em;
+  font-family: "Noto Serif TC", Georgia, serif;
+}
+.brand-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #8B261E, #8C5A2B);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 900;
+}
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.top-nav a {
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #3D3126;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.top-nav a:hover { background: #F4EDE2; color: #8B261E; }
+.top-nav a.active { background: #8B261E; color: #fff; }
+html.theme-eyecare .site-header { background: rgba(24, 18, 15, 0.95); border-bottom-color: #3F3228; }
+html.theme-eyecare .brand-link, html.theme-eyecare .top-nav a { color: #E8DEC9; }
+html.theme-eyecare .top-nav a:hover { background: #2A211B; color: #E8C99B; }
+html.theme-eyecare .top-nav a.active { background: #8B261E; color: #FFF; }
+
+/* 浮動回到頂部 TOP 鈕 */
+.back-to-top-btn {
+  position: fixed;
+  right: 16px;
+  bottom: max(20px, env(safe-area-inset-bottom, 20px));
+  z-index: 9990;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #C48E4D, #8C5A2B);
+  color: #FFFDF8;
+  border: 2px solid #EAD1A3;
+  box-shadow: 0 8px 22px rgba(44, 28, 14, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.05;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.22s ease, transform 0.22s ease, background 0.18s;
+}
+.back-to-top-btn.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.back-to-top-btn:hover { background: linear-gradient(135deg, #8B261E, #6B1B15); transform: translateY(-2px); }
+.back-to-top-btn .top-arrow { font-size: 13px; font-weight: 900; }
+.back-to-top-btn .top-text { font-size: 10px; font-weight: 900; letter-spacing: 0.8px; }
+
+/* Forest Sunlight Main Body */
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px 72px;
+}
+.sec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 38px 0 18px;
+  padding: 12px 18px;
+  background: rgba(255, 254, 250, 0.86);
+  backdrop-filter: blur(12px);
+  border-left: 5px solid var(--emerald);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(18, 42, 28, 0.08);
+}
+.sec-title {
+  font-family: "Noto Serif TC", serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--emerald);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sec-sub { font-size: 13px; color: var(--sub); }
+
+/* Top 2 Flagship Cards */
+.top2-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
+  gap: 20px;
+}
+@media(max-width: 520px) { .top2-grid { grid-template-columns: 1fr; } }
+.flagship-card {
+  background: var(--surface-strong);
+  backdrop-filter: blur(14px);
+  border: 2px solid #D4AF6A;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.flagship-card:hover { transform: translateY(-3px); border-color: var(--emerald); box-shadow: 0 18px 38px rgba(18,48,32,0.2); }
+.flagship-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
+.crown-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #234E3C, #8C6226);
+  color: #FFF;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.flagship-name { font-family: "Noto Serif TC", serif; font-size: 28px; font-weight: 900; color: var(--text); line-height: 1.2; }
+.flagship-domain { font-size: 13px; color: var(--gold); font-weight: 600; margin-top: 4px; }
+.count-medal {
+  background: var(--emerald-soft);
+  border: 1.5px solid #9EC3AE;
+  border-radius: 14px;
+  padding: 8px 14px;
+  text-align: center;
+  min-width: 88px;
+}
+.count-medal strong { display: block; font-size: 24px; color: var(--emerald); font-family: "Noto Serif TC", serif; line-height: 1.1; }
+.count-medal span { font-size: 11px; color: var(--sub); }
+.flagship-bio { font-size: 13.5px; color: var(--sub); margin-bottom: 16px; line-height: 1.75; }
+.rep-covers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 14px; }
+.rep-thumb {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px;
+  text-align: center;
+}
+.rep-thumb img { width: 100%; height: 148px; aspect-ratio: 3/4.2; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 5px; }
+.rep-thumb .rt { font-size: 11.5px; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35; }
+.card-cta { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700; color: var(--emerald); padding-top: 10px; border-top: 1px dashed var(--border); }
+
+/* Master Cards */
+.masters-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
+.master-card {
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform .18s, border-color .18s;
+}
+.master-card:hover { transform: translateY(-2px); border-color: var(--emerald); }
+.mc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.mc-name { font-family: "Noto Serif TC", serif; font-size: 19px; font-weight: 900; color: var(--text); }
+.mc-cnt { font-size: 12px; font-weight: 700; color: var(--emerald); background: var(--emerald-soft); padding: 2px 10px; border-radius: 999px; white-space: nowrap; }
+.mc-badge { font-size: 12px; color: var(--gold); font-weight: 600; margin-bottom: 8px; }
+.mc-bio { font-size: 13px; color: var(--sub); margin-bottom: 14px; flex: 1; line-height: 1.65; }
+.mc-covers { display: flex; gap: 8px; align-items: center; }
+.mc-covers img { width: 50px; height: 70px; object-fit: cover; border-radius: 4px; border: 1px solid var(--border); }
+.mc-more { font-size: 12px; color: var(--emerald); font-weight: 700; margin-left: auto; }
+
+/* Domain Tabs */
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.tab-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  backdrop-filter: blur(8px);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tab-btn.active { background: var(--emerald); color: #FFF; border-color: var(--emerald); }
+
+/* Directory */
+.dir-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+}
+.dir-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+.f-pill { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 12.5px; cursor: pointer; font-weight: 600; }
+.f-pill.active { background: var(--emerald); color: #FFF; border-color: var(--emerald); }
+.dir-select { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border); background: #FFF; color: var(--text); font-size: 13px; }
+.dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 10px; }
+.dir-card {
+  background: var(--surface);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  transition: border-color .15s;
+}
+.dir-card:hover { border-color: var(--emerald); }
+.dc-name { font-weight: 700; font-size: 14px; color: var(--text); }
+.dc-cat { font-size: 11.5px; color: var(--sub); }
+.dc-cnt { font-size: 12px; font-weight: 700; color: var(--emerald); background: var(--emerald-soft); padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+.load-more-btn {
+  display: block;
+  margin: 22px auto 0;
+  padding: 10px 28px;
+  border-radius: 999px;
+  border: 1.5px solid var(--emerald);
+  background: var(--surface-strong);
+  color: var(--emerald);
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+.load-more-btn:hover { background: var(--emerald); color: #FFF; }
+
+/* Author Bookshelf Modal */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 24, 18, 0.72);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+.modal-bg.open { display: flex; }
+.modal-box {
+  background: #FFFDF8;
+  border: 1.5px solid #C8A15E;
+  border-radius: 18px;
+  max-width: 940px;
+  width: 100%;
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.45);
+}
+.modal-top {
+  padding: 18px 22px;
+  background: linear-gradient(135deg, #F3F7F2, #FBF6EC);
+  border-bottom: 1px solid #DCE4DA;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+.modal-close {
+  background: #FFF;
+  border: 1px solid #C8A15E;
+  color: #234E3C;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.modal-body { padding: 18px 22px; overflow-y: auto; }
+.modal-books { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 12px; }
+.mb-item {
+  display: flex;
+  gap: 12px;
+  background: #FAFBF9;
+  border: 1px solid #DCE4DA;
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+.mb-item:hover { border-color: var(--emerald); }
+.mb-item img { width: 62px; height: 88px; object-fit: cover; border-radius: 5px; flex-shrink: 0; border: 1px solid #DDD; }
+.mb-title { font-weight: 700; font-size: 13.5px; color: var(--text); margin-bottom: 4px; line-height: 1.35; }
+.mb-meta { font-size: 11.5px; color: var(--sub); margin-bottom: 4px; }
+.mb-price { font-size: 13.5px; font-weight: 700; color: var(--primary); }
+
+/* 🌙 跨分頁同步：護眼夜燈模式 (lapen_eyecare_theme) 與 字體放大 (lapen_font_large) */
+html.font-large { font-size: 114%; }
+html.theme-eyecare {
+  --surface: rgba(34, 27, 23, 0.90);
+  --surface-strong: rgba(38, 30, 25, 0.96);
+  --surface-2: rgba(44, 35, 29, 0.92);
+  --text: #EFE6D8;
+  --sub: #C8B8A2;
+  --border: rgba(212, 175, 106, 0.34);
+  --emerald: #E5BC7E;
+  --emerald-soft: rgba(229, 188, 126, 0.14);
+  --primary: #F0A37E;
+  --primary-soft: rgba(240, 163, 126, 0.14);
+}
+html.theme-eyecare body {
+  background-color: #15100D;
+  background-image: linear-gradient(180deg, rgba(21,16,13,0.88) 0%, rgba(24,18,15,0.92) 50%, rgba(20,15,12,0.94) 100%), url('assets/authors_forest_bg.jpg?v=20261206_03');
+  color: var(--text);
+}
+html.theme-eyecare .hero-veil {
+  background:
+    radial-gradient(rgba(229, 188, 126, 0.14) 1px, transparent 1px),
+    radial-gradient(ellipse 68% 82% at 50% 48%, rgba(26, 20, 17, 0.80) 0%, rgba(26, 20, 17, 0.62) 60%, rgba(26, 20, 17, 0.42) 100%);
+  background-size: 22px 22px, 100% 100%;
+}
+html.theme-eyecare .hero-tag {
+  background: rgba(28, 22, 18, 0.88);
+  color: #E8C99B;
+  border-color: rgba(218, 185, 134, 0.55);
+}
+html.theme-eyecare .hero-inner h1 {
+  background: linear-gradient(135deg, #D9A86A 0%, #F5D5A3 50%, #C89352 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.65));
+}
+html.theme-eyecare .hero-inner p { color: #EFE6D8; text-shadow: 0 1px 8px rgba(0,0,0,0.65); }
+html.theme-eyecare .stat-pill { background: rgba(30, 23, 19, 0.86); border-color: rgba(218, 185, 134, 0.40); }
+html.theme-eyecare .stat-num { color: #F0C47E; }
+html.theme-eyecare .stat-lbl { color: #D8C9B6; }
+html.theme-eyecare .hero-search { background: rgba(34, 27, 23, 0.94); border-color: #B58746; }
+html.theme-eyecare .hero-search input { color: #FAF3E6; }
+html.theme-eyecare .sec-head { background: rgba(34, 27, 23, 0.90); border-left-color: #D4AF6A; }
+html.theme-eyecare .modal-box { background: #1E1713; color: #EFE6D8; border-color: rgba(212,175,106,0.35); }
+html.theme-eyecare .modal-top { background: #261E19; border-bottom-color: rgba(212,175,106,0.25); }
+html.theme-eyecare .mb-item { background: #29201B; border-color: rgba(212,175,106,0.22); }
+html.theme-eyecare .dir-select, html.theme-eyecare .f-pill, html.theme-eyecare .tab-btn { background: rgba(38, 30, 25, 0.92); color: #EFE6D8; border-color: rgba(212,175,106,0.35); }
+html.theme-eyecare .f-pill.active, html.theme-eyecare .tab-btn.active { background: #8C5A2B; color: #FFF; border-color: #D4AF6A; }
+html.theme-eyecare .ink-ripple {
+  background: radial-gradient(circle, rgba(245, 194, 122, 0.35) 0%, rgba(245, 194, 122, 0.10) 55%, transparent 75%);
+  border-color: rgba(245, 194, 122, 0.45);
+}
+.loading-banner {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--sub);
+  background: var(--surface);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  margin: 24px 0;
+  font-weight: 600;
+}
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/" target="_top" class="brand-link"><span class="brand-badge">文</span><span>文史哲出版社</span></a>
+    <nav class="top-nav" aria-label="主要導覽">
+      <a href="/" target="_top">官網首頁</a>
+      <a href="/about.html" target="_top">關於我們</a>
+      <a href="/president.html" target="_top">關於社長</a>
+      <a href="/contact.html" target="_top">聯絡我們</a>
+      <a href="/authors_showcase.html" class="active" aria-current="page">作者典藏館</a>
+      <a href="/catalog.html" target="_top">全館總目錄</a>
+      <a href="/categories.html" target="_top">書系總覽</a>
+    </nav>
+  </div>
+</header>
+<button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="回到頂部">
+  <span class="top-arrow">▲</span>
+  <span class="top-text">TOP</span>
+</button>
+<header class="hero-banner" id="heroBanner">
+  <div class="hero-veil"></div>
+  <div class="hero-spotlight" id="heroSpotlight"></div>
+  <div class="hero-inner" id="heroInner">
+    <div class="hero-tag" id="heroTag">THE LIBERAL ARTS PRESS · SINCE 1971</div>
+    <h1 id="heroTitle">文史哲作者典藏館</h1>
+    <p id="heroSub">創立半世紀以來，匯聚兩岸與海外華文學界名師、詩人與文史作家，<br>從浩瀚書海發掘文獻，典藏千餘位學者的思想故園。</p>
+    <div class="stats-row">
+      <div class="stat-pill"><span class="stat-ico">📚</span><div><div class="stat-num" id="stAuthors">-</div><div class="stat-lbl">位收錄學者與作家</div></div></div>
+      <div class="stat-pill"><span class="stat-ico">🪶</span><div><div class="stat-num" id="stBooks">-</div><div class="stat-lbl">冊全館典藏著作</div></div></div>
+      <div class="stat-pill"><span class="stat-ico">🏆</span><div><div class="stat-num">20 位</div><div class="stat-lbl">十冊以上鎮館名家</div></div></div>
+      <div class="stat-pill"><span class="stat-ico">🏛️</span><div><div class="stat-num">1971</div><div class="stat-lbl">深耕華文學術出版</div></div></div>
+    </div>
+    <div class="hero-search">
+      <input type="search" id="globalSearch" placeholder="搜尋作者姓名、代表書名或研究領域（例如：莊吉發、文心雕龍、羅門）…">
+      <button type="button" aria-label="搜尋">🔍</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="searchResultsBox" style="display:none;">
+    <div class="sec-head">
+      <div class="sec-title">🔍 搜尋結果</div>
+      <div class="sec-sub" id="searchCount"></div>
+    </div>
+    <div class="masters-grid" id="searchGrid"></div>
+  </div>
+
+  <div id="mainSections">
+    <section>
+      <div class="sec-head">
+        <div class="sec-title">👑 文史哲頭號作者・百冊傳奇</div>
+        <div class="sec-sub">全館著作突破百冊的兩大領航名家</div>
+      </div>
+      <div class="top2-grid" id="top2Grid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div class="sec-title">🏛️ 鎮館名家堂（著作 ≥ 10 冊）</div>
+        <div class="sec-sub">18 位長年與本社攜手耕耘的重量級學者與作家</div>
+      </div>
+      <div class="masters-grid" id="hallGrid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div class="sec-title">🌟 經典傳世名師精選</div>
+        <div class="sec-sub">學界宗師與文壇代表人物特展（點擊可展開全部著作）</div>
+      </div>
+      <div class="masters-grid" id="classicGrid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div class="sec-title">🧭 依領域尋名家</div>
+        <div class="sec-sub">按研究主題探索該領域最具代表性的作者群</div>
+      </div>
+      <div class="tabs" id="domainTabs"></div>
+      <div class="masters-grid" id="domainGrid"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div class="sec-title">📚 全館作者總名錄</div>
+        <div class="sec-sub" id="dirSub">完整收錄全館學者與作家，點擊即可檢視專屬書櫃</div>
+      </div>
+      <div class="dir-bar">
+        <div class="dir-pills" id="tierPills">
+          <button class="f-pill active" data-tier="all">全部作者</button>
+          <button class="f-pill" data-tier="10">10 冊以上 (20)</button>
+          <button class="f-pill" data-tier="5">5 冊以上 (69)</button>
+          <button class="f-pill" data-tier="2">2 冊以上 (386)</button>
+          <button class="f-pill" data-tier="org">本社編印／古籍合輯</button>
+        </div>
+        <select class="dir-select" id="dirSort">
+          <option value="count">排序：著作冊數（高 → 低）</option>
+          <option value="name">排序：姓名筆畫／字順</option>
+        </select>
+      </div>
+      <div class="dir-grid" id="dirGrid"></div>
+      <button class="load-more-btn" id="loadMoreBtn" style="display:none;">顯示更多作者</button>
+    </section>
+  </div>
+</div>
+
+<!-- Author Detail Bookshelf Modal -->
+<div class="modal-bg" id="authorModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <div class="modal-top">
+      <div>
+        <div class="crown-badge" id="mBadge" style="margin-bottom:6px;"></div>
+        <h2 id="mName" style="font-family:'Noto Serif TC',serif;font-size:24px;color:var(--emerald);"></h2>
+        <p id="mBio" style="font-size:13.5px;color:var(--sub);margin-top:6px;max-width:740px;"></p>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div style="font-size:13px;color:var(--gold);font-weight:700;margin-bottom:12px;" id="mBookCount"></div>
+      <div class="modal-books" id="mBooks"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function syncReaderPrefs() {
+  try {
+    const apply = () => {
+      const dark = localStorage.getItem('lapen_eyecare_theme') === 'true';
+      const large = localStorage.getItem('lapen_font_large') === 'true';
+      document.documentElement.classList.toggle('theme-eyecare', dark);
+      document.documentElement.classList.toggle('font-large', large);
+    };
+    apply();
+    window.addEventListener('storage', apply);
+  } catch (_) {}
+})();
+
+const CLASSIC_NAMES = ["陳新雄", "王潤華", "王國良", "昌彼得", "蕭蕭", "卜寧(無名氏)", "馮馮", "蔡宗陽", "胡自逢", "周慶華", "呂建春", "紀州人"];
+const CUSTOM_BIOS = {"陳福成": "文史哲出版社館藏著作最豐碩的頭號作者，累計出版逾 147 冊。筆耕跨越現代詩史整理、臺北在地講古、近代幫會史話、政治思想與文學賞析，文字平易生動、視野開闊，是連結嚴肅文史與大眾閱讀的重要推手。", "莊吉發": "當代華文世界享譽國際的清史與滿學權威，故宮博物院資深研究員、大學名師。長年深耕清宮奏摺與無圈點老滿文原檔，於文史哲出版《清史論集》數十輯與《滿文原檔》譯注系列逾百冊，為近代清史與滿學研究立下不朽里程碑。", "鄭樑生": "淡江大學歷史學系榮譽教授，專精明代中日關係史、倭寇史料考訂與東亞文化交流。於本社出版《明代中日關係研究》及多輯史料校注共 30 冊，考證精嚴，為研究東亞海洋史與明清涉外史必讀典範。", "楊鴻銘": "知名國文教育家與文學評論家，著述涵蓋古典文學理論、荀子文論、新詩批評與高中國文析評。擅長以清晰結構拆解古今名篇，兼具學術厚度與教學實用性，嘉惠無數中文學子。", "楊建成": "專注東南亞與南洋華人歷史文獻整理，主編並撰著《南洋研究史料叢刊》等二十餘冊，系統保存臺灣與海外東南亞研究珍稀史料，對華僑史與區域研究貢獻卓著。", "羅門": "藍星詩社核心靈魂人物、華文現代詩壇重量級大家，與詩人蓉子並稱文壇佳偶。於本社出版《羅門創作大系》與多部詩集、詩論及散文精選，以「都市詩」與存在主義哲思開創臺灣現代詩宏大氣象。", "姜龍昭": "資深劇作家與戲曲文史作者，筆觸生動活潑，長期記錄傳統戲曲生態、影劇往事與時代掌故，兼具藝文史料價值與閱讀趣味。", "范耕研": "深諳傳統經史子集之學，著有《國學常識》、《學林》等十餘種經典著作，條理清晰、說理透徹，是入門國學與研讀古典文獻的重要導航。", "林明理": "活躍於當代臺灣詩壇的創作者與評論家，作品橫跨抒情詩集、自然散文與現代詩人評析，文字清麗細膩，展現對自然美學與現代詩藝的雙重深耕。", "王會均": "長年投入海南地方文獻與中日文史料目錄編纂，著有《海南文獻資料索引》等十餘冊工具書與研究論著，為地域文獻學留下珍貴索引寶庫。", "王更生": "臺灣師範大學國文系名譽教授，海內外公認的《文心雕龍》與古典散文研究大家。代表作《重修增訂文心雕龍研究》、《晏子春秋研究》及唐宋八大家系列，治學嚴謹、影響深遠。", "張堂錡": "政治大學中文系教授，專精中國現代文學、民國文壇生態與現代詩史研究。著有《民國文學中的邊緣作家群體》、《黃遵憲及其詩研究》等十餘部力作，視野宏闊、論證細密。", "林漢仕": "潛心先秦儒學與易學義理研究，著有《孟子探微》、《易傳評詁》等十餘冊，擅長結合傳統注疏與清晰現代論述，為研讀經學原典提供紮實進路。", "張仁青": "治魏晉南北朝文學思想史與駢文藝術數十年，代表作《駢文學》、《魏晉南北朝文學思想史》及《最新公文程式大全》長銷不墜，為中文系所必讀經典。", "方祖燊": "臺灣師範大學國文系名師，一生致力古典詩歌與小說研究，文史哲匯印《方祖燊全集》十餘巨冊，完整保存其畢生治學精華。", "朱培庚": "博覽群書、長於歷史人物與古事評析，著有《古事今鑑》、《歷代名賢典範》等十餘冊，善將歷代史傳精華化為古今對照的智慧讀本。", "張健": "臺灣大學中文系名譽教授，兼具學者、詩人、散文家三重身分。著述橫跨《王士禎論詩絕句箋證》等古典詩論與多部現代詩集、散文小品，文采斐然。", "林正三": "長年深耕閩南語音韻學與古典詩詞格律教學，著有《閩南語聲韻學》、《歷代詩話精華》等十餘部，兼具語言學專業與詩詞創作實務。", "汪洋萍": "文史哲詩叢與文學叢刊重要創作者，著有《鄉居散記》、《友情交響》等十部詩文集，筆調真摯溫潤，刻畫日常情誼與生命感悟。", "落蒂": "資深詩人與詩評家，著有《山澗的水聲》、《尋找詩花的路徑》等十冊，長期關注臺灣現代詩美學脈動，創作與評論並重。", "卜寧(無名氏)": "本名卜乃夫，以《北極風情話》、《塔裡的女人》風靡華文世界數十載。文史哲典藏出版其多部經典小說與散文集，見證近代華文浪漫主義高峰。", "王國良": "東吳大學中文系名師，專精魏晉南北朝志怪小說與《搜神後記》研究，考證細密、體例嚴謹，為古典小說史研究必引權威。", "王潤華": "知名詩人與比較文學學者，歷任新加坡國立大學、元智大學要職。著有《周策縱之漢學研究新典範》及多部跨文化研究專著，連結臺灣、東南亞與國際漢學。", "陳新雄": "師承林尹、高明先生，臺灣師範大學國文系名譽教授，當代聲韻學與蘇學權威。著有《重校增訂音略證補》、《聲韻學》等經典，享譽國際漢學界。", "蕭蕭": "知名詩人與學者，長年推動臺灣現代詩教育與評論，於本社出版《現代詩縱橫觀》、《永遠的青鳥》等名作，對當代詩壇影響深遠。", "胡自逢": "治《易經》與先秦諸子學數十年，代表作《先秦諸子易說通考》考訂綿密、義理宏通，為研究早期易學史不可或缺之名著。", "紀州人": "活躍於《文學叢刊》的小說家，著有《那些閃耀的日子》、《春雨花》、《我們家》等多部短篇小說集，擅以細膩溫柔筆觸描寫當代人間百態。", "呂建春": "退休於美國矽谷、筆耕四十載的詩人，於《文史哲詩叢》出版《欲與君》、《長命無絕衰》等新作，詩風明朗真摯，深得讀者共鳴。", "周慶華": "臺東大學語文教育系名譽教授，研究橫跨古典詩話、現代詩論與當代文化符號學，視角新銳、著述豐富。", "蔡宗陽": "臺灣師範大學國文系名譽教授，深耕中國修辭學與《文心雕龍》研究，學術體系嚴謹、著述等身，為當代修辭學界代表人物。", "昌彼得": "曾任國立故宮博物院副院長、臺灣大學教授，被譽為當代版本目錄學泰斗。於本社出版《中國圖書史略》等名著，為圖書文獻學不朽經典。", "馮馮": "華文文壇極具傳奇色彩的作家，代表鉅著《微曦四部曲：寒夜、鬱雲、狂飆、微曦》氣勢磅礴、情感深沉，長為讀者珍藏。", "未知作者": "由文史哲出版社彙編印行或收錄之古籍、索引與跨領域典籍合輯，共 34 冊，涵蓋論叢等領域。", "本社": "由文史哲出版社彙編印行或收錄之古籍、索引與跨領域典籍合輯，共 13 冊，涵蓋法帖拓本等領域。"};
+
+function cleanAuthorName(raw) {
+  let s = String(raw || '').trim();
+  if (!s) return '本社編印';
+  s = s.replace(/[（(][^）)]*[）)]/g, (m) => m.includes('無名氏') ? m : '');
+  s = s.replace(/(編著|譯注|譯註|編譯|主編|校注|校註|註譯|編撰|選注|評注|合著|等著|先生著|教授著|著|編|譯|撰|注|註|輯|校|點校|整理|彙編)+$/g, '').trim();
+  s = s.replace(/[\s\u3000]+/g, ' ').trim();
+  return s || '本社編印';
+}
+
+function isOrgAuthor(name) {
+  return /(出版社|編委|委員會|學會|研究會|編輯部|編輯組|古籍|影印|圖書館|博物院|文史哲|大學|學院|研究所|中心|協會|基金會|社團|合輯|群賢|無名|佚名|不詳|本社)/.test(name);
+}
+
+function classifyDomain(cat, titles) {
+  const text = (cat + ' ' + titles).toLowerCase();
+  if (/(清史|滿文|滿語|滿學|史料|歷史|中日|明代|民國史|台灣史|臺灣史|二十五史|通鑑|奏摺|檔案|戰爭|外交)/.test(text)) return '清史・滿學・歷史';
+  if (/(詩叢|新詩|現代詩|散文|小說|文學叢刊|小品|塔裡|霧航|詩人|詩社|詩刊|報導文學)/.test(text)) return '現代詩・散文・小說';
+  if (/(哲學|經學|儒學|道教|佛學|宗教|易經|論語|孟子|老子|莊子|聲韻|文字學|語言|訓詁|目錄學|版本)/.test(text)) return '經學・哲學・語言聲韻';
+  if (/(戲曲|藝術|書法|繪畫|傳記|音樂|美學|篆刻|法帖|碑帖|影劇)/.test(text)) return '戲曲・藝術・傳記';
+  if (/(南洋|東南亞|華僑|臺灣|台灣|臺北|台北|地方志|鄉土|原住民|地域)/.test(text)) return '南洋・臺灣・地域文獻';
+  return '古典文學・詩詞・集成';
+}
+
+function normalizeCover(b) {
+  let c = String(b.cover || b.localCover || '').trim();
+  if (!c) return 'assets/covers/' + String(b.id || '').padStart(5, '0') + '.jpg';
+  const m = c.match(/drive\.google\.com\/file\/d\/([^/?#]+)/) || c.match(/drive\.google\.com\/open\?id=([^&#]+)/) || c.match(/drive\.google\.com\/uc\?[^#]*id=([^&#]+)/);
+  if (m) return 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w400';
+  return c;
+}
+
+function buildAuthorsData(books) {
+  const map = new Map();
+  for (const b of books) {
+    if (!b || !b.id) continue;
+    const name = cleanAuthorName(b.author);
+    if (!map.has(name)) map.set(name, []);
+    map.get(name).push(b);
+  }
+  const authors = [];
+  for (const [name, list] of map.entries()) {
+    const catCount = {};
+    for (const b of list) {
+      const c = (b.category || '文史哲經典').trim();
+      catCount[c] = (catCount[c] || 0) + 1;
+    }
+    const topCat = Object.entries(catCount).sort((a, b) => b[1] - a[1])[0][0];
+    const sampleTitles = list.slice(0, 5).map(b => b.title || '').join(' ');
+    const domainGroup = classifyDomain(topCat, sampleTitles);
+    const org = isOrgAuthor(name);
+    const reps = list.slice(0, 2).map(b => '《' + (b.title || '') + '》').join('、');
+    const bio = CUSTOM_BIOS[name] || (org
+      ? `文史哲出版社編印／合輯書目，主要歸屬〈${topCat}〉，收錄 ${reps} 等共 ${list.length} 冊。`
+      : `文史哲出版社收錄學者／作家，著作主要歸屬〈${topCat}〉領域，代表作包含 ${reps} 等共 ${list.length} 冊。`);
+    authors.push({
+      name,
+      count: list.length,
+      isOrg: org,
+      topCat,
+      domainGroup,
+      domainLabel: domainGroup.split('・')[0],
+      bio,
+      books: list.map(b => ({
+        id: String(b.id),
+        title: b.title || '',
+        category: b.category || '',
+        year: b.year || '',
+        price: b.price || 0,
+        cover: normalizeCover(b)
+      }))
+    });
+  }
+  authors.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'zh-Hant'));
+  return authors;
+}
+
+let AUTHORS = [];
+let BY_NAME = {};
+
+function esc(s) {
+  return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function openAuthor(name) {
+  const a = BY_NAME[name];
+  if (!a) return;
+  document.getElementById('mBadge').textContent = a.isOrg ? '🏛️ 本社編印／古籍合輯' : (a.count >= 100 ? '👑 文史哲頭號作者・百冊傳奇' : (a.count >= 10 ? '🏛️ 鎮館名家' : '📜 收錄名家學者'));
+  document.getElementById('mName').textContent = a.name;
+  document.getElementById('mBio').textContent = a.bio;
+  document.getElementById('mBookCount').textContent = `全館共收錄 ${a.count} 冊著作（點擊任一書籍將開啟官網單書詳情）`;
+  document.getElementById('mBooks').innerHTML = a.books.map(b => `
+    <a class="mb-item" href="/?book=${encodeURIComponent(b.id)}" target="_top">
+      <img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.display='none'">
+      <div>
+        <div class="mb-title">${esc(b.title)}</div>
+        <div class="mb-meta">${esc(b.category)} ${b.year ? '・' + esc(b.year) : ''}</div>
+        <div class="mb-price">${b.price ? 'NT$ ' + b.price : '洽詢本社'}</div>
+      </div>
+    </a>
+  `).join('');
+  document.getElementById('authorModal').classList.add('open');
+}
+function closeModal() { document.getElementById('authorModal').classList.remove('open'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+function renderTop2Card(a, rank) {
+  const thumbs = a.books.slice(0, 4).map(b => `
+    <div class="rep-thumb">
+      <img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.visibility='hidden'">
+      <div class="rt">${esc(b.title)}</div>
+    </div>
+  `).join('');
+  return `
+    <div class="flagship-card" onclick="openAuthor('${esc(a.name).replace(/'/g, "\\'")}')">
+      <div class="flagship-top">
+        <div>
+          <div class="crown-badge">${rank === 1 ? '👑 全館頭號作者 No.1' : '👑 百冊傳奇 No.2'}</div>
+          <div class="flagship-name">${esc(a.name)}</div>
+          <div class="flagship-domain">${esc(a.domainGroup)}</div>
+        </div>
+        <div class="count-medal"><strong>${a.count}</strong><span>冊著作</span></div>
+      </div>
+      <div class="flagship-bio">${esc(a.bio)}</div>
+      <div class="rep-covers">${thumbs}</div>
+      <div class="card-cta"><span>展開完整專屬書櫃（共 ${a.count} 冊）</span><span>檢視全部 ↗</span></div>
+    </div>
+  `;
+}
+
+function renderMasterCard(a) {
+  const covers = a.books.slice(0, 4).map(b => `<img src="${esc(b.cover)}" alt="${esc(b.title)}" loading="lazy" onerror="this.style.display='none'">`).join('');
+  return `
+    <div class="master-card" onclick="openAuthor('${esc(a.name).replace(/'/g, "\\'")}')">
+      <div class="mc-head">
+        <div class="mc-name">${esc(a.name)}</div>
+        <div class="mc-cnt">${a.count} 冊</div>
+      </div>
+      <div class="mc-badge">${esc(a.topCat)} ・ ${esc(a.domainLabel)}</div>
+      <div class="mc-bio">${esc(a.bio)}</div>
+      <div class="mc-covers">${covers}<span class="mc-more">檢視書櫃 ›</span></div>
+    </div>
+  `;
+}
+
+const DOMAINS = ["清史・滿學・歷史","古典文學・詩詞・集成","經學・哲學・語言聲韻","現代詩・散文・小說","戲曲・藝術・傳記","南洋・臺灣・地域文獻"];
+let curDomain = DOMAINS[0];
+let curTier = 'all', curSort = 'count', visibleLimit = 60;
+
+function renderDomains() {
+  document.getElementById('domainTabs').innerHTML = DOMAINS.map(d =>
+    `<button class="tab-btn ${d === curDomain ? 'active' : ''}" onclick="selectDomain('${d}')">${d}</button>`
+  ).join('');
+  const list = AUTHORS.filter(a => !a.isOrg && a.domainGroup === curDomain).slice(0, 9);
+  document.getElementById('domainGrid').innerHTML = list.map(renderMasterCard).join('');
+}
+function selectDomain(d) { curDomain = d; renderDomains(); }
+
+function getFilteredDir() {
+  let list = AUTHORS.filter(a => {
+    if (curTier === 'org') return a.isOrg;
+    if (a.isOrg) return false;
+    if (curTier === '10') return a.count >= 10;
+    if (curTier === '5') return a.count >= 5;
+    if (curTier === '2') return a.count >= 2;
+    return true;
+  });
+  if (curSort === 'name') list.sort((a, b) => a.name.localeCompare(b.name, 'zh-Hant'));
+  else list.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'zh-Hant'));
+  return list;
+}
+
+function renderDir() {
+  const list = getFilteredDir();
+  const slice = list.slice(0, visibleLimit);
+  document.getElementById('dirSub').textContent = `目前顯示 ${slice.length} / 共 ${list.length} 位作者`;
+  document.getElementById('dirGrid').innerHTML = slice.map(a => `
+    <div class="dir-card" onclick="openAuthor('${esc(a.name).replace(/'/g, "\\'")}')">
+      <div>
+        <div class="dc-name">${esc(a.name)}</div>
+        <div class="dc-cat">${esc(a.topCat)}</div>
+      </div>
+      <div class="dc-cnt">${a.count} 冊</div>
+    </div>
+  `).join('');
+  const btn = document.getElementById('loadMoreBtn');
+  if (list.length > visibleLimit) { btn.style.display = 'block'; btn.textContent = `顯示更多作者（尚餘 ${list.length - visibleLimit} 位）`; }
+  else btn.style.display = 'none';
+}
+
+function initShowcase(books) {
+  AUTHORS = buildAuthorsData(books);
+  BY_NAME = Object.fromEntries(AUTHORS.map(a => [a.name, a]));
+  const humanAuthors = AUTHORS.filter(a => !a.isOrg);
+  const cnt10 = humanAuthors.filter(a => a.count >= 10).length;
+  const cnt5 = humanAuthors.filter(a => a.count >= 5).length;
+  const cnt2 = humanAuthors.filter(a => a.count >= 2).length;
+
+  document.getElementById('stAuthors').textContent = humanAuthors.length.toLocaleString();
+  document.getElementById('stBooks').textContent = books.length.toLocaleString();
+  const stMasters = document.querySelector('.stats-row .stat-pill:nth-child(3) .stat-num');
+  if (stMasters) stMasters.textContent = cnt10 + ' 位';
+
+  const p10 = document.querySelector('#tierPills [data-tier="10"]');
+  const p5 = document.querySelector('#tierPills [data-tier="5"]');
+  const p2 = document.querySelector('#tierPills [data-tier="2"]');
+  if (p10) p10.textContent = `10 冊以上 (${cnt10})`;
+  if (p5) p5.textContent = `5 冊以上 (${cnt5})`;
+  if (p2) p2.textContent = `2 冊以上 (${cnt2})`;
+
+  const top2 = humanAuthors.slice(0, 2);
+  document.getElementById('top2Grid').innerHTML = top2.map((a, i) => renderTop2Card(a, i + 1)).join('');
+
+  const hall = humanAuthors.filter(a => a.count >= 10).slice(2);
+  document.getElementById('hallGrid').innerHTML = hall.map(renderMasterCard).join('');
+
+  const classics = CLASSIC_NAMES.map(n => BY_NAME[n]).filter(Boolean);
+  document.getElementById('classicGrid').innerHTML = classics.map(renderMasterCard).join('');
+
+  renderDomains();
+  renderDir();
+}
+
+document.querySelectorAll('#tierPills .f-pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#tierPills .f-pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    curTier = btn.dataset.tier;
+    visibleLimit = 60;
+    renderDir();
+  });
+});
+document.getElementById('dirSort').addEventListener('change', e => { curSort = e.target.value; renderDir(); });
+document.getElementById('loadMoreBtn').addEventListener('click', () => { visibleLimit += 80; renderDir(); });
+
+document.getElementById('globalSearch').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase().replace(/台/g, '臺');
+  const box = document.getElementById('searchResultsBox');
+  const main = document.getElementById('mainSections');
+  if (!q) { box.style.display = 'none'; main.style.display = ''; return; }
+  box.style.display = ''; main.style.display = 'none';
+  const hits = AUTHORS.filter(a => {
+    const an = a.name.toLowerCase().replace(/台/g, '臺');
+    const dm = (a.domainLabel + ' ' + a.topCat).toLowerCase().replace(/台/g, '臺');
+    if (an.includes(q) || dm.includes(q)) return true;
+    return a.books.some(b => b.title.toLowerCase().replace(/台/g, '臺').includes(q));
+  }).slice(0, 36);
+  document.getElementById('searchCount').textContent = `找到 ${hits.length} 位符合「${e.target.value.trim()}」的作者`;
+  document.getElementById('searchGrid').innerHTML = hits.length
+    ? hits.map(renderMasterCard).join('')
+    : '<p style="color:var(--sub);padding:20px;background:var(--surface);border-radius:10px;">找不到符合條件的作者或書名，請試試其他關鍵字。</p>';
+});
+
+/* 動態載入官網最新 data.js（與後台新書永遠即時同步，並優先複用父視窗快取） */
+(function loadBooks() {
+  try {
+    if (window.parent && window.parent !== window && window.parent.STATIC_DATA && Array.isArray(window.parent.STATIC_DATA.books) && window.parent.STATIC_DATA.books.length > 0) {
+      initShowcase(window.parent.STATIC_DATA.books);
+      return;
+    }
+  } catch (_) {}
+  if (window.STATIC_DATA && Array.isArray(window.STATIC_DATA.books)) {
+    initShowcase(window.STATIC_DATA.books);
+    return;
+  }
+  const s = document.createElement('script');
+  s.src = 'data.js?t=' + Math.floor(Date.now() / 60000);
+  s.async = true;
+  s.onload = function() {
+    if (window.STATIC_DATA && Array.isArray(window.STATIC_DATA.books)) {
+      initShowcase(window.STATIC_DATA.books);
+    }
+  };
+  document.body.appendChild(s);
+})();
+
+/* 手機 PWA / 內頁關閉按鈕、回到頂部 TOP、滑鼠聚光燈與水墨漣漪特效 */
+(function() {
+  const closeBtn = document.getElementById('floatingCloseBtn');
+  const topBtn = document.getElementById('backToTopBtn');
+  const inIframe = window.self !== window.top;
+
+  function updateFloatingUI() {
+    const y = window.scrollY || document.documentElement.scrollTop || 0;
+    if (topBtn) {
+      if (y > 200) topBtn.classList.add('show');
+      else topBtn.classList.remove('show');
+    }
+    if (closeBtn) {
+      const shouldShowClose = !inIframe || window.innerWidth <= 768 || y > 140;
+      if (shouldShowClose) closeBtn.classList.add('visible');
+      else closeBtn.classList.remove('visible');
+    }
+  }
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', function() {
+      if (inIframe) {
+        try { window.parent.postMessage({ type: 'lapen-close-iframe' }, '*'); } catch (_) {}
+      } else if (window.history.length > 1 && document.referrer && document.referrer.indexOf(location.origin) === 0) {
+        window.history.back();
+      } else {
+        window.location.href = '/';
+      }
+    });
+  }
+  if (topBtn) {
+    topBtn.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+  window.addEventListener('scroll', updateFloatingUI, { passive: true });
+  window.addEventListener('resize', updateFloatingUI, { passive: true });
+  updateFloatingUI();
+
+  const heroBanner = document.getElementById('heroBanner');
+  const heroSpotlight = document.getElementById('heroSpotlight');
+  const heroInner = document.getElementById('heroInner');
+  const heroTag = document.getElementById('heroTag');
+  const heroTitle = document.getElementById('heroTitle');
+  const heroSub = document.getElementById('heroSub');
+  if (heroBanner && heroInner) {
+    heroBanner.addEventListener('mousemove', function(e) {
+      const rect = heroBanner.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const nx = (x / rect.width) * 2 - 1;
+      const ny = (y / rect.height) * 2 - 1;
+      if (heroSpotlight) {
+        heroSpotlight.style.setProperty('--mouse-x', x + 'px');
+        heroSpotlight.style.setProperty('--mouse-y', y + 'px');
+      }
+      heroInner.style.transform = `perspective(1000px) rotateX(${(-ny * 5).toFixed(2)}deg) rotateY(${(nx * 7).toFixed(2)}deg) translateY(-2px)`;
+      if (heroTag) heroTag.style.transform = `translateX(${(nx * 6).toFixed(1)}px) translateY(${(ny * 4).toFixed(1)}px)`;
+      if (heroTitle) {
+        heroTitle.style.backgroundPosition = `${((nx + 1) * 50).toFixed(1)}% ${((ny + 1) * 50).toFixed(1)}%`;
+        heroTitle.style.transform = `translateX(${(nx * 10).toFixed(1)}px) translateY(${(ny * 6).toFixed(1)}px)`;
+      }
+      if (heroSub) heroSub.style.transform = `translateX(${(nx * -5).toFixed(1)}px) translateY(${(ny * -3).toFixed(1)}px)`;
+    });
+    heroBanner.addEventListener('mouseleave', function() {
+      heroInner.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      if (heroTag) heroTag.style.transform = 'none';
+      if (heroTitle) {
+        heroTitle.style.backgroundPosition = '50% 50%';
+        heroTitle.style.transform = 'none';
+      }
+      if (heroSub) heroSub.style.transform = 'none';
+    });
+  }
+
+  document.addEventListener('click', function(e) {
+    const r = document.createElement('span');
+    r.className = 'ink-ripple';
+    r.style.left = e.clientX + 'px';
+    r.style.top = e.clientY + 'px';
+    document.body.appendChild(r);
+    setTimeout(function() { r.remove(); }, 680);
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
