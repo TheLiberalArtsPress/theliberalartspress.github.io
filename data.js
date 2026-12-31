@@ -372,9 +372,9 @@ window.STATIC_DATA = {
       "title": "看清宮檔案說歷史故事",
       "author": "莊吉發著",
       "year": "115年 平一",
-      "price": 400,
+      "price": 500,
       "isbn": "",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "cover": "https://theliberalartspress.github.io/assets/covers/01763.jpg",
       "intro": "《看清宮檔案說歷史故事》是由莊吉發所著，以清朝宮廷檔案為主要史料，透過真實的官方文件，帶領讀者了解清朝政治、皇帝、官員、社會制度與宮廷生活。本書最大的特色在於，不是以小說或演義的方式講述歷史，而是直接引用清宮檔案中的記錄，還原歷史事件的原貌，讓讀者認識歷史研究如何建立在第一手史料之上。\n\n作者長期研究清代檔案，運用大量來自清宮奏摺、上諭、內閣檔案等珍貴文獻，以深入淺出的文字，將原本艱深的史料轉化為一篇篇引人入勝的歷史故事。內容涵蓋皇帝治國、官場文化、科舉制度、宮廷規範、地方治理以及百姓生活等面向，不僅介紹事件的經過，也分析背後的政治制度與歷史背景。\n\n本書希望讀者了解，歷史並非只是流傳的故事，而是需要透過文獻考證、史料比對與客觀分析，才能接近歷史的真相。",
@@ -829,6 +829,3191 @@ window.STATIC_DATA = {
       "icon": "Tag",
       "color": "emerald",
       "subtext": "分類體系"
+    }
+  ],
+  "notes": [
+    {
+      "id": "NOTE-1787977010713",
+      "title": "嗨嗨0829測試",
+      "content": "測設",
+      "tags": [
+        "看看"
+      ],
+      "priority": "high",
+      "isPinned": true,
+      "isDone": false,
+      "updatedAt": "Sat Aug 29 2026 12:17:00 GMT+0800 (台北標準時間)"
+    },
+    {
+      "id": "NOTE-1",
+      "title": "滿文原檔太宗朝第11冊新書上市推廣",
+      "content": "已補齊第十一冊高畫質綠色封面與簡介，請協助在官網首頁推薦書單置頂，並同步發佈臉書專頁。",
+      "tags": [
+        "新書上市",
+        "重要",
+        "行銷推廣"
+      ],
+      "priority": "high",
+      "isPinned": true,
+      "isDone": false,
+      "updatedAt": "Wed Aug 26 2026 23:00:00 GMT+0800 (台北標準時間)"
+    },
+    {
+      "id": "NOTE-2",
+      "title": "大學圖書館與研究所特約採購需求",
+      "content": "國立大學歷史系研究生來信詢問《滿語叢刊》(全50冊)與《清史論集》(1-30集)整套採購優惠，已提供專案報價單。",
+      "tags": [
+        "讀者需求",
+        "大宗採購",
+        "客服備忘"
+      ],
+      "priority": "normal",
+      "isPinned": false,
+      "isDone": false,
+      "updatedAt": "Wed Aug 26 2026 22:30:00 GMT+0800 (台北標準時間)"
+    }
+  ],
+  "logs": [
+    {
+      "id": "LOG-1798714913165-epyr",
+      "timestamp": "2026/12/31 19:01:53",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2644 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1798714900833-z9fc",
+      "timestamp": "2026/12/31 19:01:40",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《看清宮檔案說歷史故事》(書碼: 01763) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1798714491104-9sur",
+      "timestamp": "2026/12/31 18:54:51",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2644 本，變更價格 180 本、庫存 1 本、新增 23 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949499123-2dfj",
+      "timestamp": "2026/10/02 21:58:19",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 17 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949483007-w6kz",
+      "timestamp": "2026/10/02 21:58:03",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《詞林正韻》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949459508-x2el",
+      "timestamp": "2026/10/02 21:57:39",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 16 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949449115-i5wz",
+      "timestamp": "2026/10/02 21:57:29",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《南宋高宗偏安江左原因之探討》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949431197-1e00",
+      "timestamp": "2026/10/02 21:57:11",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《馬王堆帛書易經斠理》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949414172-w5sk",
+      "timestamp": "2026/10/02 21:56:54",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《文學概論》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949399666-uh99",
+      "timestamp": "2026/10/02 21:56:39",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《廣韻作業》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949398590-d865",
+      "timestamp": "2026/10/02 21:56:38",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《廣韻作業》從暢銷推薦移除",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949386127-zyuk",
+      "timestamp": "2026/10/02 21:56:26",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 13 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949383150-2vbu",
+      "timestamp": "2026/10/02 21:56:23",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《廣韻作業》移出精選推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949381874-uoi8",
+      "timestamp": "2026/10/02 21:56:21",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《文學概論》移出精選推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949366739-02u9",
+      "timestamp": "2026/10/02 21:56:06",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 19 本、暢銷 13 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949360643-rzd6",
+      "timestamp": "2026/10/02 21:56:00",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《文學概論》加入精選書單",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949347559-2t9u",
+      "timestamp": "2026/10/02 21:55:47",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《廣韻作業》加入精選書單",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949289664-pym1",
+      "timestamp": "2026/10/02 21:54:49",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790949274276-ft8h",
+      "timestamp": "2026/10/02 21:54:34",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2621 本，變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790856160574-uxgk",
+      "timestamp": "2026/10/01 20:02:40",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2621 本，變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790856122011-3xk8",
+      "timestamp": "2026/10/01 20:02:02",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：共比對 2621 本，變更價格 2 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790757550188-42eo",
+      "timestamp": "Wed Sep 30 2026 16:39:10 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790757537961-wko5",
+      "timestamp": "Wed Sep 30 2026 16:38:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歲久彌光的「龍學」家--楊明照先生》(書碼: 00438) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790750874025-va9f",
+      "timestamp": "Wed Sep 30 2026 14:47:54 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790649353542-vn6i",
+      "timestamp": "Tue Sep 29 2026 10:35:53 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790649343590-5sya",
+      "timestamp": "Tue Sep 29 2026 10:35:43 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 10 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790649342183-46ts",
+      "timestamp": "2026/09/29 10:35:42",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790649329867-kyka",
+      "timestamp": "2026/09/29 10:35:29",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王彬街拾零集》(書碼: 08174) 定價 NT$ 540、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790217770263-tc41",
+      "timestamp": "Thu Sep 24 2026 10:42:50 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790217753828-bs93",
+      "timestamp": "Thu Sep 24 2026 10:42:33 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《看清宮檔案說歷史故事》(書碼: 1763) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790217738546-4jun",
+      "timestamp": "Thu Sep 24 2026 10:42:18 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790217721919-5317",
+      "timestamp": "Thu Sep 24 2026 10:42:01 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790217707821-4g25",
+      "timestamp": "Thu Sep 24 2026 10:41:47 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《看清宮檔案說歷史故事》(書碼: 01763) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790217677240-v335",
+      "timestamp": "Thu Sep 24 2026 10:41:17 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 8 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790152775379-rj23",
+      "timestamp": "Wed Sep 23 2026 16:39:35 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790152753781-yv4p",
+      "timestamp": "Wed Sep 23 2026 16:39:13 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790152744103-3m2p",
+      "timestamp": "Wed Sep 23 2026 16:39:04 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《駢文觀止（平）》(書碼: 88303) 定價 NT$ 440、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790151222445-3tz3",
+      "timestamp": "Wed Sep 23 2026 16:13:42 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790151197838-sr0j",
+      "timestamp": "Wed Sep 23 2026 16:13:17 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《駢文觀止（平）》(書碼: 88303) 定價 NT$ 480、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147761756-usi3",
+      "timestamp": "Wed Sep 23 2026 15:16:01 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "狀態變更",
+      "details": "訂單 ORD-260922-4733 狀態更新為【已取消】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147760291-b7bt",
+      "timestamp": "Wed Sep 23 2026 15:16:00 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "狀態變更",
+      "details": "訂單 ORD-260922-4733 狀態更新為【待處理】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147757468-dg1k",
+      "timestamp": "Wed Sep 23 2026 15:15:57 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "狀態變更",
+      "details": "訂單 ORD-260922-4733 狀態更新為【已完成】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147450349-s3uf",
+      "timestamp": "Wed Sep 23 2026 15:10:50 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "手動拉取雲端數據成功",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147438925-qxtk",
+      "timestamp": "Wed Sep 23 2026 15:10:38 GMT+0800 (台北標準時間)",
+      "category": "客服反映",
+      "action": "刪除",
+      "details": "刪除客服留言 CS-563260",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147436223-z6jh",
+      "timestamp": "Wed Sep 23 2026 15:10:36 GMT+0800 (台北標準時間)",
+      "category": "客服反映",
+      "action": "刪除",
+      "details": "刪除客服留言 REV-373566",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147433119-paj5",
+      "timestamp": "Wed Sep 23 2026 15:10:33 GMT+0800 (台北標準時間)",
+      "category": "客服反映",
+      "action": "刪除",
+      "details": "刪除客服留言 REV-205669",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147429867-1fgk",
+      "timestamp": "Wed Sep 23 2026 15:10:29 GMT+0800 (台北標準時間)",
+      "category": "客服反映",
+      "action": "刪除",
+      "details": "刪除客服留言 REV-817731",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147382992-uc5y",
+      "timestamp": "Wed Sep 23 2026 15:09:42 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147274198-owuf",
+      "timestamp": "Wed Sep 23 2026 15:07:54 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147262479-how8",
+      "timestamp": "Wed Sep 23 2026 15:07:42 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《駢文觀止（精）》(書碼: 88304) 定價 NT$ 640、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790147249365-3rrh",
+      "timestamp": "Wed Sep 23 2026 15:07:29 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790045959778-88ru",
+      "timestamp": "Tue Sep 22 2026 10:59:19 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790045943812-ic0a",
+      "timestamp": "Tue Sep 22 2026 10:59:03 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2622 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790045917853-rjyd",
+      "timestamp": "Tue Sep 22 2026 10:58:37 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《帛書校王弼本諟正道德經本誼徽音》(書碼: 12015) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1790045895061-8uym",
+      "timestamp": "Tue Sep 22 2026 10:58:15 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 45 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789978768490-9h0t",
+      "timestamp": "Mon Sep 21 2026 16:19:28 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 45 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789721313965-lrwq",
+      "timestamp": "Fri Sep 18 2026 16:48:33 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 45 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718282437-cknu",
+      "timestamp": "Fri Sep 18 2026 15:58:02 GMT+0800 (台北標準時間)",
+      "category": "客服反映",
+      "action": "刪除",
+      "details": "刪除客服留言 REV-817731",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718268591-pa8q",
+      "timestamp": "Fri Sep 18 2026 15:57:48 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "手動拉取雲端數據成功",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718261589-i7sw",
+      "timestamp": "Fri Sep 18 2026 15:57:41 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260827-1762",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718259530-endi",
+      "timestamp": "Fri Sep 18 2026 15:57:39 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260826-9793",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718252509-9amt",
+      "timestamp": "Fri Sep 18 2026 15:57:32 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260826-7974",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718241780-97gt",
+      "timestamp": "Fri Sep 18 2026 15:57:21 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260829-2694",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718239411-ny43",
+      "timestamp": "Fri Sep 18 2026 15:57:19 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260902-3259",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718236155-u30c",
+      "timestamp": "Fri Sep 18 2026 15:57:16 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260908-8233",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718232272-ekqa",
+      "timestamp": "Fri Sep 18 2026 15:57:12 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "手動拉取雲端數據成功",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718231745-0vx1",
+      "timestamp": "Fri Sep 18 2026 15:57:11 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260902-3259",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718223897-ncy7",
+      "timestamp": "Fri Sep 18 2026 15:57:03 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260908-8233",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789718213995-iz9z",
+      "timestamp": "Fri Sep 18 2026 15:56:53 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 45 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789641519493-ho7f",
+      "timestamp": "Thu Sep 17 2026 18:38:39 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD-260908-8233",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789632898316-sq9y",
+      "timestamp": "Thu Sep 17 2026 16:14:58 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 45 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789632888880-qbmf",
+      "timestamp": "Thu Sep 17 2026 16:14:48 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789632815632-3fzi",
+      "timestamp": "Thu Sep 17 2026 16:13:35 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2622 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789632805602-uzu3",
+      "timestamp": "Thu Sep 17 2026 16:13:25 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 44 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789632803254-3lgd",
+      "timestamp": "Thu Sep 17 2026 16:13:23 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《驀然回首》(書碼: 08111) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789631318055-1397",
+      "timestamp": "Thu Sep 17 2026 15:48:38 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789631295284-ukdh",
+      "timestamp": "Thu Sep 17 2026 15:48:15 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2622 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789631281204-2w9e",
+      "timestamp": "Thu Sep 17 2026 15:48:01 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《臺灣祭祀公業十三篇》(書碼: B0010) 定價 NT$ 350、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789628401520-xlb4",
+      "timestamp": "Thu Sep 17 2026 15:00:01 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789628377033-bepx",
+      "timestamp": "Thu Sep 17 2026 14:59:37 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2622 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789628364625-ps70",
+      "timestamp": "Thu Sep 17 2026 14:59:24 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《書林清話》(書碼: 02008) 定價 NT$ 800、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789628032049-bkeq",
+      "timestamp": "Thu Sep 17 2026 14:53:52 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789628009940-d3r2",
+      "timestamp": "Thu Sep 17 2026 14:53:29 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2622 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789627999589-qcsr",
+      "timestamp": "Thu Sep 17 2026 14:53:19 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《無名氏的文學作品探索與紀懷》(書碼: 08314) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789627975299-8ebr",
+      "timestamp": "Thu Sep 17 2026 14:52:55 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《從繪本與文本的參照--探索宋代幾項女性議題》(書碼: 91117) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789627961786-nrhb",
+      "timestamp": "Thu Sep 17 2026 14:52:41 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《國學方法論文集》(書碼: 03005) 定價 NT$ 980、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789619238669-ttyd",
+      "timestamp": "Thu Sep 17 2026 12:27:18 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789616529681-i2mh",
+      "timestamp": "Thu Sep 17 2026 11:42:09 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789616512810-2rpa",
+      "timestamp": "Thu Sep 17 2026 11:41:52 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2622 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789616500632-o5f8",
+      "timestamp": "Thu Sep 17 2026 11:41:40 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《廣韻作業》(書碼: 81216) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789616487167-4sbt",
+      "timestamp": "Thu Sep 17 2026 11:41:27 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《廣韻作業》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789616450799-rh6o",
+      "timestamp": "Thu Sep 17 2026 11:40:50 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 38 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789122256419-atdj",
+      "timestamp": "Fri Sep 11 2026 18:24:16 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 38 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789117091171-4qvv",
+      "timestamp": "Fri Sep 11 2026 16:58:11 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789116614468-dss2",
+      "timestamp": "Fri Sep 11 2026 16:50:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《明武宗之江湖恩仇錄(上下冊)》(書碼: 10505) 定價 NT$ 1100、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789116417856-crop",
+      "timestamp": "Fri Sep 11 2026 16:46:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 37 本、庫存 0 本、新增 1 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789116284505-x6eg",
+      "timestamp": "Fri Sep 11 2026 16:44:44 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789116235605-fe2c",
+      "timestamp": "Fri Sep 11 2026 16:43:55 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《看清宮檔案說歷史故事》(書碼: 1763) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789116207634-420l",
+      "timestamp": "Fri Sep 11 2026 16:43:27 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789113888845-i8e5",
+      "timestamp": "Fri Sep 11 2026 16:04:48 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789113858732-vdnl",
+      "timestamp": "Fri Sep 11 2026 16:04:18 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《世說新語校箋 (平)》(書碼: 89202) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789113833620-a1zb",
+      "timestamp": "Fri Sep 11 2026 16:03:53 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789113794504-ez6v",
+      "timestamp": "Fri Sep 11 2026 16:03:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《唐人傳奇小說》(書碼: 89203) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789113553506-0bz8",
+      "timestamp": "Fri Sep 11 2026 15:59:13 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789113507466-t28v",
+      "timestamp": "Fri Sep 11 2026 15:58:27 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 36 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789095369862-9ope",
+      "timestamp": "Fri Sep 11 2026 10:56:09 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1789095301956-g6tw",
+      "timestamp": "Fri Sep 11 2026 10:55:01 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 36 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788946722672-jtx9",
+      "timestamp": "Wed Sep 09 2026 17:38:42 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788946698631-7dvw",
+      "timestamp": "Wed Sep 09 2026 17:38:18 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788946684340-dsk1",
+      "timestamp": "Wed Sep 09 2026 17:38:04 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《看清宮檔案說歷史故事》(書碼: 01763) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943869885-81k3",
+      "timestamp": "Wed Sep 09 2026 16:51:09 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943857975-5982",
+      "timestamp": "Wed Sep 09 2026 16:50:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《詩學理論與評賞－趣味之部》(書碼: 84006) 定價 NT$ 180、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943732266-0990",
+      "timestamp": "Wed Sep 09 2026 16:48:52 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943711860-xfim",
+      "timestamp": "Wed Sep 09 2026 16:48:31 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943698193-twyo",
+      "timestamp": "Wed Sep 09 2026 16:48:18 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《三蘇文選校注評析新編》(書碼: 84116) 定價 NT$ 380、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943336407-zsu2",
+      "timestamp": "Wed Sep 09 2026 16:42:16 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943327712-atir",
+      "timestamp": "Wed Sep 09 2026 16:42:07 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788943315168-lxu9",
+      "timestamp": "Wed Sep 09 2026 16:41:55 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《安魂曲研究─縱觀一個西方樂》(書碼: 91001) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788942066202-frp8",
+      "timestamp": "Wed Sep 09 2026 16:21:06 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788942054562-u59q",
+      "timestamp": "Wed Sep 09 2026 16:20:54 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《詩經學》(書碼: B0018) 定價 NT$ 240、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788929199223-a8q4",
+      "timestamp": "Wed Sep 09 2026 12:46:39 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788929174585-d42c",
+      "timestamp": "Wed Sep 09 2026 12:46:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788929157896-xf1p",
+      "timestamp": "Wed Sep 09 2026 12:45:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國名勝古蹟楹聯集錦（上、下）》(書碼: T9320) 定價 NT$ 1000、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928702198-3z7n",
+      "timestamp": "Wed Sep 09 2026 12:38:22 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928649712-npy8",
+      "timestamp": "Wed Sep 09 2026 12:37:29 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928634738-p808",
+      "timestamp": "Wed Sep 09 2026 12:37:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《宋詞精選會注評箋》(書碼: 86202) 定價 NT$ 1000、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928347401-8ofv",
+      "timestamp": "Wed Sep 09 2026 12:32:27 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928253769-pgtu",
+      "timestamp": "Wed Sep 09 2026 12:30:53 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 29 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928166214-3tpz",
+      "timestamp": "Wed Sep 09 2026 12:29:26 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928154234-seo0",
+      "timestamp": "Wed Sep 09 2026 12:29:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《說文部首授讀(BOD)》(書碼: 81222) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928153212-aggd",
+      "timestamp": "Wed Sep 09 2026 12:29:13 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928139556-bmlg",
+      "timestamp": "Wed Sep 09 2026 12:28:59 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《說文解字入門(BOD)》(書碼: 81223) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928123515-rzrv",
+      "timestamp": "Wed Sep 09 2026 12:28:43 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788928112202-dy6p",
+      "timestamp": "Wed Sep 09 2026 12:28:32 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《說文部首授讀》(書碼: 81222) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788927144624-3bc5",
+      "timestamp": "Wed Sep 09 2026 12:12:24 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788927126352-qyld",
+      "timestamp": "Wed Sep 09 2026 12:12:06 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788927113752-vmme",
+      "timestamp": "Wed Sep 09 2026 12:11:53 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《萬古盧溝橋－歷史上的一百二十五位證人》(書碼: 61014) 定價 NT$ 420、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788925202264-2la2",
+      "timestamp": "Wed Sep 09 2026 11:40:02 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788925178915-rufd",
+      "timestamp": "Wed Sep 09 2026 11:39:38 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788925164029-8r3v",
+      "timestamp": "Wed Sep 09 2026 11:39:24 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歷代古文析評－唐宋之部》(書碼: 84105) 定價 NT$ 520、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788925156936-c5pp",
+      "timestamp": "Wed Sep 09 2026 11:39:16 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歷代古文析評－兩漢魏晉之部》(書碼: 84103) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788925134966-tyzf",
+      "timestamp": "Wed Sep 09 2026 11:38:54 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 24 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788849919331-my4j",
+      "timestamp": "Tue Sep 08 2026 14:45:19 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788849895809-qqt8",
+      "timestamp": "Tue Sep 08 2026 14:44:55 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788849883928-ivwo",
+      "timestamp": "Tue Sep 08 2026 14:44:43 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《世說新語校箋 (平)》(書碼: 89202) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788849881461-v7c2",
+      "timestamp": "Tue Sep 08 2026 14:44:41 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 23 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788767102273-6hae",
+      "timestamp": "Mon Sep 07 2026 15:45:02 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788767001442-bscu",
+      "timestamp": "Mon Sep 07 2026 15:43:21 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788766990568-ym6o",
+      "timestamp": "Mon Sep 07 2026 15:43:10 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《燕都叢考》(書碼: 66901) 定價 NT$ 600、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788765563240-uy0z",
+      "timestamp": "Mon Sep 07 2026 15:19:23 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788765553303-2s9s",
+      "timestamp": "Mon Sep 07 2026 15:19:13 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《文心雕龍讀本（上、下篇）》(書碼: 84202) 定價 NT$ 1000、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751904535-3p3z",
+      "timestamp": "Mon Sep 07 2026 11:31:44 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751725374-zwfr",
+      "timestamp": "Mon Sep 07 2026 11:28:45 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751667427-lvnd",
+      "timestamp": "Mon Sep 07 2026 11:27:47 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《藝術概論》(書碼: 90001) 定價 NT$ 260、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751655297-vdmg",
+      "timestamp": "Mon Sep 07 2026 11:27:35 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751634601-ud8b",
+      "timestamp": "Mon Sep 07 2026 11:27:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751623275-ugpa",
+      "timestamp": "Mon Sep 07 2026 11:27:03 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《古文分類選註》(書碼: 88306) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788751609089-e4gi",
+      "timestamp": "Mon Sep 07 2026 11:26:49 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 20 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788503847562-mp7w",
+      "timestamp": "Fri Sep 04 2026 14:37:27 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788488287561-7dln",
+      "timestamp": "Fri Sep 04 2026 10:18:07 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788488273966-mhtp",
+      "timestamp": "Fri Sep 04 2026 10:17:53 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歲久彌光的「龍學」家--楊明照先生》(書碼: 00438) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788488244026-cpu0",
+      "timestamp": "Fri Sep 04 2026 10:17:24 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 19 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788487942954-ljb7",
+      "timestamp": "Fri Sep 04 2026 10:12:22 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 19 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788428296410-x86m",
+      "timestamp": "Thu Sep 03 2026 17:38:16 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788428283885-wjr7",
+      "timestamp": "Thu Sep 03 2026 17:38:03 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《強者的塑造》(書碼: 88401) 定價 NT$ 120、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788424416592-sojf",
+      "timestamp": "Thu Sep 03 2026 16:33:36 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歷代文選述解》(書碼: 84121) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418663045-3aky",
+      "timestamp": "Thu Sep 03 2026 14:57:43 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418650028-xusp",
+      "timestamp": "Thu Sep 03 2026 14:57:30 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《文心雕龍讀本（上、下篇）》(書碼: 84202) 定價 NT$ 1200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418487296-gejr",
+      "timestamp": "Thu Sep 03 2026 14:54:47 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418475294-cd5p",
+      "timestamp": "Thu Sep 03 2026 14:54:35 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《古文快筆貫通解》(書碼: 84112) 定價 NT$ 380、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418367357-k1bw",
+      "timestamp": "Thu Sep 03 2026 14:52:47 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418348826-fgn3",
+      "timestamp": "Thu Sep 03 2026 14:52:28 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418335772-1d1a",
+      "timestamp": "Thu Sep 03 2026 14:52:15 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《文心雕龍札記》(書碼: 84204) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418237601-yxsd",
+      "timestamp": "Thu Sep 03 2026 14:50:37 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418220984-gi98",
+      "timestamp": "Thu Sep 03 2026 14:50:20 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歷代國文名著研析（二）》(書碼: 84111) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418214145-76g3",
+      "timestamp": "Thu Sep 03 2026 14:50:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歷代國文名著研析（一）》(書碼: 84110) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418051920-rb58",
+      "timestamp": "Thu Sep 03 2026 14:47:31 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788418038536-q4j4",
+      "timestamp": "Thu Sep 03 2026 14:47:18 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《文學名著研評舉隅》(書碼: 84109) 定價 NT$ 240、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788417168507-t2d5",
+      "timestamp": "Thu Sep 03 2026 14:32:48 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788417146731-vrue",
+      "timestamp": "Thu Sep 03 2026 14:32:26 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788417134072-epwn",
+      "timestamp": "Thu Sep 03 2026 14:32:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《歌謠擷玉（民間文學3）》(書碼: 83013) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788417123604-qwef",
+      "timestamp": "Thu Sep 03 2026 14:32:03 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788417111158-3cqs",
+      "timestamp": "Thu Sep 03 2026 14:31:51 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國文學批評史》(書碼: 84001) 定價 NT$ 900、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788417110186-94vh",
+      "timestamp": "Thu Sep 03 2026 14:31:50 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 11 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788403476532-vthz",
+      "timestamp": "Thu Sep 03 2026 10:44:36 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788403043877-sf9f",
+      "timestamp": "Thu Sep 03 2026 10:37:23 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788403000345-0yl4",
+      "timestamp": "Thu Sep 03 2026 10:36:40 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788402979571-n0ux",
+      "timestamp": "Thu Sep 03 2026 10:36:19 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《魏晉南北朝文學與思想學術研討》(書碼: 07018) 定價 NT$ 1200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788402969667-5h2g",
+      "timestamp": "Thu Sep 03 2026 10:36:09 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《魏晉南北朝文學與思想學術研討》(書碼: 07017) 定價 NT$ 900、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788402957834-d3c9",
+      "timestamp": "Thu Sep 03 2026 10:35:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788349839306-oq3x",
+      "timestamp": "Wed Sep 02 2026 19:50:39 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788346249786-ni4z",
+      "timestamp": "Wed Sep 02 2026 18:50:49 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788345791022-296c",
+      "timestamp": "Wed Sep 02 2026 18:43:11 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341154691-a17z",
+      "timestamp": "Wed Sep 02 2026 17:25:54 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341138416-lvyd",
+      "timestamp": "Wed Sep 02 2026 17:25:38 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《蘦硯齋日記》(書碼: 78021) 定價 NT$ 500、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341132744-nf3i",
+      "timestamp": "Wed Sep 02 2026 17:25:32 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《蘦硯齋日記》(書碼: 78021) 定價 NT$ 0、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341110645-44sk",
+      "timestamp": "Wed Sep 02 2026 17:25:10 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《蘦硯齋日記》(書碼: 78022) 定價 NT$ 560、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341066346-62i3",
+      "timestamp": "Wed Sep 02 2026 17:24:26 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341055843-cvyr",
+      "timestamp": "Wed Sep 02 2026 17:24:15 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788341046601-ausk",
+      "timestamp": "Wed Sep 02 2026 17:24:06 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《蘦硯齋日記》(書碼: 78022) 定價 NT$ 520、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788340803379-v1sv",
+      "timestamp": "Wed Sep 02 2026 17:20:03 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788340791363-s03d",
+      "timestamp": "Wed Sep 02 2026 17:19:51 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788340784823-xkwe",
+      "timestamp": "Wed Sep 02 2026 17:19:44 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《語言與人生》(書碼: 80108) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788340006961-cuj9",
+      "timestamp": "Wed Sep 02 2026 17:06:46 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788339988963-bosr",
+      "timestamp": "Wed Sep 02 2026 17:06:28 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《周金文選（BOD）》(書碼: 81102) 定價 NT$ 280、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788337969865-i2l5",
+      "timestamp": "Wed Sep 02 2026 16:32:49 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788337954610-idw6",
+      "timestamp": "Wed Sep 02 2026 16:32:34 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國文學史》(書碼: 83001) 定價 NT$ 380、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788337542288-1r29",
+      "timestamp": "Wed Sep 02 2026 16:25:42 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788337527173-v6zb",
+      "timestamp": "Wed Sep 02 2026 16:25:27 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《清真詞韻考》(書碼: 81204) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788334712017-1vz3",
+      "timestamp": "Wed Sep 02 2026 15:38:32 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788334698737-01lz",
+      "timestamp": "Wed Sep 02 2026 15:38:18 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 10 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788334691355-zd6w",
+      "timestamp": "Wed Sep 02 2026 15:38:11 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《六十年來之聲韻學》(書碼: 81203) 定價 NT$ 200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788333467812-f1nq",
+      "timestamp": "Wed Sep 02 2026 15:17:47 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 11 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788333453671-vj8p",
+      "timestamp": "Wed Sep 02 2026 15:17:33 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788333444232-sxsu",
+      "timestamp": "Wed Sep 02 2026 15:17:24 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《實用國文修辭學》(書碼: 80101) 定價 NT$ 220、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788331719652-wo7r",
+      "timestamp": "Wed Sep 02 2026 14:48:39 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788331705392-qmae",
+      "timestamp": "Wed Sep 02 2026 14:48:25 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788331699026-h2ox",
+      "timestamp": "Wed Sep 02 2026 14:48:19 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 1 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788331693166-2kqs",
+      "timestamp": "Wed Sep 02 2026 14:48:13 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《古體應用文》(書碼: 80008) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788331493831-1fhw",
+      "timestamp": "Wed Sep 02 2026 14:44:53 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788331476872-ps0v",
+      "timestamp": "Wed Sep 02 2026 14:44:36 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《史記會注考證（再版）》(書碼: 61008) 定價 NT$ 1000、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788314364064-kd2j",
+      "timestamp": "Wed Sep 02 2026 09:59:24 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788274461103-idnp",
+      "timestamp": "Tue Sep 01 2026 22:54:21 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788274415409-ccds",
+      "timestamp": "Tue Sep 01 2026 22:53:35 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788274085069-fkfz",
+      "timestamp": "Tue Sep 01 2026 22:48:05 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788273100848-wdmt",
+      "timestamp": "Tue Sep 01 2026 22:31:40 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788273020983-7b14",
+      "timestamp": "2026/09/01 22:30:20",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788271889513-pflp",
+      "timestamp": "Tue Sep 01 2026 22:11:29 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788271831596-qmx2",
+      "timestamp": "2026/09/01 22:10:31",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 0 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788271242364-9o3o",
+      "timestamp": "Tue Sep 01 2026 22:00:42 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 2 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788271209721-o56r",
+      "timestamp": "Tue Sep 01 2026 22:00:09 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "新增",
+      "details": "新增首頁輪播圖《測試》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262215982-z311",
+      "timestamp": "Tue Sep 01 2026 19:30:15 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262197095-f419",
+      "timestamp": "Tue Sep 01 2026 19:29:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "回同步試算表",
+      "details": "成功將 2621 本書籍最新簡介與心得回推寫入 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262172227-lmuw",
+      "timestamp": "Tue Sep 01 2026 19:29:32 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 520、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262169220-h7nf",
+      "timestamp": "Tue Sep 01 2026 19:29:29 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78016) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262158170-e7rj",
+      "timestamp": "Tue Sep 01 2026 19:29:18 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262146333-r957",
+      "timestamp": "Tue Sep 01 2026 19:29:06 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王更生自訂年譜初稿》(書碼: 78102) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262105960-26k8",
+      "timestamp": "Tue Sep 01 2026 19:28:25 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262085438-kf3o",
+      "timestamp": "Tue Sep 01 2026 19:28:05 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262068919-vc2p",
+      "timestamp": "Tue Sep 01 2026 19:27:48 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《美遊散記》(書碼: 71901) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262053184-pumy",
+      "timestamp": "Tue Sep 01 2026 19:27:33 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262035484-l1n0",
+      "timestamp": "Tue Sep 01 2026 19:27:15 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 9 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262021672-ix2v",
+      "timestamp": "Tue Sep 01 2026 19:27:01 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788262002796-79bd",
+      "timestamp": "Tue Sep 01 2026 19:26:42 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 360、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788261968398-lb0q",
+      "timestamp": "Tue Sep 01 2026 19:26:08 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《美遊散記》(書碼: 71901) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788261955714-kph8",
+      "timestamp": "Tue Sep 01 2026 19:25:55 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788261941202-et7v",
+      "timestamp": "Tue Sep 01 2026 19:25:41 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788261912966-ovkz",
+      "timestamp": "Tue Sep 01 2026 19:25:12 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王更生自訂年譜初稿》(書碼: 78102) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788261894992-n8yw",
+      "timestamp": "Tue Sep 01 2026 19:24:54 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78016) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788261891246-kkkb",
+      "timestamp": "Tue Sep 01 2026 19:24:51 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 520、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788258855767-ip8f",
+      "timestamp": "Tue Sep 01 2026 18:34:15 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788258851638-87k7",
+      "timestamp": "Tue Sep 01 2026 18:34:11 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "雲端同步",
+      "details": "手動推送 3 張輪播圖至 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788258842115-pzxp",
+      "timestamp": "Tue Sep 01 2026 18:34:02 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "編輯",
+      "details": "更新首頁輪播圖《慶祝~!文史哲官方及臉書正式上線！》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788258794290-ir79",
+      "timestamp": "Tue Sep 01 2026 18:33:14 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "刪除",
+      "details": "刪除首頁輪播圖《測試》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788257570856-m3na",
+      "timestamp": "Tue Sep 01 2026 18:12:50 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788257517578-7vyh",
+      "timestamp": "Tue Sep 01 2026 18:11:57 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78015) 定價 NT$ 520、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788257378139-hlg2",
+      "timestamp": "Tue Sep 01 2026 18:09:38 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《章實齋先生年譜》(書碼: 78016) 定價 NT$ 320、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788257193789-eth4",
+      "timestamp": "Tue Sep 01 2026 18:06:33 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《王更生自訂年譜初稿》(書碼: 78102) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788256164943-bpp0",
+      "timestamp": "Tue Sep 01 2026 17:49:24 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788256144479-5vjl",
+      "timestamp": "Tue Sep 01 2026 17:49:04 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《中國姓氏研究及黃姓探源（BOD）》(書碼: 61002) 定價 NT$ 340、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788256038289-fcny",
+      "timestamp": "Tue Sep 01 2026 17:47:18 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788255996143-ycuy",
+      "timestamp": "Tue Sep 01 2026 17:46:36 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《司馬光學述》(書碼: 78013) 定價 NT$ 200、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788254787413-84mu",
+      "timestamp": "Tue Sep 01 2026 17:26:27 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788254753901-c9s1",
+      "timestamp": "Tue Sep 01 2026 17:25:53 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《美遊散記》(書碼: 71901) 定價 NT$ 300、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788246287562-2aoi",
+      "timestamp": "Tue Sep 01 2026 15:04:47 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788246271424-bast",
+      "timestamp": "Tue Sep 01 2026 15:04:31 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788246269686-3qyr",
+      "timestamp": "Tue Sep 01 2026 15:04:29 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《胡說草:周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788246254501-9319",
+      "timestamp": "Tue Sep 01 2026 15:04:14 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《胡說草:.周策縱新詩全集》(書碼: 08883) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788246196601-b0ru",
+      "timestamp": "Tue Sep 01 2026 15:03:16 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788246169307-817t",
+      "timestamp": "Tue Sep 01 2026 15:02:49 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《胡說草》(書碼: 08883) 定價 NT$ 460、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788234266584-gty3",
+      "timestamp": "Tue Sep 01 2026 11:44:26 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788234252707-x3o5",
+      "timestamp": "Tue Sep 01 2026 11:44:12 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788234078613-r58d",
+      "timestamp": "Tue Sep 01 2026 11:41:18 GMT+0800 (台北標準時間)",
+      "category": "顧客訂單",
+      "action": "刪除",
+      "details": "刪除訂單 ORD20260825001",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788220287275-kkwy",
+      "timestamp": "Tue Sep 01 2026 07:51:27 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194615419-0e6s",
+      "timestamp": "Tue Sep 01 2026 00:43:35 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "雲端同步",
+      "details": "手動推送 5 張輪播圖至 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194612112-9sdk",
+      "timestamp": "Tue Sep 01 2026 00:43:32 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "新增",
+      "details": "新增首頁輪播圖《ASGAG》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194600553-96ds",
+      "timestamp": "Tue Sep 01 2026 00:43:20 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "編輯",
+      "details": "更新首頁輪播圖《ASF》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194597659-m9js",
+      "timestamp": "Tue Sep 01 2026 00:43:17 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "編輯",
+      "details": "更新首頁輪播圖《ASF》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194591948-llvu",
+      "timestamp": "Tue Sep 01 2026 00:43:11 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "編輯",
+      "details": "更新首頁輪播圖《QWE》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194358427-3iq0",
+      "timestamp": "Tue Sep 01 2026 00:39:18 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "雲端同步",
+      "details": "手動推送 4 張輪播圖至 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194355400-6k7r",
+      "timestamp": "Tue Sep 01 2026 00:39:15 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "新增",
+      "details": "新增首頁輪播圖《測試》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194169592-bm6j",
+      "timestamp": "Tue Sep 01 2026 00:36:09 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194167904-a9td",
+      "timestamp": "Tue Sep 01 2026 00:36:07 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《中國圖書史略》移出精選推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194159183-kmg6",
+      "timestamp": "Tue Sep 01 2026 00:35:59 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 18 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194155906-pmh5",
+      "timestamp": "Tue Sep 01 2026 00:35:55 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《中國圖書史略》加入精選書單",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194111930-hhx1",
+      "timestamp": "Tue Sep 01 2026 00:35:11 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194108634-68ma",
+      "timestamp": "Tue Sep 01 2026 00:35:08 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《中國圖書史略》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194096472-sf0b",
+      "timestamp": "Tue Sep 01 2026 00:34:56 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 13 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194087176-yt06",
+      "timestamp": "Tue Sep 01 2026 00:34:47 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《中國圖書史略》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194053400-c11b",
+      "timestamp": "Tue Sep 01 2026 00:34:13 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "雲端同步",
+      "details": "手動推送 4 張輪播圖至 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194051744-ywst",
+      "timestamp": "Tue Sep 01 2026 00:34:11 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "新增",
+      "details": "新增首頁輪播圖《XD》",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194034738-j46w",
+      "timestamp": "Tue Sep 01 2026 00:33:54 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "雲端同步",
+      "details": "手動推送 3 張輪播圖至 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788194009330-f02i",
+      "timestamp": "Tue Sep 01 2026 00:33:29 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788193815086-lvgm",
+      "timestamp": "Tue Sep 01 2026 00:30:15 GMT+0800 (台北標準時間)",
+      "category": "首頁輪播",
+      "action": "雲端同步",
+      "details": "手動推送 3 張輪播圖至 Google 試算表",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788193793066-wgx9",
+      "timestamp": "Tue Sep 01 2026 00:29:53 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 17 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788193493228-ag5s",
+      "timestamp": "Tue Sep 01 2026 00:24:53 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 29 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788193468061-qvxk",
+      "timestamp": "Tue Sep 01 2026 00:24:28 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "雲端同步",
+      "details": "手動推送推薦書單至 Google 試算表（精選 29 本、暢銷 12 本）",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788193465211-tmm7",
+      "timestamp": "Tue Sep 01 2026 00:24:25 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "成功拉取雲端數據：5 筆訂單、7 筆客服、51 筆日誌",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192757078-su0y",
+      "timestamp": "Tue Sep 01 2026 00:12:37 GMT+0800 (台北標準時間)",
+      "category": "雲端同步",
+      "action": "雲端同步",
+      "details": "一鍵直推成功同步更新至 GitHub (TheLiberalArtsPress/theliberalartspress.github.io/main)",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192737400-j3lg",
+      "timestamp": "2026/09/01 00:12:17",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《清代祕密會黨史研究》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192695074-kd7i",
+      "timestamp": "2026/09/01 00:11:35",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《中國文字學叢談》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192687732-vbtd",
+      "timestamp": "2026/09/01 00:11:27",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《清末民初八旗生計與旗人生活之研究》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192681600-5daj",
+      "timestamp": "2026/09/01 00:11:21",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《神仙傳新詮：葛洪得仙道認知與實踐》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192676730-2q98",
+      "timestamp": "2026/09/01 00:11:16",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《真空家鄉：清代民間秘密宗教史研究》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192671543-ypyh",
+      "timestamp": "2026/09/01 00:11:11",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《禮記集解 (平) 上、下冊》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192660006-wiv7",
+      "timestamp": "2026/09/01 00:11:00",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《聲韻學（下）》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192659136-5x2n",
+      "timestamp": "2026/09/01 00:10:59",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《聲韻學（上）》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192654386-4z1h",
+      "timestamp": "2026/09/01 00:10:54",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《先秦諸子易說通考》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192647726-ktav",
+      "timestamp": "2026/09/01 00:10:47",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《達呼爾故事滿文手稿》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192641170-asl2",
+      "timestamp": "2026/09/01 00:10:41",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《中國古代公文書之流衍及範例》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192612978-x7qz",
+      "timestamp": "2026/09/01 00:10:12",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《微曦四部曲： 寒夜、鬱雲、狂飆、微曦》加入暢銷推薦【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192596918-ybp7",
+      "timestamp": "2026/09/01 00:09:56",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《淮南論文三種》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192596554-3nhh",
+      "timestamp": "2026/09/01 00:09:56",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《搜神後記研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192596302-knps",
+      "timestamp": "2026/09/01 00:09:56",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《演出的我》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192595954-qv46",
+      "timestamp": "2026/09/01 00:09:55",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《馬遠繪畫之研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192595822-mlr1",
+      "timestamp": "2026/09/01 00:09:55",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《中國文字結構析論》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192595697-3gzj",
+      "timestamp": "2026/09/01 00:09:55",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《清朝初期的八旗圈地（BOD）》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192595572-3tvb",
+      "timestamp": "2026/09/01 00:09:55",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《杜甫生平及其詩學研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192595436-bzd4",
+      "timestamp": "2026/09/01 00:09:55",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《重修增訂文心雕龍研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192595302-l9er",
+      "timestamp": "2026/09/01 00:09:55",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《晏子春秋研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788192594794-n3xj",
+      "timestamp": "2026/09/01 00:09:54",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《我們家 短篇小說》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788191114208-57mh",
+      "timestamp": "Mon Aug 31 2026 23:45:14 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《神仙傳新詮：葛洪得仙道認知與實踐》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788191079688-8so2",
+      "timestamp": "Mon Aug 31 2026 23:44:39 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《清末民初八旗生計與旗人生活之研究》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788191008064-gojy",
+      "timestamp": "Mon Aug 31 2026 23:43:28 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《微曦四部曲： 寒夜、鬱雲、狂飆、微曦》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190992792-nsfx",
+      "timestamp": "Mon Aug 31 2026 23:43:12 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《霧航（上 、中、下）》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190978524-b1w1",
+      "timestamp": "Mon Aug 31 2026 23:42:58 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《霧航（上 、中、下）》(書碼: 08160) 定價 NT$ 0、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190936905-7zlz",
+      "timestamp": "Mon Aug 31 2026 23:42:16 GMT+0800 (台北標準時間)",
+      "category": "書籍庫存",
+      "action": "編輯",
+      "details": "修改書籍《霧航（上 、中、下）》(書碼: 08160) 定價 NT$ 1800、庫存 20",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190900104-3szs",
+      "timestamp": "Mon Aug 31 2026 23:41:40 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《中國文字學叢談》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190885410-w26k",
+      "timestamp": "Mon Aug 31 2026 23:41:25 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《清代祕密會黨史研究》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190862326-k3rd",
+      "timestamp": "Mon Aug 31 2026 23:41:02 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《真空家鄉：清代民間秘密宗教史研究》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190811914-4bz5",
+      "timestamp": "Mon Aug 31 2026 23:40:11 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《禮記集解 (平) 上、下冊》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190794099-lyku",
+      "timestamp": "Mon Aug 31 2026 23:39:54 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《聲韻學（下）》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190793143-9mqe",
+      "timestamp": "Mon Aug 31 2026 23:39:53 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《聲韻學（上）》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190758115-wv91",
+      "timestamp": "Mon Aug 31 2026 23:39:18 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《霧航（上 、中、下）》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190722973-5k94",
+      "timestamp": "Mon Aug 31 2026 23:38:42 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《先秦諸子易說通考》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190716981-a6wp",
+      "timestamp": "Mon Aug 31 2026 23:38:36 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《達呼爾故事滿文手稿》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190702997-hq7k",
+      "timestamp": "Mon Aug 31 2026 23:38:22 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "新增",
+      "details": "將《中國古代公文書之流衍及範例》加入新書上市【第 1 輪】",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190661411-e5od",
+      "timestamp": "Mon Aug 31 2026 23:37:41 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《我們家 短篇小說》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190660498-vdid",
+      "timestamp": "Mon Aug 31 2026 23:37:40 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《淮南論文三種》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190659863-w3kk",
+      "timestamp": "Mon Aug 31 2026 23:37:39 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《搜神後記研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190659403-fixb",
+      "timestamp": "Mon Aug 31 2026 23:37:39 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《演出的我》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190659024-9p3z",
+      "timestamp": "Mon Aug 31 2026 23:37:39 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《馬遠繪畫之研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190658715-bp7z",
+      "timestamp": "Mon Aug 31 2026 23:37:38 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《中國文字結構析論》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190658329-zvtj",
+      "timestamp": "Mon Aug 31 2026 23:37:38 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《清朝初期的八旗圈地（BOD）》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190657986-1hpr",
+      "timestamp": "Mon Aug 31 2026 23:37:37 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《杜甫生平及其詩學研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190657507-6xmv",
+      "timestamp": "Mon Aug 31 2026 23:37:37 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《重修增訂文心雕龍研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190656657-nyti",
+      "timestamp": "Mon Aug 31 2026 23:37:36 GMT+0800 (台北標準時間)",
+      "category": "推薦書單",
+      "action": "刪除",
+      "details": "將《晏子春秋研究》移出新書上市推薦",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-1788190225939-jcwc",
+      "timestamp": "2026/08/31 23:30:25",
+      "category": "書籍庫存",
+      "action": "資料同步",
+      "details": "從 Google 試算表 Book_ALL 同步完成：變更價格 13 本、庫存 0 本、新增 0 本",
+      "operator": "管理員 (Admin)",
+      "syncStatus": "已保存"
+    },
+    {
+      "id": "LOG-INIT",
+      "timestamp": "2026/08/26 22:50:00",
+      "category": "系統設定",
+      "action": "系統初始化",
+      "details": "管理系統啟動，已加載 2,632 本全館書籍及網站地圖",
+      "operator": "系統核心",
+      "syncStatus": "已保存"
     }
   ],
   "books": [
@@ -13269,16 +16454,16 @@ window.STATIC_DATA = {
       "title": "看清宮檔案說歷史故事",
       "author": "莊吉發著",
       "year": "115年 平一",
-      "price": 400,
+      "price": 500,
       "isbn": "978-986-314-752-7",
-      "stock": "20",
+      "stock": 20,
       "category": "文史哲學集成",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/01763.jpg",
+      "localCover": "assets/covers/01763.jpg",
       "intro": "《看清宮檔案說歷史故事》是由莊吉發所著，以清朝宮廷檔案為主要史料，透過真實的官方文件，帶領讀者了解清朝政治、皇帝、官員、社會制度與宮廷生活。本書最大的特色在於，不是以小說或演義的方式講述歷史，而是直接引用清宮檔案中的記錄，還原歷史事件的原貌，讓讀者認識歷史研究如何建立在第一手史料之上。\n\n作者長期研究清代檔案，運用大量來自清宮奏摺、上諭、內閣檔案等珍貴文獻，以深入淺出的文字，將原本艱深的史料轉化為一篇篇引人入勝的歷史故事。內容涵蓋皇帝治國、官場文化、科舉制度、宮廷規範、地方治理以及百姓生活等面向，不僅介紹事件的經過，也分析背後的政治制度與歷史背景。\n\n本書希望讀者了解，歷史並非只是流傳的故事，而是需要透過文獻考證、史料比對與客觀分析，才能接近歷史的真相。",
-      "心得": "閱讀《看清宮檔案說歷史故事》後，我最大的收穫是了解到歷史並不是課本上簡單的年代與事件，而是可以透過真實檔案還原當時社會的樣貌。作者利用清宮保存下來的奏摺、上諭等第一手資料，讓我看到皇帝如何處理國家政務、官員如何向朝廷報告地方情況，以及政府如何面對各種社會問題。這些內容比一般歷史故事更加真實，也讓我知道歷史研究必須依靠可靠的史料，而不能只相信傳聞或戲劇情節。\n\n書中許多故事都展現出清朝政治制度運作的細節，例如皇帝批閱奏摺時的決策方式、官員之間的互動，以及朝廷管理地方的制度，讓我對清朝行政體系有更深入的認識。同時也發現，即使距今數百年，人性的特質如忠誠、貪婪、責任感或權力鬥爭，在不同時代依然存在，因此歷史不只是過去發生的事情，也能作為現代社會的重要借鏡。\n\n此外，我也更加認識到史料的重要性。以前閱讀歷史時，常認為所有記載都是真實的，但透過本書才了解，歷史學家必須反覆查證不同資料，才能盡量還原事件真相。這讓我學會以更客觀的態度看待歷史，也培養了查證資訊、獨立思考的能力。\n\n整體而言，《看清宮檔案說歷史故事》兼具知識性與可讀性，不僅增加我對清朝歷史的了解，也讓我認識歷史研究的方法與價值。閱讀完本書後，我對中國歷史產生更大的興趣，也體會到第一手史料對於認識歷史的重要意義，是一本值得推薦給喜歡歷史與文化研究讀者閱讀的作品。",
-      "localCover": "assets/covers/01763.jpg"
+      "心得": "閱讀《看清宮檔案說歷史故事》後，我最大的收穫是了解到歷史並不是課本上簡單的年代與事件，而是可以透過真實檔案還原當時社會的樣貌。作者利用清宮保存下來的奏摺、上諭等第一手資料，讓我看到皇帝如何處理國家政務、官員如何向朝廷報告地方情況，以及政府如何面對各種社會問題。這些內容比一般歷史故事更加真實，也讓我知道歷史研究必須依靠可靠的史料，而不能只相信傳聞或戲劇情節。\n\n書中許多故事都展現出清朝政治制度運作的細節，例如皇帝批閱奏摺時的決策方式、官員之間的互動，以及朝廷管理地方的制度，讓我對清朝行政體系有更深入的認識。同時也發現，即使距今數百年，人性的特質如忠誠、貪婪、責任感或權力鬥爭，在不同時代依然存在，因此歷史不只是過去發生的事情，也能作為現代社會的重要借鏡。\n\n此外，我也更加認識到史料的重要性。以前閱讀歷史時，常認為所有記載都是真實的，但透過本書才了解，歷史學家必須反覆查證不同資料，才能盡量還原事件真相。這讓我學會以更客觀的態度看待歷史，也培養了查證資訊、獨立思考的能力。\n\n整體而言，《看清宮檔案說歷史故事》兼具知識性與可讀性，不僅增加我對清朝歷史的了解，也讓我認識歷史研究的方法與價值。閱讀完本書後，我對中國歷史產生更大的興趣，也體會到第一手史料對於認識歷史的重要意義，是一本值得推薦給喜歡歷史與文化研究讀者閱讀的作品。"
     },
     {
       "id": "01764",
@@ -31287,14 +34472,14 @@ window.STATIC_DATA = {
       "year": "72年 精一",
       "price": 600,
       "isbn": "978-957-547-618-2",
-      "stock": 20,
+      "stock": "20",
       "category": "史料",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/65006.jpg",
-      "localCover": "assets/covers/65006.jpg",
       "intro": "本書《滿漢異域錄校注(精裝)》為清史與滿學權威學者莊吉發教授之精研專著。全書立足於第一手滿漢原始檔案文獻，針對清代政治制度、八旗社會結構、民族治理及邊疆經營進行深層考證。作者憑藉深厚之滿語解讀與史料辨析功力，訂正諸多傳世史料之訛誤，展現清史研究之立體全貌，為明清史學界公認之奠基力作。",
-      "心得": "【清史名家導讀】莊吉發教授治清史以精熟滿文原檔見稱。研讀本書，最能體會第一手民族檔案對重構歷史真相之關鍵力量。全書考訂縝密、條分縷析，使諸多清代決策內幕與邊疆經略脈絡豁然開朗，極具學術參考價值。"
+      "心得": "【清史名家導讀】莊吉發教授治清史以精熟滿文原檔見稱。研讀本書，最能體會第一手民族檔案對重構歷史真相之關鍵力量。全書考訂縝密、條分縷析，使諸多清代決策內幕與邊疆經略脈絡豁然開朗，極具學術參考價值。",
+      "localCover": "assets/covers/65006.jpg"
     },
     {
       "id": "65007",
@@ -36359,14 +39544,14 @@ window.STATIC_DATA = {
       "year": "85年 精一",
       "price": 2000,
       "isbn": "978-957-547-672-4",
-      "stock": 20,
+      "stock": "20",
       "category": "文字、聲韻、訓詁",
       "isNew": false,
       "isLast": false,
       "cover": "https://theliberalartspress.github.io/assets/covers/81202.jpg",
-      "localCover": "assets/covers/81202.jpg",
       "intro": "本書《古音學發微》為文字學、聲韻學與訓詁學（傳統小學）領域之權威考訂專著。全書博採甲骨卜辭、青銅彝銘、簡帛帛書與歷代韻書注釋，嚴格依循形音義互求之傳統考據法則，由字形演變溯其造字本旨，考訂語音流變與詞義引申之系統規律。全書材料翔實、考證確鑿，展現極高之小學考訂功力。",
-      "心得": "【考據評介】傳統小學乃通讀古典經史之金鑰匙。本書體例嚴謹、論據扎實，對疑難字形與古音古義之考辨極具說服力，展現了乾嘉樸學實事求是的深厚功力，為漢語言文字學研究者之必備工具書。"
+      "心得": "【考據評介】傳統小學乃通讀古典經史之金鑰匙。本書體例嚴謹、論據扎實，對疑難字形與古音古義之考辨極具說服力，展現了乾嘉樸學實事求是的深厚功力，為漢語言文字學研究者之必備工具書。",
+      "localCover": "assets/covers/81202.jpg"
     },
     {
       "id": "81203",
